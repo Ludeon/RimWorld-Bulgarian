@@ -1,0 +1,14 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- UNUSED -->
+  <Bullet_PDW.label>Куршум от УЗИ</Bullet_PDW.label>
+  
+  <!-- UNUSED -->
+  <Bullet_PumpShotgun.label>Съчми</Bullet_PumpShotgun.label>
+  
+  <!-- UNUSED -->
+  <Gun_PDW.label>УЗИ</Gun_PDW.label>
+  <Gun_PDW.description>Малък машинен пистолет. Малък обхват и ниски поражения, но стреля бързо и е лесен за прицелване.</Gun_PDW.description>
+  
+</LanguageData>

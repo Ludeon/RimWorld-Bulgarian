@@ -1,0 +1,540 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: raw humanlike meat eaten -->
+  <AteRawHumanlikeMeat.label>TODO</AteRawHumanlikeMeat.label>
+  <!-- EN:
+    <li>tale_noun->[PAWN_nameDef]'s eating of human meat</li>
+    <li>image->[PAWN_nameFull] [eat_gerund] the meat of a fellow humanoid [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] [eat_gerund] meat from a humanlike arm [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] [eat_gerund] flesh of a humanoid [circumstance_group]</li>
+    <li>eat_gerund->eating</li>
+    <li>eat_gerund->ingesting</li>
+    <li>eat_gerund->chewing</li>
+    <li>eat_gerund->chowing down on</li>
+    <li>eat_gerund->consuming</li>
+    <li>eat_gerund->swallowing</li>
+    <li>eat_gerund->cannibalizing</li>
+    <li>circumstance_phrase->with a sense of purpose</li>
+    <li>circumstance_phrase->with no hint of shame</li>
+    <li>circumstance_phrase->with a look of shame</li>
+    <li>circumstance_phrase->while others look on</li>
+    <li>circumstance_phrase->with gusto</li>
+    <li>circumstance_phrase->frantically, like [PAWN_possessive] life depended on it</li>
+    <li>desc_sentence->[PAWN_nameDef]'s face is covered with blood and fluid.</li>
+    <li>desc_sentence->[PAWN_nameDef] is licking [PAWN_possessive] fingers.</li>
+    <li>desc_sentence->[PAWN_nameDef] has blood and gore bits all down [PAWN_possessive] front.</li>
+    <li>desc_sentence->[PAWN_nameDef] is in the middle of a large pool of blood.</li>
+    <li>desc_sentence->[PAWN_nameDef] is eyeing someone else nearby with dark interest.</li>
+    <li>desc_sentence->The meat is glistening and appears very succulent.</li>
+    <li>desc_sentence->The meat is spilling all over [PAWN_nameDef]'s body.</li>
+  -->
+  <AteRawHumanlikeMeat.rulePack.rulesStrings>
+    <li>tale_noun->[pawn_nameShortDef], докато [pawn_pronoun] яде човешко месо</li>
+    <li>image->[circumstance_group] [eat_gerund] [pawn_nameFull] месото на човешко същество</li>
+    <li>image->[circumstance_group] [eat_gerund] [pawn_nameFull] отхапва месо от човешка ръка</li>
+    <li>image->[circumstance_group] [eat_gerund] [pawn_nameFull] плътта на човек</li>
+    <li>eat_gerund->яде</li>
+    <li>eat_gerund->опитва</li>
+    <li>eat_gerund->дъвче</li>
+    <li>eat_gerund->изплюва</li>
+    <li>eat_gerund->гълта</li>
+    <li>eat_gerund->преглъща</li>
+    <li>eat_gerund->канибализира</li>
+    <li>circumstance_phrase->нарочно</li>
+    <li>circumstance_phrase->безсрамноl</li>
+    <li>circumstance_phrase->със срам</li>
+    <li>circumstance_phrase->докато другите гледат</li>
+    <li>circumstance_phrase->с удоволствие</li>
+    <li>circumstance_phrase->припряно, все едно [pawn_possessive] живот зависи от това</li>
+    <li>desc_sentence->Лицето на [pawn_nameShortDef] е покрито с кръв и течности.</li>
+    <li>desc_sentence->[pawn_nameShortDef] облизва [pawn_possessive] пръст.</li>
+    <li>desc_sentence->[pawn_nameShortDef] има кръв и парчета плът по [pawn_possessive] дрехи.</li>
+    <li>desc_sentence->[pawn_nameShortDef] седи в центъра на локва кръв.</li>
+    <li>desc_sentence->[pawn_nameShortDef] наблюдава друг човек с прикрит интерес.</li>
+    <li>desc_sentence->месото блести и изглежда много сочно.</li>
+    <li>desc_sentence->по цялото тяло на [pawn_nameShortDef] има парчета месо.</li>
+  </AteRawHumanlikeMeat.rulePack.rulesStrings>
+  
+  <!-- EN: humanlike corpse butchered -->
+  <ButcheredHumanlikeCorpse.label>TODO</ButcheredHumanlikeCorpse.label>
+  
+  <!-- EN: art crafted -->
+  <CraftedArt.label>TODO</CraftedArt.label>
+  <!-- EN:
+    <li>tale_noun->the time [PAWN_nameDef] crafted [THING_indefinite]</li>
+    <li>image->[PAWN_nameFull] crafting [THING_indefinite] [circumstance_group]. [quality_sentence]. [title_sentence]</li>
+    <li>image->[PAWN_nameFull] completing [PAWN_possessive] work on [THING_indefinite] [circumstance_group]. [quality_sentence]. [title_sentence]</li>
+    <li>image->[PAWN_nameFull] working on [THING_indefinite] [circumstance_group]. [quality_sentence]. [title_sentence]</li>
+    <li>image->[PAWN_nameFull] making [THING_indefinite] [circumstance_group]. [quality_sentence]. [title_sentence]</li>
+    <li>circumstance_phrase->with total concentration</li>
+    <li>circumstance_phrase->with a look of satisfaction on [PAWN_possessive] face</li>
+    <li>circumstance_phrase->at [PAWN_possessive] work bench</li>
+    <li>circumstance_phrase->with great intensity</li>
+    <li>desc_sentence->There are tools scattered all around.</li>
+    <li>desc_sentence->[PAWN_pronoun] is scratched and scarred from work injuries.</li>
+    <li>desc_sentence->[PAWN_pronoun] is covered in sweat.</li>
+    <li>desc_sentence->The work area is highly organized, with every tool in its proper place.</li>
+    <li>desc_sentence->[PAWN_pronoun] is rendered in an exaggerated way to appear more powerful.</li>
+    <li>desc_sentence->The size of [THING_definite] is exaggerated to emphasize its importance.</li>
+    <li>desc_sentence->[THING_definite] has an artistic glow added to it. It seems almost angelic.</li>
+    <li>desc_sentence->[PAWN_nameDef] is faded into the background to emphasize [PAWN_possessive] new creation.</li>
+    <li>desc_sentence->[Quantity_adjphrase] onlookers surround [PAWN_objective].</li>
+    <li>desc_sentence->A crowd cheers from the background.</li>
+    <li>quality_sentence->[THING_definite] looks to be of [THING_quality] quality</li>
+    <li>quality_sentence->[THING_definite] is of [THING_quality] quality</li>
+    <li>quality_sentence->[PAWN_nameDef]'s work is of [THING_quality] quality</li>
+    <li>title_sentence->[PAWN_nameDef]'s title for [THING_definite] is written underneath: [THING_title]</li>
+    <li>title_sentence->[THING_definite] is emblazoned with its title: [THING_title]</li>
+    <li>title_sentence->The title of [THING_definite], [THING_title], hangs in the background</li>
+  -->
+  <CraftedArt.rulePack.rulesStrings>
+    <li>tale_noun->от деня, на който [pawn_nameShortDef] сътвори [thing_labelIndefinite]</li>
+    <li>image->[pawn_nameFull] [circumstance_group] при сътворяването на [thing_labelIndefinite]. [quality_sentence]. [title_sentence]</li>
+    <li>image->[pawn_nameFull] [circumstance_group] при приключването на [pawn_possessive] работа върху [thing_labelIndefinite]. [quality_sentence]. [title_sentence]</li>
+    <li>image->[pawn_nameFull] [circumstance_group], когато [pawn_pronoun] работи по [thing_labelIndefinite]. [quality_sentence]. [title_sentence]</li>
+    <li>image->[pawn_nameFull] [circumstance_group], когато [pawn_pronoun] изработи [thing_labelIndefinite]. [quality_sentence]. [title_sentence]</li>
+    <li>circumstance_phrase->напълно концентрирано</li>
+    <li>circumstance_phrase->с поглед на задоволство на [pawn_possessive] лице</li>
+    <li>circumstance_phrase->на [pawn_possessive] работно място</li>
+    <li>circumstance_phrase->силно напрегнат</li>
+    <li>desc_sentence->навсякъде са пръснати сечива.</li>
+    <li>desc_sentence->[pawn_pronoun] има драскотини и синини от злополуки по време на работа.</li>
+    <li>desc_sentence->[pawn_pronoun] се поти силно.</li>
+    <li>desc_sentence->Работното място е добре огранизирано и всеки предмет лежи на своето място.</li>
+    <li>desc_sentence->С цел да изглежда изобретателен, [pawn_pronoun] е създал творбата в хиперболистичен вид.</li>
+    <li>desc_sentence->[item_labelDefinite] е прекомерно голяма с цел да се подсили значението.</li>
+    <li>desc_sentence->[item_labelDefinite] носи артистичен блясък и е прекрасен.</li>
+    <li>desc_sentence->[pawn_nameShortDefinite] е сложен на фона, за да представи [pawn_possessive] творба.</li>
+    <li>desc_sentence->Група хора обкръжава [pawn_objective].</li>
+    <li>desc_sentence->Група хора се радва на фона на творбата.</li>
+    <li>quality_sentence->[thing_labelDefinite] изглежда да е с [thing_quality] качество</li>
+    <li>quality_sentence->[thing_labelDefinite] е с [thing_quality] качество</li>
+    <li>quality_sentence->творбата на [pawn_nameShortDefinite] е с [thing_quality] качество</li>
+    <li>title_sentence->Най-долу стои името на творбата на [pawn_nameShortDefinite] Заглавие: [thing_title]</li>
+    <li>title_sentence->[thing_labelDefinite] е украсено със заглавие: [thing_title]</li>
+    <li>title_sentence->Заглавието на [thing_labelDefinite], [thing_title], стои на заден план</li>
+  </CraftedArt.rulePack.rulesStrings>
+  
+  <!-- EN: drunk -->
+  <Drunk.label>TODO</Drunk.label>
+  <!-- EN:
+    <li>tale_noun->[PAWN_nameDef]'s extreme drunkenness</li>
+    <li>tale_noun->[PAWN_nameDef] getting extremely drunk</li>
+    <li>image->[PAWN_nameFull] staggering around drunk [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] tilting [PAWN_possessive] head back and guzzling liquor [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] greedily collecting bottles of liquor [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] drinking heavily [circumstance_group]</li>
+    <li>circumstance_phrase->oblivious to [PAWN_possessive] surroundings</li>
+    <li>circumstance_phrase->in a brooding stupor</li>
+    <li>circumstance_phrase->while questioning [PAWN_possessive] own existence</li>
+    <li>circumstance_phrase->with tears in [PAWN_possessive] eyes</li>
+    <li>circumstance_phrase->while chuckling madly</li>
+    <li>circumstance_phrase->while sobbing</li>
+    <li>circumstance_phrase->while looking pathetic</li>
+    <li>circumstance_phrase->while glaring angrily at people around [PAWN_objective]</li>
+    <li>circumstance_phrase->while leering at someone nearby</li>
+    <li>circumstance_phrase->while attempting to disrobe</li>
+    <li>circumstance_phrase->with a finger in [PAWN_possessive] mouth</li>
+    <li>circumstance_phrase->while holding back vomit</li>
+    <li>circumstance_phrase->without a care in the world</li>
+    <li>circumstance_phrase->with a lustful glint in [PAWN_possessive] eye</li>
+    <li>circumstance_phrase->while reviewing the ghosts of [PAWN_possessive] past</li>
+    <li>desc_sentence->[PAWN_pronoun] seems totally unaware of what is around [PAWN_objective].</li>
+    <li>desc_sentence->[PAWN_possessive] face itself seems to be swelling.</li>
+    <li>desc_sentence->[PAWN_pronoun] is nearly unconscious, [PAWN_possessive] tongue lolling out, drool dripping.</li>
+    <li>desc_sentence->[PAWN_pronoun] looks happy and sad at the same time.</li>
+    <li>desc_sentence->[PAWN_pronoun] has stains down [PAWN_possessive] front.</li>
+    <li>desc_sentence->There is a trail of discarded beverage containers behind [PAWN_objective].</li>
+    <li>desc_sentence->There is a white substance on [PAWN_possessive] pants.</li>
+    <li>desc_sentence->[PAWN_pronoun] seems to have lost a shoe.</li>
+    <li>desc_sentence->[PAWN_possessive] hair is totally mussed up.</li>
+  -->
+  <Drunk.rulePack.rulesStrings>
+    <li>tale_noun->напиването на [pawn_nameShortDef]</li>
+    <li>image->[pawn_nameFull], който [pawn_pronoun] [circumstance_group] е пиян и се клатушка</li>
+    <li>image->[pawn_nameFull], който [pawn_pronoun] [pawn_possessive] отпуска глава назад [circumstance_group] докато алкохолът изтича на пода</li>
+    <li>image->[pawn_nameFull], който [pawn_pronoun] [circumstance_group] събира бутилките от алкохол</li>
+    <li>image->[pawn_nameFull], който [pawn_pronoun] се напива [circumstance_group]</li>
+    <li>circumstance_phrase->незаинтригуван от [pawn_possessive] обстановка</li>
+    <li>circumstance_phrase->упорито</li>
+    <li>circumstance_phrase->оплаквайки [pawn_possessive] съществувание</li>
+    <li>circumstance_phrase->със сълзи в очите</li>
+    <li>circumstance_phrase->кикотейки се безумно</li>
+    <li>circumstance_phrase->плачейки</li>
+    <li>circumstance_phrase->жално</li>
+    <li>circumstance_phrase->докато другите [pawn_objective] го гледат ядосано</li>
+    <li>circumstance_phrase->докато някой му се хили</li>
+    <li>circumstance_phrase->се опитва да се съблече</li>
+    <li>circumstance_phrase->с пръст в уста</li>
+    <li>circumstance_phrase->обхванат от гадене</li>
+    <li>circumstance_phrase->брзгрижен</li>
+    <li>circumstance_phrase->с похотлив поглед</li>
+    <li>circumstance_phrase->обмислящ грешките си</li>
+    <li>desc_sentence->[pawn_pronoun] изглежда, че не разбира какво се случва с [pawn_objective].</li>
+    <li>desc_sentence->[pawn_possessive] с подуто лице</li>
+    <li>desc_sentence->[pawn_pronoun] е припаднал с изваден език от [pawn_possessive] уста.</li>
+    <li>desc_sentence->[pawn_pronoun] изглежда едновременно шастлив и тъжен.</li>
+    <li>desc_sentence->[pawn_possessive] с риза изцапана от алкохол.</li>
+    <li>desc_sentence->следа от изхвърлени бутилки показва [pawn_possessive] път.</li>
+    <li>desc_sentence->има тъмна субстанция по [pawn_possessive] панталони.</li>
+    <li>desc_sentence->[pawn_pronoun] изглежда, че е изгубил обувката си.</li>
+    <li>desc_sentence->[pawn_possessive] коса е разрошена.</li>
+  </Drunk.rulePack.rulesStrings>
+  
+  <!-- EN: research project finished -->
+  <FinishedResearchProject.label>TODO</FinishedResearchProject.label>
+  <!-- EN:
+    <li>tale_noun->[PAWN_nameDef] finishing research on [PROJECT_label]</li>
+    <li>image->[PAWN_nameFull] working on the [PROJECT_label] research project [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] studying the secrets of [PROJECT_label] [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] researching [PROJECT_label] [circumstance_group]</li>
+    <li>circumstance_phrase->with great intensity</li>
+    <li>circumstance_phrase->alone at [PAWN_possessive] bench</li>
+    <li>circumstance_phrase->while holding papers in [PAWN_possessive] hand</li>
+    <li>circumstance_phrase->with a look of gleeful fascination</li>
+    <li>desc_sentence->[PAWN_nameDef] is sweating.</li>
+    <li>desc_sentence->The work appears to be exceptionally complex.</li>
+    <li>desc_sentence->[PAWN_nameDef] is completely surrounded by an array of tools and apparatuses.</li>
+    <li>desc_sentence->[PAWN_nameDef] is staring at [PAWN_possessive] discovery with a sense of wonder.</li>
+  -->
+  <FinishedResearchProject.rulePack.rulesStrings>TODO</FinishedResearchProject.rulePack.rulesStrings>
+  
+  <!-- EN: landed in pod -->
+  <LandedInPod.label>TODO</LandedInPod.label>
+  <!-- EN:
+    <li>tale_noun->[PAWN_nameDef]'s landing in a drop pod</li>
+    <li>image->[PAWN_nameFull] landing in a drop pod [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] touching down in a drop pod [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] striking earth in a drop pod [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] riding in a drop pod [circumstance_group]</li>
+    <li>circumstance_phrase->in front of a [TerrainFeature]</li>
+    <li>circumstance_phrase->with incredible force</li>
+    <li>circumstance_phrase->in a plume of dust and rocks</li>
+    <li>circumstance_phrase->with retro-rockets firing dramatically</li>
+    <li>circumstance_phrase->in a precision landing</li>
+    <li>desc_sentence->[PAWN_pronoun] is concentrating intently on the controls.</li>
+    <li>desc_sentence->[PAWN_pronoun] has [PAWN_possessive] eyes closed and looks afraid.</li>
+    <li>desc_sentence->[PAWN_pronoun] is unconscious, [PAWN_possessive] tongue lolling out, drool dripping.</li>
+    <li>desc_sentence->[PAWN_pronoun] is smiling with grim joy.</li>
+    <li>desc_sentence->[PAWN_pronoun] seems to have no idea what [PAWN_pronoun] is doing.</li>
+    <li>desc_sentence->[PAWN_pronoun] is strapped in with [PAWN_possessive] eyes closed, totally helpless.</li>
+    <li>desc_sentence->There is a flame trail licking off the back of the pod.</li>
+    <li>desc_sentence->A nearby [Animal] is looking up, startled.</li>
+    <li>desc_sentence->A [Animal] is fleeing the impact in fear.</li>
+    <li>desc_sentence->There is a [TerrainFeature] in the background.</li>
+    <li>desc_sentence->A [PersonJob] watches silently from afar.</li>
+  -->
+  <LandedInPod.rulePack.rulesStrings>
+    <li>tale_noun->приземяването на [pawn_nameShortDef] със спасителна капсула</li>
+    <li>image->приземената спасителна капсула, от която [pawn_nameFull] [circumstance_group] излиза</li>
+    <li>image->[pawn_nameFull], [pawn_pronoun] приземява своята спасителна капсула [circumstance_group]</li>
+    <li>image->крушението на [pawn_possessive] спасителна капсула, която [pawn_nameFull] [circumstance_group] преживя</li>
+    <li>image->[pawn_nameFull] [circumstance_group], при [pawn_possessive] лудо спускане в атмосферата</li>
+    <li>circumstance_phrase->пред [terrainfeature]</li>
+    <li>circumstance_phrase->много ядосано</li>
+    <li>circumstance_phrase->в облак от прах</li>
+    <li>circumstance_phrase->със драматично горящи ракети</li>
+    <li>circumstance_phrase->прецизно приземяване</li>
+    <li>desc_sentence->[pawn_pronoun] се концентрива върху контролите на полета.</li>
+    <li>desc_sentence->[pawn_pronoun] е затворил [pawn_possessive] очи и изглежда уплашен.</li>
+    <li>desc_sentence->[pawn_pronoun] е припаднал с изваден език от [pawn_possessive] уста.</li>
+    <li>desc_sentence->[pawn_pronoun] се усмихва мрачно.</li>
+    <li>desc_sentence->[pawn_pronoun] изглежда, че няма никаква представа, какво прави [pawn_pronoun].</li>
+    <li>desc_sentence->[pawn_pronoun] е безсилен, със затворени очи с седалката.</li>
+    <li>desc_sentence->Пламък изскача от задната част на капсулата.</li>
+    <li>desc_sentence->[animal] наблизо гледа ужасено.</li>
+    <li>desc_sentence->[animal] бяга от страх от мястото на случката.</li>
+    <li>desc_sentence->има [terrainfeature] във фона на изображението.</li>
+    <li>desc_sentence->[outlander] гледа безмълвно отдалеч.</li>
+  </LandedInPod.rulePack.rulesStrings>
+  
+  <!-- EN: berserk rage -->
+  <MentalStateBerserk.label>TODO</MentalStateBerserk.label>
+  <!-- EN:
+    <li>tale_noun->[PAWN_nameDef] going berserk</li>
+    <li>image->[PAWN_nameFull] flying into a berserk rage [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] becoming madly, violently insane [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] stumbling forward with a psychotic look on [PAWN_possessive] face [circumstance_group]</li>
+    <li>circumstance_phrase->while attempting to disrobe</li>
+    <li>circumstance_phrase->seemingly without reason</li>
+    <li>circumstance_phrase->as others cower in fear</li>
+    <li>circumstance_phrase->as a friend flees</li>
+    <li>circumstance_phrase->because of the stress</li>
+    <li>circumstance_phrase->as a last step</li>
+    <li>desc_sentence->[PAWN_pronoun] is shaking with ungovernable rage.</li>
+    <li>desc_sentence->[PAWN_possessive] teeth are bared in a deadly snarl.</li>
+    <li>desc_sentence->[PAWN_possessive] eyes are dead pools of madness.</li>
+    <li>desc_sentence->Spittle is flying from [PAWN_possessive] mouth as [PAWN_possessive] screams with insane rage.</li>
+    <li>desc_sentence->[PAWN_pronoun] has lost part of [PAWN_possessive] clothing.</li>
+    <li>desc_sentence->[PAWN_pronoun] is grimacing in misery.</li>
+    <li>desc_sentence->[PAWN_pronoun] seems smiling maniacally.</li>
+    <li>desc_sentence->[PAWN_pronoun] is depicted with the snarling face of a [Animal].</li>
+    <li>desc_sentence->[Animal]s symbolically surround [PAWN_possessive] head.</li>
+    <li>desc_sentence->[PAWN_pronoun] has a murderous glint in [PAWN_possessive] eye.</li>
+    <li>desc_sentence->[PAWN_possessive] entire body seems to be trembling with hatred.</li>
+    <li>desc_sentence->[PAWN_possessive] face is set in a look of twisted serenity.</li>
+    <li>desc_sentence->A single tear rolls down [PAWN_possessive] face.</li>
+  -->
+  <MentalStateBerserk.rulePack.rulesStrings>
+    <li>tale_noun->[pawn_nameShortDef], който [pawn_pronoun] е полудял</li>
+    <li>image->[pawn_nameFull], който [pawn_pronoun] поради [circumstance_group] е изпаднал в гняв</li>
+    <li>image->[pawn_nameFull], който [pawn_pronoun] поради [circumstance_group] е превъртял</li>
+    <li>image->[pawn_nameFull], който [pawn_pronoun] поради [circumstance_group] с луд поглед на [pawn_possessive] лице се нахвърля върху някого</li>
+    <li>circumstance_phrase->при опита да се съблече</li>
+    <li>circumstance_phrase->без причина</li>
+    <li>circumstance_phrase->докато другите се крият от страх</li>
+    <li>circumstance_phrase->докато [pawn_possessive] приятел бяга</li>
+    <li>circumstance_phrase->заради стрес</li>
+    <li>circumstance_phrase->поради безизходица</li>
+    <li>desc_sentence->тресе се [pawn_pronoun] от ярост.</li>
+    <li>desc_sentence->[pawn_possessive] оголва зъбите си в смъртоносна усмивка.</li>
+    <li>desc_sentence->очите на [pawn_possessive] изразяват безумие.</li>
+    <li>desc_sentence->Лиги текат от [pawn_possessive] уста, докато [pawn_possessive] е в луда ярост.</li>
+    <li>desc_sentence->[pawn_pronoun] [pawn_possessive] е изгубил част от дрехите си.</li>
+    <li>desc_sentence->[pawn_pronoun] плаче от скръб.</li>
+    <li>desc_sentence->[pawn_pronoun] се смее лудо.</li>
+    <li>desc_sentence->[pawn_pronoun] е изобразен с муцуна на ръмжащ [animal].</li>
+    <li>desc_sentence->[pawn_possessive] глава е символистично представена като [animal].</li>
+    <li>desc_sentence->[pawn_pronoun] смъртоносен поглед блести в [pawn_possessive] очи.</li>
+    <li>desc_sentence->[pawn_possessive] с тяло, тресящо се от яд.</li>
+    <li>desc_sentence->[pawn_possessive] с лице, обхванато от диво блаженство.</li>
+    <li>desc_sentence->самотна сълза се спуска по [pawn_possessive] лице.</li>
+  </MentalStateBerserk.rulePack.rulesStrings>
+  
+  <!-- EN: gave up -->
+  <MentalStateGaveUp.label>TODO</MentalStateGaveUp.label>
+  <!-- EN:
+    <li>tale_noun->[PAWN_nameDef] giving up in despair</li>
+    <li>image->[PAWN_nameFull] finally giving up under stress [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] sobbing uncontrollably [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] stumbling around with a completely broken expression on [PAWN_possessive] face [circumstance_group]</li>
+    <li>circumstance_phrase->while attempting to disrobe</li>
+    <li>circumstance_phrase->seemingly without reason</li>
+    <li>circumstance_phrase->as others offer sympathy</li>
+    <li>circumstance_phrase->as a friend cries</li>
+    <li>circumstance_phrase->because of the stress</li>
+    <li>circumstance_phrase->as a last step</li>
+    <li>desc_sentence->[PAWN_pronoun] has tears streaming down [PAWN_possessive] face.</li>
+    <li>desc_sentence->[PAWN_pronoun] is laughing in the depths of [PAWN_possessive] depression.</li>
+    <li>desc_sentence->[PAWN_nameDef] is looking upward, as if to ask for help from above.</li>
+    <li>desc_sentence->[PAWN_pronoun] is tearing at [PAWN_possessive] own clothes.</li>
+    <li>desc_sentence->[PAWN_pronoun] seems totally unaware of what is around [PAWN_objective].</li>
+    <li>desc_sentence->[PAWN_pronoun] looks happy and sad at the same time.</li>
+    <li>desc_sentence->[PAWN_pronoun] has stains down [PAWN_possessive] front.</li>
+    <li>desc_sentence->[PAWN_pronoun] seems to have lost a shoe.</li>
+    <li>desc_sentence->[PAWN_possessive] hair is totally mussed up.</li>
+  -->
+  <MentalStateGaveUp.rulePack.rulesStrings>
+    <li>tale_noun->[pawn_nameShortDef], изглежда че [pawn_pronoun] се е предал</li>
+    <li>image->[pawn_nameFull], като [pawn_pronoun] се пречупва от стрес поради [circumstance_group] и се предава</li>
+    <li>image->[pawn_nameFull], когато [pawn_pronoun] се пречупва и плаче некотролируемо поради [circumstance_group]</li>
+    <li>image->[pawn_nameFull], когато [pawn_pronoun] с празен поглед на лицето снове наоколо поради [circumstance_group]</li>
+    <li>circumstance_phrase->при опит да се съблече</li>
+    <li>circumstance_phrase->без причина</li>
+    <li>circumstance_phrase->докато другите съчувстват</li>
+    <li>circumstance_phrase->докато [pawn_possessive] приятели плачат</li>
+    <li>circumstance_phrase->поради стреса</li>
+    <li>circumstance_phrase->aпоради безизходица</li>
+    <li>desc_sentence->[pawn_pronoun] сълзи текат по [pawn_possessive] лице.</li>
+    <li>desc_sentence->[pawn_pronoun] се смее лудо заради [pawn_possessive] депресия.</li>
+    <li>desc_sentence->[pawn_nameShortDefinite] търси помощ свише.</li>
+    <li>desc_sentence->[pawn_pronoun] разкъсва [pawn_possessive] дрехите.</li>
+    <li>desc_sentence->[pawn_pronoun] изглежда не разбира какво се случва с [pawn_objective].</li>
+    <li>desc_sentence->[pawn_pronoun] излъчва едновременно щастие и тъга.</li>
+    <li>desc_sentence->[pawn_pronoun] има тъмни петна по [pawn_possessive] панталони.</li>
+    <li>desc_sentence->[pawn_pronoun] изгледжа е изгубил обувката си.</li>
+    <li>desc_sentence->[pawn_possessive] коса е разрошена.</li>
+  </MentalStateGaveUp.rulePack.rulesStrings>
+  
+  <!-- EN: read a book -->
+  <ReadBook.label>TODO</ReadBook.label>
+  <!-- EN:
+    <li>tale_noun->[PAWN_nameDef] finishing [THING_title]</li>
+    <li>image->[PAWN_nameFull] closing [THING_title] for the last time, a satisfied smile gracing [PAWN_possessive] face [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] turning the pages of [THING_title], absorbing the knowledge within [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] placing [THING_title] back on the shelf, a sense of accomplishment radiating from [PAWN_objective] [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] sitting in quiet contemplation, reflecting on the profound truths within [THING_title] [circumstance_group]</li>
+    <li>circumstance_phrase->while relaxing in [PAWN_possessive] favorite reading nook</li>
+    <li>circumstance_phrase->with a cup of tea by [PAWN_possessive] side</li>
+    <li>circumstance_phrase->under the soft glow of a reading lamp</li>
+    <li>desc_sentence->[PAWN_nameDef] is surrounded by [PAWN_possessive] notes on [THING_title].</li>
+    <li>desc_sentence->[PAWN_nameDef]'s eyes sparkle with newfound wisdom.</li>
+    <li>desc_sentence->[PAWN_nameDef] is forever changed by the teachings of [THING_title].</li>
+    <li>desc_sentence->There is a sense that some secrets are yet to be uncovered.</li>
+  -->
+  <ReadBook.rulePack.rulesStrings>TODO</ReadBook.rulePack.rulesStrings>
+  
+  <!-- EN: struck mineable -->
+  <StruckMineable.label>TODO</StruckMineable.label>
+  <!-- EN:
+    <li>tale_noun->[PAWN_nameDef] striking [THING_label]</li>
+    <li>image->[PAWN_nameFull] striking [THING_label] [circumstance_group]</li>
+    <li>circumstance_phrase->while mining</li>
+    <li>circumstance_phrase->while digging</li>
+    <li>circumstance_phrase->while tunnelling</li>
+    <li>circumstance_phrase->with a look of surprise</li>
+    <li>circumstance_phrase->with a satisfied expression</li>
+    <li>desc_sentence->[PAWN_nameDef] is wiping [PAWN_possessive] brow.</li>
+    <li>desc_sentence->[PAWN_nameDef] is jumping for joy.</li>
+    <li>desc_sentence->[PAWN_nameDef] is high-fiving a friend.</li>
+    <li>desc_sentence->[PAWN_nameDef] is screaming with happiness.</li>
+    <li>desc_sentence->[PAWN_nameDef] is laughing uncontrollably.</li>
+    <li>desc_sentence->[PAWN_nameDef] is sweaty and dirty from work.</li>
+    <li>desc_sentence->[PAWN_nameDef] is sweaty and dirty from work.</li>
+  -->
+  <StruckMineable.rulePack.rulesStrings>
+    <li>tale_noun->[pawn_nameShortDef] откри [thing_label]</li>
+    <li>image->[pawn_nameFull], докато [pawn_pronoun] [circumstance_group] попадна на [thing_label]</li>
+    <li>circumstance_phrase->докато разрушаваше</li>
+    <li>circumstance_phrase->докато копаеше</li>
+    <li>circumstance_phrase->докато пробиваше</li>
+    <li>circumstance_phrase->с изненада</li>
+    <li>circumstance_phrase->със задоволство</li>
+    <li>desc_sentence-> [pawn_nameShortDefinite] изтрива потта от челото си.</li>
+    <li>desc_sentence-> [pawn_nameShortDefinite] скача от радост.</li>
+    <li>desc_sentence-> [pawn_nameShortDefinite] потупва по рамото приятел.</li>
+    <li>desc_sentence->[pawn_nameShortDefinite] вика щастливо.</li>
+    <li>desc_sentence->[pawn_nameShortDefinite] се смее неконтролируемо.</li>
+    <li>desc_sentence->[pawn_nameShortDefinite] е потен и мръсен от работа.</li>
+    <li>desc_sentence->[pawn_nameShortDefinite] е мръсен от работа.</li>
+  </StruckMineable.rulePack.rulesStrings>
+  
+  <!-- EN: vomited -->
+  <Vomited.label>TODO</Vomited.label>
+  <!-- EN:
+    <li>tale_noun->[PAWN_nameDef]'s vomiting</li>
+    <li>image->[PAWN_nameFull] spewing vomit onto the ground [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] looking disgusted while covered with dried vomit [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] doubled over and retching onto the floor [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] on [PAWN_possessive] knees, vomiting on the floor [circumstance_group]</li>
+    <li>circumstance_phrase->while looking pained</li>
+    <li>circumstance_phrase->with great shame</li>
+    <li>circumstance_phrase->as others look on</li>
+    <li>desc_sentence->[PAWN_pronoun] seems totally unaware of what is around [PAWN_objective].</li>
+    <li>desc_sentence->[PAWN_possessive] face itself seems to be swelling.</li>
+    <li>desc_sentence->[PAWN_pronoun] is nearly unconscious, [PAWN_possessive] tongue lolling out, drool dripping.</li>
+    <li>desc_sentence->[PAWN_pronoun] is convulsing violently.</li>
+    <li>desc_sentence->[PAWN_pronoun] looks ashamed.</li>
+    <li>desc_sentence->[PAWN_pronoun] seems to be trying to laugh, despite the circumstances.</li>
+    <li>desc_sentence->[PAWN_pronoun] looks almost deflated, as though totally emptied by the intense vomiting.</li>
+    <li>desc_sentence->[PAWN_pronoun] is surrounded by an artistically rendered halo of filth.</li>
+    <li>desc_sentence->A [Animal] is eating from the trail of vomit in the background.</li>
+  -->
+  <Vomited.rulePack.rulesStrings>
+    <li>tale_noun->повръщаното на [pawn_nameShortDef]</li>
+    <li>image->[pawn_nameFull], който е [pawn_pronoun] и повръща поради [circumstance_group]</li>
+    <li>image->[pawn_nameFull], който е [pawn_pronoun] с [pawn_posssessive] повръща</li>
+    <li>image->[pawn_nameFull], които е [pawn_pronoun] и [circumstance_group] повръща на земята</li>
+    <li>image->[pawn_nameFull] на своите [pawn_possessive] колене, докато [pawn_pronoun] поради [circumstance_group] оповръща пода</li>
+    <li>circumstance_phrase->от болка</li>
+    <li>circumstance_phrase->със срам</li>
+    <li>circumstance_phrase->пред гледащите</li>
+    <li>desc_sentence->[pawn_pronoun] изглежда, че не разбира какво се случва с [pawn_objective].</li>
+    <li>desc_sentence->[pawn_possessive] подуто лице </li>
+    <li>desc_sentence->[pawn_pronoun] е припаднал с изваден език от [pawn_possessive] уста.</li>
+    <li>desc_sentence->[pawn_pronoun] трепери силно.</li>
+    <li>desc_sentence->[pawn_pronoun] изглежда, че се срамува.</li>
+    <li>desc_sentence->[pawn_pronoun] изглежда, че иска да се засмее въпреки проблемите си.</li>
+    <li>desc_sentence->[pawn_pronoun] изглежда напълно изтощен от повръщането.</li>
+    <li>desc_sentence->[pawn_pronoun] е изкуствено обкръжен от аура на противност.</li>
+    <li>desc_sentence->[animal] изяжда повръщаното във фона на изображението.</li>
+  </Vomited.rulePack.rulesStrings>
+  
+  <!-- EN: walked naked -->
+  <WalkedNaked.label>TODO</WalkedNaked.label>
+  <!-- EN:
+    <li>tale_noun->[PAWN_nameDef] walking around naked</li>
+    <li>image->[PAWN_nameFull] [nude_action] while in a state of nature [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] [nude_action] in the nude [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] [nude_action], naked, [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] [nude_action] without any clothes on [circumstance_group]</li>
+    <li>nude_action->prancing</li>
+    <li>nude_action->frolicking</li>
+    <li>nude_action->gambolling</li>
+    <li>nude_action->walking</li>
+    <li>nude_action->strutting [PAWN_possessive] stuff</li>
+    <li>nude_action->sashaying</li>
+    <li>nude_action->tiptoeing</li>
+    <li>nude_action->promenading</li>
+    <li>nude_action->surveying the area</li>
+    <li>circumstance_phrase->with a sense of purpose</li>
+    <li>circumstance_phrase->with no hint of shame</li>
+    <li>circumstance_phrase->while others look on</li>
+    <li>circumstance_phrase->for no apparent reason</li>
+    <li>circumstance_phrase->while confused animals look on</li>
+    <li>desc_sentence->[PAWN_nameDef] is visibly aroused.</li>
+    <li>desc_sentence->[PAWN_nameDef] is covered in unexplained moisture.</li>
+    <li>desc_sentence->[PAWN_nameDef] is breathing heavily for no obvious reason.</li>
+    <li>desc_sentence->[PAWN_nameDef] is fondling a shrub.</li>
+  -->
+  <WalkedNaked.rulePack.rulesStrings>
+    <li>tale_noun->[pawn_nameShortDef], когато [pawn_pronoun] ходи гол</li>
+    <li>image->[pawn_nameFull] [nude_action] докато [pawn_pronoun] е едно с природата поради [circumstance_group]</li>
+    <li>image->[pawn_nameFull] [nude_action] необлечен поради [circumstance_group]</li>
+    <li>image->[pawn_nameFull] [nude_action], гол, [circumstance_group]</li>
+    <li>image->[pawn_nameFull] [nude_action] без всякакви дрехи заради [circumstance_group]</li>
+    <li>nude_action->танцува</li>
+    <li>nude_action->тържествува</li>
+    <li>nude_action->се вие</li>
+    <li>nude_action->ходи</li>
+    <li>nude_action->се перчи</li>
+    <li>nude_action->се пързаля</li>
+    <li>nude_action->се прикрадва</li>
+    <li>nude_action->отива на разходка</li>
+    <li>nude_action->обикаля зоната</li>
+    <li>circumstance_phrase->нарочно</li>
+    <li>circumstance_phrase->безсрамно</li>
+    <li>circumstance_phrase->докато другите гледат</li>
+    <li>circumstance_phrase->без причина</li>
+    <li>circumstance_phrase->докато животните гледат объркано</li>
+    <li>desc_sentence->[pawn_nameShortDef] е очевидно възбуден.</li>
+    <li>desc_sentence->[pawn_nameShortDef] е покрит с неяна субстанция.</li>
+    <li>desc_sentence->[pawn_nameShortDef] диша тежко без причина.</li>
+    <li>desc_sentence->[pawn_nameShortDef] поглажда един храст.</li>
+  </WalkedNaked.rulePack.rulesStrings>
+  
+  <!-- EN: on fire -->
+  <WasOnFire.label>TODO</WasOnFire.label>
+  <!-- EN:
+    <li>tale_noun->[PAWN_nameDef] catching fire</li>
+    <li>image->[PAWN_nameFull] frantically beating out a fire attached to [PAWN_possessive] body [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] enveloped by flame [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] kneeling, hands over head, trying to extinguish flames on [PAWN_possessive] body [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] rolling on the floor while burning [circumstance_group]</li>
+    <li>circumstance_phrase->while others look on</li>
+    <li>circumstance_phrase->while nearly naked</li>
+    <li>circumstance_phrase->with focused intent</li>
+    <li>desc_sentence->[PAWN_possessive] flesh is visibly charring.</li>
+    <li>desc_sentence->[PAWN_possessive] eyes are wide with panic.</li>
+    <li>desc_sentence->[PAWN_pronoun] seems to be barely conscious; [PAWN_possessive] eyes are lifeless.</li>
+    <li>desc_sentence->[PAWN_possessive] mouth is open as [PAWN_pronoun] screams for help.</li>
+    <li>desc_sentence->The flames are about to envelope [PAWN_possessive] head.</li>
+    <li>desc_sentence->A symbolic halo of fire surrounds [PAWN_possessive] face.</li>
+    <li>desc_sentence->[PAWN_pronoun] is laughing maniacally.</li>
+    <li>desc_sentence->[PAWN_pronoun] seems to be losing [PAWN_objective]self.</li>
+    <li>desc_sentence->A plume of smoke is rising off [PAWN_objective].</li>
+    <li>desc_sentence->[PAWN_pronoun] is rendered artistically in a corpse-like way.</li>
+  -->
+  <WasOnFire.rulePack.rulesStrings>
+    <li>tale_noun->[pawn_nameShortDef], който [pawn_pronoun] се запалва</li>
+    <li>image->[pawn_nameFull], който [pawn_pronoun] в недоумение се опитва да потуши огъня, който е обхванал тялото на [pawn_possessive] при [circumstance_group]</li>
+    <li>image->[pawn_nameFull] е обхванат от пламъци. Това се случи при [circumstance_group]</li>
+    <li>image->[pawn_nameFull], който [pawn_pronoun] е коленичил на пода, предпазвайки с ръка очите си докато се опитва да угаси пламъците по [pawn_possessive] тяло при [circumstance_group]</li>
+    <li>image->[pawn_nameFull], който [pawn_pronoun] се търкаля на пода, горейки поради [circumstance_group]. [desc_sentence_group]</li>
+    <li>circumstance_phrase->докато [pawn_pronoun] се опитваше да се съблече</li>
+    <li>circumstance_phrase->докато другите гледаха</li>
+    <li>circumstance_phrase->докато [pawn_pronoun] бе почти гол</li>
+    <li>desc_sentence->[pawn_possessive] плът е почти овъглена.</li>
+    <li>desc_sentence->[pawn_possessive] очи са панически отворени.</li>
+    <li>desc_sentence->[pawn_pronoun] изгледжа безсилен; [pawn_possessive] очи са безжизнени.</li>
+    <li>desc_sentence->[pawn_possessive] чиято уста е все още отворена [pawn_pronoun] във вик за помощ.</li>
+    <li>desc_sentence->пламъците са обхванали [pawn_possessive] тяло.</li>
+    <li>desc_sentence->Аура от пламъци е обхванала [pawn_possessive] лице.</li>
+    <li>desc_sentence->[pawn_pronoun] се смее лудо.</li>
+    <li>desc_sentence->[pawn_pronoun] изглежда губи [pawn_possessive] съзнание.</li>
+    <li>desc_sentence->облак от дим излиза от [pawn_objective] тяло.</li>
+    <li>desc_sentence->[pawn_pronoun] изглежда мъртъв.</li>
+  </WasOnFire.rulePack.rulesStrings>
+  
+</LanguageData>

@@ -1,0 +1,245 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: Create beautiful works of art from raw materials. -->
+  <Art.description>Изработва произведения на изкуството (напр. скулптури) от различни материали.</Art.description>
+  <!-- EN: art -->
+  <Art.gerundLabel>творчество</Art.gerundLabel>
+  <!-- EN: art -->
+  <Art.labelShort>Творец</Art.labelShort>
+  <!-- EN: Artist -->
+  <Art.pawnLabel>Творец</Art.pawnLabel>
+  <!-- EN: Do art at -->
+  <Art.verb>твори</Art.verb>
+  
+  <!-- EN: Unskilled and easy tasks. Release prisoners and flick switches on machines. -->
+  <BasicWorker.description>TODO</BasicWorker.description>
+  <!-- EN: basic tasks -->
+  <BasicWorker.gerundLabel>TODO</BasicWorker.gerundLabel>
+  <!-- EN: basic -->
+  <BasicWorker.labelShort>TODO</BasicWorker.labelShort>
+  <!-- EN: Worker -->
+  <BasicWorker.pawnLabel>TODO</BasicWorker.pawnLabel>
+  <!-- EN: Deal with -->
+  <BasicWorker.verb>TODO</BasicWorker.verb>
+  
+  <!-- EN: Clear snow, pollution and clean the floor in the home area. -->
+  <Cleaning.description>Чистачите премахват сняг, изхвърлят боклуци и чистят подовете, за да бъде колонията по-красива и всички по-доволни.</Cleaning.description>
+  <!-- EN: cleaning -->
+  <Cleaning.gerundLabel>чистене</Cleaning.gerundLabel>
+  <!-- EN: clean -->
+  <Cleaning.labelShort>Чистач</Cleaning.labelShort>
+  <!-- EN: Cleaner -->
+  <Cleaning.pawnLabel>Чистач</Cleaning.pawnLabel>
+  <!-- EN: Clean -->
+  <Cleaning.verb>почиства</Cleaning.verb>
+  
+  <!-- EN: Build things that you've designated, and fix damaged or broken-down buildings. -->
+  <Construction.description>Построява различни постройки върху картата.</Construction.description>
+  <!-- EN: constructing -->
+  <Construction.gerundLabel>строилтел</Construction.gerundLabel>
+  <!-- EN: construct -->
+  <Construction.labelShort>Строител</Construction.labelShort>
+  <!-- EN: Constructor -->
+  <Construction.pawnLabel>Строител</Construction.pawnLabel>
+  <!-- EN: Construct -->
+  <Construction.verb>строя</Construction.verb>
+  
+  <!-- EN: Prepare meals and butcher meat. -->
+  <Cooking.description>Занимава се с готвенето на ядене или коленето на различни трупове.</Cooking.description>
+  <!-- EN: cooking -->
+  <Cooking.gerundLabel>Готвене</Cooking.gerundLabel>
+  <!-- EN: cook -->
+  <Cooking.labelShort>Готвач</Cooking.labelShort>
+  <!-- EN: Cook -->
+  <Cooking.pawnLabel>Готвач</Cooking.pawnLabel>
+  <!-- EN: Cook -->
+  <Cooking.verb>приготвя</Cooking.verb>
+  
+  <!-- EN: Do general low-skilled labor at work stations. This includes stonecutting, smelting, and more. -->
+  <Crafting.description>Занаятчията извършва примитивни работи като изработване на прости сечива и оръжия, дялане на камъни, претопяване на предмети и др.</Crafting.description>
+  <!-- EN: crafting -->
+  <Crafting.gerundLabel>Занаятчия</Crafting.gerundLabel>
+  <!-- EN: craft -->
+  <Crafting.labelShort>Занаятчия</Crafting.labelShort>
+  <!-- EN: Crafter -->
+  <Crafting.pawnLabel>Занаятчия</Crafting.pawnLabel>
+  <!-- EN: Craft at -->
+  <Crafting.verb>изработва</Crafting.verb>
+  
+  <!-- EN: Treat the sick, bring them food, cheer them up, and perform assigned surgeries. Doctors will care for both colonists and prisoners. -->
+  <Doctor.description>Лекуване и обгрижване на пациентите. Докторите се грижат както за заселници, така и за затворници.</Doctor.description>
+  <!-- EN: doctoring -->
+  <Doctor.gerundLabel>Обгрижване</Doctor.gerundLabel>
+  <!-- EN: doctor -->
+  <Doctor.labelShort>Доктор</Doctor.labelShort>
+  <!-- EN: Doctor -->
+  <Doctor.pawnLabel>Доктор</Doctor.pawnLabel>
+  <!-- EN: Care for -->
+  <Doctor.verb>лекувам</Doctor.verb>
+  
+  <!-- EN: Extinguish fires in the colony. -->
+  <Firefighter.description>Загася огън в основната зона на колонията.</Firefighter.description>
+  <!-- EN: firefighting -->
+  <Firefighter.gerundLabel>Борба с огъня</Firefighter.gerundLabel>
+  <!-- EN: firefight -->
+  <Firefighter.labelShort>Пожарникар</Firefighter.labelShort>
+  <!-- EN: Firefighter -->
+  <Firefighter.pawnLabel>Пожарникар</Firefighter.pawnLabel>
+  <!-- EN: Extinguish -->
+  <Firefighter.verb>Загаси</Firefighter.verb>
+  
+  <!-- UNUSED -->
+  <Flicker.labelShort>Вкл/изкл.</Flicker.labelShort>
+  <Flicker.pawnLabel>Вкл/изкл.</Flicker.pawnLabel>
+  <Flicker.gerundLabel>Вкл/изкл.</Flicker.gerundLabel>
+  <Flicker.verb>Вкл/изкл.</Flicker.verb>
+  <Flicker.description>Включване или изключване на механизми. Заселниците, на които е зададена тази работа ще отидат до макриран обект (напр. огнева кула) за да го активират или деактивират.</Flicker.description>
+  
+  <!-- EN: Plant seeds, harvest crops, and forage for wild plants. -->
+  <Growing.description>Градинарят засява зони за сеене и събира реколтата.</Growing.description>
+  <!-- EN: growing -->
+  <Growing.gerundLabel>градинар</Growing.gerundLabel>
+  <!-- EN: grow -->
+  <Growing.labelShort>Градинар</Growing.labelShort>
+  <!-- EN: Grower -->
+  <Growing.pawnLabel>Градинар</Growing.pawnLabel>
+  <!-- EN: Grow -->
+  <Growing.verb>засявам</Growing.verb>
+  
+  <!-- EN: Tame, train, harvest resources from and slaughter animals. -->
+  <Handling.description>Опитомява диви животни, обучава питомни, или извлича ресурси от домашни животни (напр. мляко).</Handling.description>
+  <!-- EN: handling -->
+  <Handling.gerundLabel>Дресировка</Handling.gerundLabel>
+  <!-- EN: handle -->
+  <Handling.labelShort>Дресьор</Handling.labelShort>
+  <!-- EN: Handler -->
+  <Handling.pawnLabel>Дресьор</Handling.pawnLabel>
+  <!-- EN: Handle -->
+  <Handling.verb>дресира</Handling.verb>
+  
+  <!-- EN: Carry things to where they need to be. -->
+  <Hauling.description>Пренася различни предмети в складовете, към които принадлежат.</Hauling.description>
+  <!-- EN: hauling -->
+  <Hauling.gerundLabel>пренасяне</Hauling.gerundLabel>
+  <!-- EN: haul -->
+  <Hauling.labelShort>Носач</Hauling.labelShort>
+  <!-- EN: Hauler -->
+  <Hauling.pawnLabel>Носач</Hauling.pawnLabel>
+  <!-- EN: Haul -->
+  <Hauling.verb>носи</Hauling.verb>
+  
+  <!-- EN: Kill animals which are designated to be hunted. -->
+  <Hunting.description>Убива маркираните животни и ги носи до склад.</Hunting.description>
+  <!-- EN: hunting -->
+  <Hunting.gerundLabel>ловува</Hunting.gerundLabel>
+  <!-- EN: hunt -->
+  <Hunting.labelShort>Ловец</Hunting.labelShort>
+  <!-- EN: Hunter -->
+  <Hunting.pawnLabel>Ловец</Hunting.pawnLabel>
+  <!-- EN: Hunt -->
+  <Hunting.verb>ловувам</Hunting.verb>
+  
+  <!-- EN: Digging and drilling. -->
+  <Mining.description>Миньорът копае камъни или извлича ресурси от избраните клетки.</Mining.description>
+  <!-- EN: mining -->
+  <Mining.gerundLabel>копае</Mining.gerundLabel>
+  <!-- EN: mine -->
+  <Mining.labelShort>Миньор</Mining.labelShort>
+  <!-- EN: Miner -->
+  <Mining.pawnLabel>Миньор</Mining.pawnLabel>
+  <!-- EN: Mine -->
+  <Mining.verb>копая</Mining.verb>
+  
+  <!-- EN: Go to a medical bed for treatment if you have an immediately life-threatening health condition. -->
+  <Patient.description>TODO</Patient.description>
+  <!-- EN: patienting -->
+  <Patient.gerundLabel>TODO</Patient.gerundLabel>
+  <!-- EN: patient -->
+  <Patient.labelShort>TODO</Patient.labelShort>
+  <!-- EN: Patient -->
+  <Patient.pawnLabel>TODO</Patient.pawnLabel>
+  <!-- EN: Become patient -->
+  <Patient.verb>TODO</Patient.verb>
+  
+  <!-- EN: Rest in bed to recuperate from not-immediately-life-threatening medical problems. -->
+  <PatientBedRest.description>Кара заселниците да си почиват от болести, които не са опасни за живота в медицинско легло (или собствено, ако липсва медицинско).</PatientBedRest.description>
+  <!-- EN: resting in bed -->
+  <PatientBedRest.gerundLabel>На легло</PatientBedRest.gerundLabel>
+  <!-- EN: bed rest -->
+  <PatientBedRest.labelShort>На легло</PatientBedRest.labelShort>
+  <!-- EN: Bed rester -->
+  <PatientBedRest.pawnLabel>На легло</PatientBedRest.pawnLabel>
+  <!-- EN: Become patient -->
+  <PatientBedRest.verb>На легло е</PatientBedRest.verb>
+  
+  <!-- UNUSED -->
+  <PatientEmergency.labelShort>Пациент</PatientEmergency.labelShort>
+  <PatientEmergency.pawnLabel>Пациент</PatientEmergency.pawnLabel>
+  <PatientEmergency.gerundLabel>Пациент</PatientEmergency.gerundLabel>
+  <PatientEmergency.verb>стани пациент</PatientEmergency.verb>
+  <PatientEmergency.description>При наранявания и опасни за живота болести, заселникът ще приеме роля на пациент и ще отиде в най-близкото болнично легло (или собствено, ако липсва медицинско).</PatientEmergency.description>
+  
+  <!-- EN: Cut or harvest plants as designated. -->
+  <PlantCutting.description>Дърварят сече дървета и събира горски пловоде (напр. ягоди), които растат по различни храсти.</PlantCutting.description>
+  <!-- EN: plant cutting -->
+  <PlantCutting.gerundLabel>дървосекач</PlantCutting.gerundLabel>
+  <!-- EN: plant cut -->
+  <PlantCutting.labelShort>Дървар</PlantCutting.labelShort>
+  <!-- EN: Plant cutter -->
+  <PlantCutting.pawnLabel>Дървар</PlantCutting.pawnLabel>
+  <!-- EN: Cut -->
+  <PlantCutting.verb>сека</PlantCutting.verb>
+  
+  <!-- UNUSED -->
+  <Repair.labelShort>Механик</Repair.labelShort>
+  <Repair.pawnLabel>Механик</Repair.pawnLabel>
+  <Repair.gerundLabel>поправя</Repair.gerundLabel>
+  <Repair.verb>поправям</Repair.verb>
+  <Repair.description>Поправя повредени или поразени обекти и постройки.</Repair.description>
+  
+  <!-- EN: Perform research work. -->
+  <Research.description>Извършва изследователски проекти.</Research.description>
+  <!-- EN: researching -->
+  <Research.gerundLabel>проучване</Research.gerundLabel>
+  <!-- EN: research -->
+  <Research.labelShort>Учен</Research.labelShort>
+  <!-- EN: Researcher -->
+  <Research.pawnLabel>Учен</Research.pawnLabel>
+  <!-- EN: Research at -->
+  <Research.verb>проучва</Research.verb>
+  
+  <!-- EN: Create weapons and tools from raw materials, either as a blacksmith or by machining. Also repair mechanoids, if the colonist is a mechanitor. -->
+  <Smithing.description>Ковачът изработва оръжия и сечива от различни материали.</Smithing.description>
+  <!-- EN: smithing -->
+  <Smithing.gerundLabel>коване</Smithing.gerundLabel>
+  <!-- EN: smith -->
+  <Smithing.labelShort>Ковач</Smithing.labelShort>
+  <!-- EN: Smith -->
+  <Smithing.pawnLabel>Ковач</Smithing.pawnLabel>
+  <!-- EN: Smith at -->
+  <Smithing.verb>кове</Smithing.verb>
+  
+  <!-- EN: Create apparel from raw materials. -->
+  <Tailoring.description>Шивачът изработва дрехи от кожи, памук и други материали.</Tailoring.description>
+  <!-- EN: tailoring -->
+  <Tailoring.gerundLabel>шиене</Tailoring.gerundLabel>
+  <!-- EN: tailor -->
+  <Tailoring.labelShort>Шивач</Tailoring.labelShort>
+  <!-- EN: Tailor -->
+  <Tailoring.pawnLabel>Шивач</Tailoring.pawnLabel>
+  <!-- EN: Tailor at -->
+  <Tailoring.verb>шия</Tailoring.verb>
+  
+  <!-- EN: Manage, feed, chat with, and recruit prisoners. -->
+  <Warden.description>Занимание, обгижване и вербуване на затворници.</Warden.description>
+  <!-- EN: wardening -->
+  <Warden.gerundLabel>Надзирава</Warden.gerundLabel>
+  <!-- EN: warden -->
+  <Warden.labelShort>Надзирател</Warden.labelShort>
+  <!-- EN: Warden -->
+  <Warden.pawnLabel>Надзирател</Warden.pawnLabel>
+  <!-- EN: Handle -->
+  <Warden.verb>надзиравам</Warden.verb>
+  
+</LanguageData>

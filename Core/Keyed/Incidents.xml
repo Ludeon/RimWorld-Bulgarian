@@ -1,0 +1,267 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+
+  <!-- EN: Mad {ANIMAL_labelShort} -->
+  <LetterLabelAnimalInsanitySingle>Бясно животно</LetterLabelAnimalInsanitySingle>
+  <!-- EN: A local {ANIMAL_label} has gone mad. It will attack everyone it sees. -->
+  <AnimalInsanitySingle>Животно, {0}, е полудяло и ще нападне всеки, който види.</AnimalInsanitySingle>
+  <!-- EN: Mad {0} -->
+  <LetterLabelAnimalInsanityMultiple>Бесни животни!</LetterLabelAnimalInsanityMultiple>
+  <!-- EN: Some sort of psychic wave has swept over the landscape. Your colonists are okay, but...\n\nIt seems many of the {0} in the area have been driven insane. -->
+  <AnimalInsanityMultiple>Някаква вид психо вълна премина през земята. Заселниците са добре, но...\n\nИзглежда, повечето представители на вида {0} са полудели.</AnimalInsanityMultiple>
+
+  <!-- EN: Blight: {PLANTDEF_labelPlural} -->
+  <LetterLabelCropBlight>Листни въшки</LetterLabelCropBlight>
+  <!-- EN: Blight has been discovered on the {PLANTDEF_labelPlural}!
+\nYou should cut or burn the affected plants before the blight spreads. -->
+  <LetterCropBlight>Мистериозни листни въшки са унищожили реколтата ти! Трябва да ги изрежете или изгаряте преди да засегне цялата реколта.</LetterCropBlight>
+
+  <!-- EN: Miracle -->
+  <LetterLabelMiracleHeal>Чудо</LetterLabelMiracleHeal>
+  <!-- EN: {0} has experienced a miraculous recovery! -->
+  <MiracleHeal>{0} преживя чудотворно изцеление!</MiracleHeal>
+
+  <!-- Enemy raids -->
+  <!-- EN: One of the {LEADER_factionPawnsPlural} - {LEADER_labelShort}, is the leader of the faction. -->
+  <EnemyRaidLeaderPresent>Един от {1}, е лидер на фракция.</EnemyRaidLeaderPresent>
+
+  <!-- Friendly raids -->
+  <!-- EN: One of the {LEADER_factionPawnsPlural} - {LEADER_labelShort}, is the leader of the faction. -->
+  <FriendlyRaidLeaderPresent>Един от {1}, е лидер на фракция.</FriendlyRaidLeaderPresent>
+
+  <!-- EN: Transport pod crash -->
+  <LetterLabelRefugeePodCrash>Спасителна капсула</LetterLabelRefugeePodCrash>
+  <!-- EN: {PAWN_titleIndef} named {PAWN_nameDef} is crashing in a transport pod nearby. If {PAWN_pronoun} survives the impact, {PAWN_pronoun} will be badly wounded. -->
+  <RefugeePodCrash>[PAWN_title] под име [PAWN_nameDef] падна недалеч в спасителна капсула.\n\nАко [PAWN_pronoun] е оцелял след падането, вероятно то ще е сериозно ранен.</RefugeePodCrash>
+  <!-- EN: {PAWN_nameDef} is a child of {AGE}. -->
+  <RefugeePodCrash_Child>TODO</RefugeePodCrash_Child>
+  <!-- EN: {PAWN_nameDef} is not affiliated with any faction. You can rescue {PAWN_objective} and hope {PAWN_pronoun} joins freely, or capture {PAWN_objective} for recruitment or slavery purposes. -->
+  <RefugeePodCrash_Factionless>TODO</RefugeePodCrash_Factionless>
+  <!-- EN: {PAWN_nameDef} is from your enemy {PAWN_factionName}. You can capture {PAWN_objective} for recruitment or slavery purposes. -->
+  <RefugeePodCrash_Hostile>Може да хванете [PAWN_objective] в робство или за вербуване. [PAWN_pronoun] — от фракция [PAWN_factionName]</RefugeePodCrash_Hostile>
+  <!-- EN: {PAWN_nameDef} is from {PAWN_factionName}. If {PAWN_pronoun} returns home safely, {PAWN_pronoun} will spread goodwill between your factions.\n\nYou can also capture {PAWN_objective} for recruitment or slavery purposes, but this will anger {PAWN_possessive} faction. -->
+  <RefugeePodCrash_NonHostile>Внимание: [PAWN_nameDef] — от фракция [PAWN_factionName]. Ако хванете [PAWN_objective], ще станете врагове, ако спасявате и излекувате [PAWN_objective], отношенията с фракцията ще се подобрят.</RefugeePodCrash_NonHostile>
+
+  <!-- EN: Wanderer joins: {PAWN_nameDef} -->
+  <LetterLabelWandererJoins>TODO</LetterLabelWandererJoins>
+  <!-- EN: A {PAWN_title} named {PAWN_nameDef} has arrived and wants to join the colony.\n\n[PAWN_pronoun] is willing to contribute, but will not leave voluntarily, claiming to have nowhere else to go. You can choose to turn {PAWN_objective} down and send {PAWN_objective} away. However, your colonists will be disturbed at sending someone away in need. -->
+  <LetterWandererJoins>TODO</LetterWandererJoins>
+
+  <!-- EN: Cargo pods -->
+  <LetterLabelCargoPodCrash>Товарни контейнери</LetterLabelCargoPodCrash>
+  <!-- EN: You have detected a cluster of cargo pods crashing nearby.\n\nPerhaps you'll find something useful in the wreckage. -->
+  <CargoPodCrash>Засякохте няколко товарни контейнери, паднали наблизо.\n\nВъзможно е да намери нещо полезно в отломките.</CargoPodCrash>
+
+  <!-- EN: an electrical conduit -->
+  <AnElectricalConduit>ел. инсталация</AnElectricalConduit>
+  <!-- EN: A fault in {0} has caused a short circuit. -->
+  <ShortCircuit>Неизправност в {0} предизвика късо съединение.</ShortCircuit>
+  <!-- EN: A fault in {0} has caused a short circuit which started a fire. -->
+  <ShortCircuitStartedFire>Неизправност в {0} предизвика късо съединение, което причини пожар.</ShortCircuitStartedFire>
+  <!-- EN: All {0} Wd of energy in the connected batteries has been discharged in an electrical explosion. -->
+  <ShortCircuitDischargedEnergy>Всичките {0} Вт. дни енергия в свързваните акумулаторни батерии са изгубени.</ShortCircuitDischargedEnergy>
+  <!-- EN: This large amount of power has created an explosion of considerable size. -->
+  <ShortCircuitWasLarge>Голямото количество енергия доведе до изригване, силен трясък и пожар.</ShortCircuitWasLarge>
+  <!-- EN: That really is a huge explosion. Wow. -->
+  <ShortCircuitWasHuge>Това беше наистина огромна експлозия! Exa!</ShortCircuitWasHuge>
+
+  <!-- EN: A trade ship is passing nearby.\n\nThey are known as {0}. They are a {1}.\n\n{2} -->
+  <TraderArrival>Търговски кораб «{0}» минава наблизо.\n\nТе са {1}.</TraderArrival>
+  <!-- EN: They're affiliated with {FACTION_name}. -->
+  <TraderArrivalFromFaction>TODO</TraderArrivalFromFaction>
+  <!-- EN: They are not affiliated with any faction. -->
+  <TraderArrivalNoFaction>TODO</TraderArrivalNoFaction>
+
+  <!-- EN: A {PAWN_title} from {1} is passing by. {PAWN_pronoun} is named {PAWN_nameFull}. -->
+  <SingleTravelerPassing>{0} от фракция {1} минава наблизо.\n\n[PAWN_pronoun] се казва {2}.</SingleTravelerPassing>
+  <!-- EN: A group of travelers from {0} are passing by. -->
+  <GroupTravelersPassing>Група пътешественици от фракция {0} минават наблизо.</GroupTravelersPassing>
+
+  <!-- EN: Visitor -->
+  <LetterLabelSingleVisitorArrives>Гост</LetterLabelSingleVisitorArrives>
+  <!-- EN: {PAWN_titleIndef} from {1} is visiting the colony.\n\n{PAWN_pronoun} is named {PAWN_nameFull}.{3}{4} -->
+  <SingleVisitorArrives>{0} от фракция {1} посещава колонията.\n\n[PAWN_pronoun] се казва {2}.{3}{4}</SingleVisitorArrives>
+  <!-- EN: {PAWN_pronoun} seems to have a few items to trade. -->
+  <SingleVisitorArrivesTraderInfo>\n\nИзглежа, [PAWN_pronoun] има някой предмети за обмен.</SingleVisitorArrivesTraderInfo>
+  <!-- EN: {PAWN_pronoun} is the leader of the faction. -->
+  <SingleVisitorArrivesLeaderInfo>\n\n[PAWN_pronoun] е лидер на фракция.</SingleVisitorArrivesLeaderInfo>
+  <!-- EN: Visitors -->
+  <LetterLabelGroupVisitorsArrive>Гости</LetterLabelGroupVisitorsArrive>
+  <!-- EN: A group from {0} are visiting the colony.{1}{2} -->
+  <GroupVisitorsArrive>Група от фракция {0} посещават колонията ви.{1}{2}</GroupVisitorsArrive>
+  <!-- EN: They seem to have a few items to trade. -->
+  <GroupVisitorsArriveTraderInfo>\n\nИзглежда, имат няколко предмети за обмен.</GroupVisitorsArriveTraderInfo>
+  <!-- EN: One of the visitors - {1_labelShort}, is the leader of the faction. -->
+  <GroupVisitorsArriveLeaderInfo>\n\nЕдин от гостите, {0}, — е лидер на фракцията.</GroupVisitorsArriveLeaderInfo>
+  <!-- EN: Visitors from {0} are leaving. -->
+  <VisitorsLeaving>Гости от фракция {0} си тръгват.</VisitorsLeaving>
+
+  <!-- EN: Manhunter pack -->
+  <LetterLabelManhunterPackArrived>Животни-човекоядни</LetterLabelManhunterPackArrived>
+  <!-- EN: A pack of man-hunting {0} have entered the area! Driven insane by the disease known as scaria, they will roam the region, hunting for humanoid flesh.\n\nThey won't attack doors unless they see someone go through the door. Hide inside and you'll be safe. They also won't attack powered-off turrets, so turn your turrets off to save them.\n\nThe {0} will leave the area in one or two days. You can hide and wait them out, or fight them. -->
+  <ManhunterPackArrived>Глутница от агресивни животни ({0}) навлязоха в територията ти. Те жадуват за човешко месо.\n\nТези животни няма да преминат през вратите, така че сте в безопасност вътре. Също така няма да нападат турелите, ако сте ги изключили предварително.\n\nИзчакайте няколко дни и животните ще напуснат колонията ви.</ManhunterPackArrived>
+  
+  <!-- Crashed ship part-->
+  <!-- EN: The {SOURCE_label} has emitted a psychic pulse that has driven nearby animals mad. -->
+  <MessageAnimalInsanityPulse>Древно съоръжение излъчва психоактивен импулс, която предизвиква ярост у всяко животно.</MessageAnimalInsanityPulse>
+  <!-- EN: The crashed ship part has emitted a focused psychic pulse that has driven colonist {0} insane. -->
+  <LetterShipPartDroveColonistInsane>Част от разбития кораб излъчваше целенасочен психоактивен импулс, и ваш заселник {0} е полудял.</LetterShipPartDroveColonistInsane>
+  <!-- EN: Awoke {0} days ago -->
+  <AwokeDaysAgo>Събуден преди {0} дни</AwokeDaysAgo>
+  <!-- EN: Activated {0} days ago -->
+  <ActivatedDaysAgo>TODO</ActivatedDaysAgo>
+  <!-- EN: Opened {0} days ago -->
+  <OpenedDaysAgo>TODO</OpenedDaysAgo>
+  <!-- EN: Psychic drone level: {0} -->
+  <PsychicDroneLevel>Ниво на жужене {0}</PsychicDroneLevel>
+  <!-- EN: Drone intensifies -->
+  <LetterLabelPsychicDroneLevelIncreased>жуженето се засилва</LetterLabelPsychicDroneLevelIncreased>
+  <!-- EN: The crashed ship part is now emanating a more powerful kind of psychic drone. Every {0} humanlike in the area now feels more disturbed, terrified, and paranoid. -->
+  <LetterPsychicDroneLevelIncreased>Наближава по-мощен вид психическо жужене от частите на разбития кораба. Всеки човек в тази местност ще се чувства обезпокоен, уплашен и мнителен.</LetterPsychicDroneLevelIncreased>
+  
+  <!-- Agent revealed -->
+  <!-- EN: Agent -->
+  <LetterLabelAgentRevealed>Шпионин</LetterLabelAgentRevealed>
+  <!-- EN: {0} has been revealed as an agent of your enemy {1}.\n\nThey are attempting to escape now. -->
+  <LetterAgentRevealed>Вражески шпионин {0} от фракция {1} е разкрит.\n\nСега се опитва да избяга.</LetterAgentRevealed>
+
+  <!-- Beavers -->
+  <!-- EN: Beavers! -->
+  <LetterLabelBeaversArrived>Бобри!</LetterLabelBeaversArrived>
+  <!-- EN: A group of hungry alphabeavers has just arrived.\n\nTry to eliminate them before they decimate every last source of wood in the region. -->
+  <BeaversArrived>Група от алфа бобри е била видяна.\n\nОтървете се от тях, преди да унищожат последното дърво в тази местност.</BeaversArrived>
+  
+  <!-- Self-tame -->
+  <!-- EN: {1_kind} self-tamed -->
+  <LetterLabelAnimalSelfTame>Опитомено животно</LetterLabelAnimalSelfTame>
+  <!-- EN: {0} has become tame. -->
+  <LetterAnimalSelfTame>Животно, {0}, е опитомено.</LetterAnimalSelfTame>
+  <!-- EN: {0} has become tame. It is now designated {ANIMAL_nameFull}. -->
+  <LetterAnimalSelfTameAndNameNumerical>Това животно, {0}, — сега е питомец на колонистите. Той получи име {1}.</LetterAnimalSelfTameAndNameNumerical>
+  <!-- EN: {0} has become tame. Colonists have decided to name it {ANIMAL_nameFull}. -->
+  <LetterAnimalSelfTameAndName>Животно, {0}, е опитомено. Заселниците решили да го нарекат {1}.</LetterAnimalSelfTameAndName>
+
+  <!-- Farm animals wander in -->
+  <!-- EN: {0} join -->
+  <LetterLabelFarmAnimalsWanderIn>Присъединени животни</LetterLabelFarmAnimalsWanderIn>
+  <!-- EN: A group of {0}, abandoned or lost, have wandered into the area.\n\nThey seem accustomed to human contact and are joining the colony. -->
+  <LetterFarmAnimalsWanderIn>Група {0}, изоставени или загубени, влязоха в тази местност. \n\nОчевидно са свикнали с хората и се присъединиха към колонията.</LetterFarmAnimalsWanderIn>
+  
+  <!-- Thrumbo passes -->
+  <!-- EN: Rare thrumbos -->
+  <LetterLabelThrumboPasses>Редки тръмбовци</LetterLabelThrumboPasses>
+  <!-- EN: A small herd of thrumbos have wandered into the area.\n\nPeaceful by nature, these rare creatures are extremely dangerous when confronted. Some traders are willing to pay a lot of money for their precious leather and horn.\n\nThrumbos will leave the area in a few days. -->
+  <LetterThrumboPasses>Малко стадо тръмбовци се скита в района.\n\nПо своя природа тези същества са редки и миролюбиви, обаче са изключително опасни при стълкновение. Някой търговци са готови да заплатят огромна сума за тяхната кожа и рога.\n\nТръмбовците ще напуснат тази зона в следващите дни.</LetterThrumboPasses>
+  
+  <!-- Trader caravan -->
+  <!-- EN: {1} from {0} -->
+  <LetterLabelTraderCaravanArrival>{1} от фракция {0}</LetterLabelTraderCaravanArrival>
+  <!-- EN: A caravan from {0} is approaching. They are a {1}. -->
+  <LetterTraderCaravanArrival>Приближава керван от фракция {0}. Сред тях е {1}.\n\nЩе останат в колонията няколко дни, преди да продължат. Можете да ги атакувате, но това ще доведе до война с цялата фракция!</LetterTraderCaravanArrival>
+  <!-- EN: They will hang around the colony for some time before leaving. You can attack them - but this will anger their faction! -->
+  <LetterCaravanArrivalCommonWarning>TODO</LetterCaravanArrivalCommonWarning>
+    
+  <!-- Ransom demand -->
+  <!-- EN: Ransom demand at {0} -->
+  <RansomDemandTitle>Искане за откуп от колония {0}</RansomDemandTitle>
+  <!-- EN: {1} contacts you on radio. They are holding former colonist {PAWN_labelShort} for ransom.\n\nThey're willing to release {PAWN_objective} back to you in exchange for {2} silver. -->
+  <RansomDemand>{1} се свързва с вас. У тях има заложник — {0}, бившия ви заселник.\n\nТе са съгласни да го пуснат HIM обратно към вас за {2} сребро.</RansomDemand>
+  <!-- EN: Accept -->
+  <RansomDemand_Accept>Съгласяване</RansomDemand_Accept>
+  <!-- EN: Reject -->
+  <RansomDemand_Reject>Отказване</RansomDemand_Reject>
+  
+  <!-- Journey-related -->
+  <!-- EN: Ship found -->
+  <EscapeShipFoundLabel>Намерен е кораб</EscapeShipFoundLabel>
+  <!-- EN: You've reached the coordinates sent by (*Name)Charlon Whitestone(/Name) and discovered the hidden starship.\n\nThe ship's reactor is still in deep hibernation mode, so it can't fly yet. You can start it up by interacting with the computer core.\n\n(*Name)Charlon Whitestone(/Name) warns you that the startup process will take about 15 days, and the energy signature will be detectable from a long distance away. This sort of energy signature indicates interstellar flight capability, and will attract gangs of desperate raiders and swarms of deadly mechanoids.\n\nYou will be assaulted with an intensity you've never seen. Make sure your defenses are prepared first. -->
+  <EscapeShipFound>Достигнахте координатите, който ви изпрати Шарлон Вайтстоун и открихте скрития кораб.\n\nБегъл преглед върху реактора разкри, че е невъзможно излитането, тъй като реактора на кораба е неактивен. Трябва да стартирате реактора от компютърното ядро.\n\nШарлон Вайтстоун предупреждава, че процесът на стартиране ще отнеме 15 дни, а мощната електрическа енергия ще се усети отдалеч и ще разкрие местоположението на кораба. Това ще привлече вниманието на различни видове нападатели и ловци на съкровища. Хубаво е да се подготвяте предварително за отбрана преди да стартирате кораба.</EscapeShipFound>
+  <!-- EN: You've reached the coordinates sent by (*Name)Charlon Whitestone(/Name) and discovered the hidden starship.\n\nThe ship's reactor is still in deep hibernation mode, so it can't fly yet. You can start it up by interacting with the computer core.\n\n(*Name)Charlon Whitestone(/Name) warns you that the startup process will take about 15 days. -->
+  <EscapeShipFoundPeaceful>TODO</EscapeShipFoundPeaceful>
+
+  <!-- Caravan meeting -->
+  <!-- EN: Caravan meeting by {0} -->
+  <CaravanMeetingTitle>Среща на кервани в {0}</CaravanMeetingTitle>
+  <!-- EN: {0} has met peacefully with a caravan from {1}. The other caravan is composed of:\n\n{2} -->
+  <CaravanMeeting>Ваш керван се срещна с керван от фракция {0}. В този керван:\n\n{1}</CaravanMeeting>
+  <!-- EN: Trade -->
+  <CaravanMeeting_Trade>Търгувай</CaravanMeeting_Trade>
+  <!-- EN: Attack -->
+  <CaravanMeeting_Attack>Нападни</CaravanMeeting_Attack>
+  <!-- EN: Move on -->
+  <CaravanMeeting_MoveOn>Продължи по пътя</CaravanMeeting_MoveOn>
+  <!-- EN: no caravan members capable of trading -->
+  <CaravanMeeting_TradeIncapable>нито един член не е способен на търговия</CaravanMeeting_TradeIncapable>
+  <!-- EN: need a trader with the title of {0} from {1_name} -->
+  <CaravanMeeting_NoPermit>TODO</CaravanMeeting_NoPermit>
+  
+  <!-- Caravan request -->
+  <!-- EN: Caravan request -->
+  <LetterLabelCaravanRequest>Заяви търговски керван</LetterLabelCaravanRequest>
+  <!-- EN: A nearby settlement, {0}, contacts you with a special trade request. They would like to purchase:\n\n  {1} (worth {2})\n\nIn return, they offer:\n\n  {3} (worth {4})\n\nThis request expires after: {5}\n\nIf you want to make the trade, send a caravan with the requested supplies. The estimated travel time is {6}. You can review this offer by selecting {0} on the world map. -->
+  <LetterCaravanRequest>Един от съседните колонии, {0}, се свързва с вас относно предложение за обмяна. Желаят да получават:\n\n  {1}\n\nВ замяна те предлагат:\n\n  {2}\n\nТова предложение изтича след: {3}\n\nАко искате да сключите сделка, изпратете керван с посочените стоки. Можете да прегледате офертата, като изберете {0} на световната карта.</LetterCaravanRequest>
+  <!-- EN: Requesting: {0} ({2}) ({1} left) -->
+  <CaravanRequestInfo>Искат: {0}, Предлагат: {1} (останали {2})</CaravanRequestInfo>
+  <!-- EN: normal quality or better -->
+  <NormalQualityOrBetter>TODO</NormalQualityOrBetter>
+  <!-- EN: not tainted -->
+  <NotTainted>TODO</NotTainted>
+
+  <!-- Caravan demand -->
+  <!-- EN: Caravan demand by {0} -->
+  <CaravanDemandTitle>Керван е попаднал в засада</CaravanDemandTitle>
+  <!-- EN: {0} has been ambushed by a group of {2} {4} from {1}. They will attack unless you give them:\n\n{3} -->
+  <CaravanDemand>Ваш керван е попадна в засада {3} от фракция {0}! Има {1} човека. Ще ви атакуват, ако не предприемате нещо:\n\n{2}</CaravanDemand>
+  <!-- EN: Give and pass -->
+  <CaravanDemand_Give>Give and pass</CaravanDemand_Give>
+  <!-- EN: Refuse and fight -->
+  <CaravanDemand_Fight>Откажи и се приготви за бой</CaravanDemand_Fight>
+
+  <!-- Site no longer hostile -->
+  <!-- EN: Quest no longer available -->
+  <LetterLabelSiteNoLongerHostile>Задачата вече не е налице</LetterLabelSiteNoLongerHostile>
+  <!-- EN: Quests no longer available -->
+  <LetterLabelSiteNoLongerHostileMulti>Задачата вече не е налице</LetterLabelSiteNoLongerHostileMulti>
+  <!-- EN: Because you are no longer hostile with {0}, the {1} site is no longer available. -->
+  <LetterSiteNoLongerHostile>Сега като фракция {0} вече не е ваш враг, не може да посетите това място {1}.</LetterSiteNoLongerHostile>
+  <!-- EN: Because you are no longer hostile with {0}, the following sites are no longer available -->
+  <LetterSiteNoLongerHostileMulti>Сега като фракция {0} вече не е ваш враг, не може да посетите тези места</LetterSiteNoLongerHostileMulti>
+
+  <!-- Quest asker faction hostile -->
+  <!-- EN: Quest failed -->
+  <LetterLabelQuestAskerFactionHostile>TODO</LetterLabelQuestAskerFactionHostile>
+  <!-- EN: The quest is now incompletable because {FACTION_name} is hostile. -->
+  <LetterQuestAskerFactionHostile>TODO</LetterQuestAskerFactionHostile>
+
+  <!-- Quest asker captured -->
+  <!-- EN: Quest failed -->
+  <LetterLabelQuestAskerCaptured>TODO</LetterLabelQuestAskerCaptured>
+  <!-- EN: The quest is now incompletable because {SUBJECT_definite} has been captured. -->
+  <LetterQuestAskerCaptured>TODO</LetterQuestAskerCaptured>
+
+  <!-- Quest asker died -->
+  <!-- EN: Quest failed -->
+  <LetterLabelQuestAskerDied>TODO</LetterLabelQuestAskerDied>
+  <!-- EN: The quest is now incompletable because {SUBJECT_definite} has died. -->
+  <LetterQuestAskerDied>TODO</LetterQuestAskerDied>
+
+  <!-- UNUSED -->
+  <RefugeePodCrash_NonHostileOrFactionless>Може да спасявате [PAWN_objective] и после да го освободите или да хванете [PAWN_objective], за да може по-късно да ги вербувате или да поробите</RefugeePodCrash_NonHostileOrFactionless>
+  <LetterLabelWandererJoin>Попълнение</LetterLabelWandererJoin>
+  <WandererJoin>В колонията ви е дошъл нов {0}.\n\n[PAWN_possessive] се казва [PAWN_nameDef], и [PAWN_pronoun] {1}.</WandererJoin>
+  <LetterLabelPsychicDrone>Жужене</LetterLabelPsychicDrone>
+  <LetterIncidentPsychicDrone>Главоболието пронизва черепите на колонистите като пирон!\n\nПсихоактивно жужене идваща от някое далечен излъчвател, прониква у тази местност с ненавист. Изглежда, че честота на излъчването засяга само {0}. В следващите няколко дни, тяхното настроение ще бъде малко по-лошо</LetterIncidentPsychicDrone>
+  <LetterLabelPsychicSoothe>Умиротворителят</LetterLabelPsychicSoothe>
+  <LetterIncidentPsychicSoothe>Вълна от блаженство се впусна в колонията!\n\nМощен излъчвател от някое далечен генератор на щастието прониква в тази местност. Изглежда, че честота на излъчването засяга само {0}. В следващите няколко дни, тяхното настроение ще бъде малко по-добро.</LetterIncidentPsychicSoothe>
+  <RefugeeChasedTitle>Колония {0} преследва бежанец</RefugeeChasedTitle>
+  <RefugeeChasedInitial>[PAWN_title] с име [PAWN_nameDef], бяга и търси помощ! [PAWN_pronoun] говори, че [PAWN_possessive] преследван {2} от фракция {3}.\n\n{0} умолява за помощ и в замяна предлага да се присъедини към колонията. [PAWN_objective] биологическа възраст — {4} год.\n\nАко сте съгласен [PAWN_possessive] да приемате {0}, ще бъдете атакуван от {2}, който преследват н[PAWN_possessive].</RefugeeChasedInitial>
+  <RefugeeChasedInitial_Accept>Предложи укритие</RefugeeChasedInitial_Accept>
+  <RefugeeChasedInitial_Reject>Игнорирай това съобщение</RefugeeChasedInitial_Reject>
+  <RefugeeChasedRejected>{0} отчаяно крещи от хъхрещия говорител, докато не прекъснахте връзката.</RefugeeChasedRejected>
+  <LetterLabelBuildingBrokenDown>Повреда: {0}</LetterLabelBuildingBrokenDown>
+  <LetterBuildingBrokenDown>Един от механизмите, {0}, е повреден. То няма да работи, докато заселниците не го поправят.</LetterBuildingBrokenDown>
+  <JourneyOffer>Дружелюбно настроен ИИ, назовава себе си като Шарлон Вайтстоун, ви изпрати съобщение!\n\nТой съобщава, че на тази планета има скрит кораб и ви дава координатите на местоположението.\n\nАко успеете да се доберете до кораба, Шарлон ще ви отведе от този свят до далечните звезди.</JourneyOffer>
+  <EscapeShipLostLabel>Корабът е унищожен</EscapeShipLostLabel>
+  <EscapeShipLost>Шарлон Вайтстоун изпраща съобщение.\n\nЗабелязал е, че сте изгубили контрол над кораба. За да не попадне кораба в неподходящи ръце, той е стартирал механизма за самоунищожение. От кораба е останал само един голям кратер.\n\nИзглежда ще трябва да намерите друг начин да напускате планетата.</EscapeShipLost>
+
+</LanguageData>

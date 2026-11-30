@@ -1,0 +1,140 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: became lover -->
+  <BecameLover.label>Влюбване</BecameLover.label>
+  <!-- EN:
+    <li>tale_noun->[PURSUER_nameDef] and [ACCEPTER_nameDef] becoming lovers</li>
+    <li>image->[PURSUER_nameFull] whispering sweet nothings into [ACCEPTER_nameFull]'s ear [circumstance_group]</li>
+    <li>image->[PURSUER_nameFull] leading [ACCEPTER_nameFull] by the hand into bed [circumstance_group]</li>
+    <li>image->[PURSUER_nameFull] gambolling in bed with [ACCEPTER_nameFull] [circumstance_group]</li>
+    <li>image->[PURSUER_nameFull] deeply kissing [ACCEPTER_nameFull] [circumstance_group]</li>
+    <li>circumstance_phrase->in an unrealistically large bed</li>
+    <li>circumstance_phrase->between the sheets</li>
+    <li>circumstance_phrase->with few clothes in sight</li>
+    <li>circumstance_phrase->while both are drenched in sweat</li>
+    <li>desc_sentence->[PURSUER_nameDef] is snuggling up against [ACCEPTER_nameDef].</li>
+    <li>desc_sentence->[PURSUER_nameDef] is locking eyes with [ACCEPTER_nameDef].</li>
+    <li>desc_sentence->[PURSUER_nameDef] is blowing air at [ACCEPTER_nameDef].</li>
+    <li>desc_sentence->[PURSUER_nameDef] is stylistically bonded with [ACCEPTER_nameDef].</li>
+    <li>desc_sentence->[PURSUER_nameDef] is a near-mirror image of [ACCEPTER_nameDef].</li>
+    <li>desc_sentence->[PURSUER_nameDef] is touching [ACCEPTER_nameDef] aggressively.</li>
+  -->
+  <BecameLover.rulePack.rulesStrings>
+    <li>tale_noun->[firstPawn_nameShortDef] и [secondPawn_nameShortDef] се влюбиха</li>
+    <li>image->[circumstance_group] шепне [firstPawn_nameFull] сладки думи в ухото на [secondPawn_nameFull]</li>
+    <li>image->[circumstance_group] [firstPawn_nameFull] и [secondPawn_nameFull] се разхождат под ръка </li>
+    <li>image->[circumstance_group] [firstPawn_nameFull] и [secondPawn_nameFull] се забавляват в леглото</li>
+    <li>image->[circumstance_group] [firstPawn_nameFull] и [secondPawn_nameFull] се целуват страстно</li>
+    <li>circumstance_phrase->в едно голямо легло</li>
+    <li>circumstance_phrase->пок завивките</li>
+    <li>circumstance_phrase->с малко дрехи</li>
+    <li>circumstance_phrase->обляни в пот</li>
+    <li>desc_sentence->[firstPawn_nameShortDef] се гушка с [secondPawn_nameShortDef].</li>
+    <li>desc_sentence->[firstPawn_nameShortDef] и [secondPawn_nameShortDef] се гледат с любов в очите.</li>
+    <li>desc_sentence->[firstPawn_nameShortDef] захапва леко [secondPawn_nameShortDef] по ухото.</li>
+    <li>desc_sentence->[firstPawn_nameShortDef] изглежда стилистично привързан към [secondPawn_nameShortDef].</li>
+    <li>desc_sentence->[firstPawn_nameShortDef] се намира в близост до [secondPawn_nameShortDef].</li>
+    <li>desc_sentence->[firstPawn_nameShortDef] докосва [secondPawn_nameShortDef] с любов.</li>
+  </BecameLover.rulePack.rulesStrings>
+  
+  <!-- EN: bond developed -->
+  <BondedWithAnimal.label>Създадена връзка</BondedWithAnimal.label>
+  <!-- EN:
+    <li>tale_noun->[HUMAN_nameDef]'s bonding with [ANIMAL_nameDef]</li>
+    <li>image->[HUMAN_nameFull] bonding with [ANIMAL_nameFull] [circumstance_group]</li>
+    <li>image->[HUMAN_nameFull] forming a deep bond with [ANIMAL_nameFull] [circumstance_group]</li>
+    <li>image->[HUMAN_nameFull] realizing [HUMAN_possessive] truly loves [ANIMAL_nameFull] [circumstance_group]</li>
+    <li>circumstance_phrase->while other animals look on</li>
+    <li>circumstance_phrase->while looking into [ANIMAL_nameDef]'s eyes</li>
+    <li>circumstance_phrase->with a sense of satisfaction</li>
+    <li>desc_sentence->[ANIMAL_nameDef] is snuggling up against [HUMAN_nameDef].</li>
+    <li>desc_sentence->[ANIMAL_nameDef] looks sleepy and drunk with love.</li>
+    <li>desc_sentence->[ANIMAL_nameDef] stands tall and looks noble.</li>
+    <li>desc_sentence->[ANIMAL_nameDef] is responding positively.</li>
+  -->
+  <BondedWithAnimal.rulePack.rulesStrings>
+    <li>tale_noun->[human_nameShortDef] създаде връзка с [animal_nameShortDef]</li>
+    <li>image->[human_nameFull] стана собственик на [animal_nameFull] [circumstance_group]</li>
+    <li>image->[human_nameFull] има дълбока връзка с [animal_nameFull] [circumstance_group]</li>
+    <li>image->[human_nameFull] показва [human_possessive] привързаност към [animal_nameFull] [circumstance_group]</li>
+    <li>circumstance_phrase->докато другите животни гледат</li>
+    <li>circumstance_phrase->докато [human_pronoun] гледа в очите на [animal_nameShortDef]</li>
+    <li>circumstance_phrase->с чувство на спокойствие</li>
+    <li>desc_sentence->[animal_nameShortDef] се отърква в [human_nameShortDef].</li>
+    <li>desc_sentence->[animal_nameShortDef] изглежда сънлив и любвеобилен.</li>
+    <li>desc_sentence->[animal_nameShortDef] стои изправен и внушителен.</li>
+    <li>desc_sentence->[animal_nameShortDef] реагира позитивно.</li>
+  </BondedWithAnimal.rulePack.rulesStrings>
+  
+  <!-- EN: breakup -->
+  <Breakup.label>Раздяла</Breakup.label>
+  <!-- EN:
+    <li>tale_noun->the breakup of [DUMPER_nameDef] and [REJECTED_nameDef]</li>
+    <li>image->[DUMPER_nameFull] sitting [REJECTED_nameFull] down for an unpleasant talk [circumstance_group]</li>
+    <li>image->[DUMPER_nameFull] standing at a distance from [REJECTED_nameFull] [circumstance_group]</li>
+    <li>image->[DUMPER_nameFull] pushing [REJECTED_nameFull] out of bed [circumstance_group]</li>
+    <li>image->[DUMPER_nameFull] rejecting a hug from [REJECTED_nameFull] [circumstance_group]</li>
+    <li>circumstance_phrase->in a moment of great sadness</li>
+    <li>circumstance_phrase->as others look away awkwardly</li>
+    <li>circumstance_phrase->as others look on</li>
+    <li>desc_sentence->[REJECTED_nameDef] is sobbing uncontrollably.</li>
+    <li>desc_sentence->[REJECTED_nameDef] is sneering and crying at the same time.</li>
+    <li>desc_sentence->[REJECTED_nameDef] is stony-faced with shock.</li>
+    <li>desc_sentence->[DUMPER_nameDef] is stylistically separated from [REJECTED_nameDef].</li>
+    <li>desc_sentence->[REJECTED_nameDef] has collapsed on the floor in a quivering heap.</li>
+    <li>desc_sentence->[REJECTED_nameDef] is gesticulating angrily at [DUMPER_nameDef].</li>
+  -->
+  <Breakup.rulePack.rulesStrings>
+    <li>tale_noun->раздялата на [firstPawn_nameShortDef] и [secondPawn_nameShortDef]</li>
+    <li>image->[circumstance_group], показва [firstPawn_nameFull] и [secondPawn_nameFull] които водят неприятен разговор</li>
+    <li>image->[circumstance_group], показва [firstPawn_nameFull] и [secondPawn_nameFull] далеч един от друг</li>
+    <li>image->[circumstance_group], изхвърля [firstPawn_nameFull] [secondPawn_nameFull] от леглото си</li>
+    <li>image->[circumstance_group], отказва [firstPawn_nameFull] прегръдката на [secondPawn_nameFull]</li>
+    <li>circumstance_phrase->в момент на голяма тъга</li>
+    <li>circumstance_phrase->докато другите извръщат поглед от неудобство</li>
+    <li>circumstance_phrase->докато другите гледат</li>
+    <li>desc_sentence->[secondPawn_nameShortDef] силно плаче.</li>
+    <li>desc_sentence->[secondPawn_nameShortDef] гледа снизходително.</li>
+    <li>desc_sentence->[secondPawn_nameShortDef] е в шок от случката.</li>
+    <li>desc_sentence->[firstPawn_nameShortDef] е стилистично отдалечен от [secondPawn_nameShortDef].</li>
+    <li>desc_sentence->[secondPawn_nameShortDef] е пресъздаден хленчейки на пода.</li>
+    <li>desc_sentence->[secondPawn_nameShortDef] жестикулира ядосано към [firstPawn_nameShortDef].</li>
+  </Breakup.rulePack.rulesStrings>
+  
+  <!-- EN: marriage -->
+  <Marriage.label>Сватба</Marriage.label>
+  <!-- EN:
+    <li>tale_noun->the marriage of [SPOUSE1_nameDef] and [SPOUSE2_nameDef]</li>
+    <li>image->[SPOUSE1_nameFull] marrying [SPOUSE2_nameFull] [circumstance_group]</li>
+    <li>image->[SPOUSE1_nameFull] saying [SPOUSE1_possessive] marriage vows to [SPOUSE2_nameFull] [circumstance_group]</li>
+    <li>image->[SPOUSE1_nameFull] walking down the aisle with [SPOUSE2_nameFull] [circumstance_group]</li>
+    <li>image->[SPOUSE1_nameFull] holding hands with [SPOUSE2_nameFull] during a marriage ceremony [circumstance_group]</li>
+    <li>circumstance_phrase->in a dignified ceremony</li>
+    <li>circumstance_phrase->while both laugh gaily</li>
+    <li>circumstance_phrase->while others look on solemnly</li>
+    <li>desc_sentence->[SPOUSE1_nameDef] is snuggling up against [SPOUSE2_nameDef].</li>
+    <li>desc_sentence->[SPOUSE1_nameDef] is locking eyes with [SPOUSE2_nameDef].</li>
+    <li>desc_sentence->[SPOUSE1_nameDef] is blowing air at [SPOUSE2_nameDef].</li>
+    <li>desc_sentence->[SPOUSE1_nameDef] is stylistically bonded with [SPOUSE2_nameDef].</li>
+    <li>desc_sentence->[SPOUSE1_nameDef] is a near-mirror image of [SPOUSE2_nameDef].</li>
+    <li>desc_sentence->[SPOUSE1_nameDef] is touching [SPOUSE2_nameDef] aggressively.</li>
+  -->
+  <Marriage.rulePack.rulesStrings>
+    <li>tale_noun->сватбата на [firstPawn_nameShortDef] и [secondPawn_nameShortDef]</li>
+    <li>image->[circumstance_group] [firstPawn_nameFull] се жени за [secondPawn_nameFull]</li>
+    <li>image->[circumstance_group] показва [firstPawn_nameFull] при [firstPawn_possessive] жанитба с[secondPawn_nameFull]</li>
+    <li>image->[circumstance_group] се водят [firstPawn_nameFull] и [secondPawn_nameFull] към олтара</li>
+    <li>image->[circumstance_group] [firstPawn_nameFull] държи за ръката [secondPawn_nameFull] по време на сватбата</li>
+    <li>circumstance_phrase->По време на една великолепна церемония</li>
+    <li>circumstance_phrase->докато двамата се усмихват със задоволство</li>
+    <li>circumstance_phrase->докато другите гледат доволно</li>
+    <li>desc_sentence->[firstPawn_nameShortDef] се прегръща с [secondPawn_nameShortDef].</li>
+    <li>desc_sentence->[firstPawn_nameShortDef] и [secondPawn_nameShortDef] се гледат с любов в очите.</li>
+    <li>desc_sentence->[firstPawn_nameShortDef] захапва леко [secondPawn_nameShortDef] по ухото.</li>
+    <li>desc_sentence->[firstPawn_nameShortDef] изглежда стилистично привързан към [secondPawn_nameShortDef].</li>
+    <li>desc_sentence->[firstPawn_nameShortDef] се намира в близост до [secondPawn_nameShortDef].</li>
+    <li>desc_sentence->[firstPawn_nameShortDef] докосва [secondPawn_nameShortDef] с любов.</li>
+  </Marriage.rulePack.rulesStrings>
+  
+</LanguageData>

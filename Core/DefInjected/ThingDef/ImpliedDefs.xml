@@ -1,0 +1,29 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: труп Мечка гризли -->
+  <Corpse_Bear_Grizzly.label>Мъртва мечка гризли</Corpse_Bear_Grizzly.label>
+  <!-- EN: Мъртво тяло Мечка гризли. -->
+  <Corpse_Bear_Grizzly.description>Труп на убита мечка гризли.</Corpse_Bear_Grizzly.description>
+  
+  <!-- EN: труп Полярна мечка -->
+  <Corpse_Bear_Polar.label>Мъртва бяла мечка</Corpse_Bear_Polar.label>
+  <!-- EN: Мъртво тяло Полярна мечка. -->
+  <Corpse_Bear_Polar.description>Труп на убита бяла мечка.</Corpse_Bear_Polar.description>
+  
+  <!-- EN: труп Гъсеница -->
+  <Corpse_Mech_CentipedeBlaster.label>Мъртва гъсеница</Corpse_Mech_CentipedeBlaster.label>
+  <!-- EN: Мъртво тяло Гъсеница. -->
+  <Corpse_Mech_CentipedeBlaster.description>Неактивна бойна механична гъсеница.</Corpse_Mech_CentipedeBlaster.description>
+  
+  <!-- EN: труп Косач -->
+  <Corpse_Mech_Scyther.label>Мъртъв Косач</Corpse_Mech_Scyther.label>
+  <!-- EN: Мъртво тяло Косач. -->
+  <Corpse_Mech_Scyther.description>Неактивен боен механоид тип Косач.</Corpse_Mech_Scyther.description>
+  
+  <!-- EN: bear meat -->
+  <Meat_Bear_Grizzly.label>Месо от мечка</Meat_Bear_Grizzly.label>
+  <!-- EN: Сурово месо. Може да се готви или да се яде сурово. -->
+  <Meat_Bear_Grizzly.description>Месо от заколена мечка.</Meat_Bear_Grizzly.description>
+  
+</LanguageData>

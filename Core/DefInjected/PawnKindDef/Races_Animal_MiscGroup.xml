@@ -1,0 +1,31 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: alphabeaver -->
+  <Alphabeaver.label>Алфа Бобър</Alphabeaver.label>
+  <Alphabeaver.lifeStages.0.label>Бебе Бобър</Alphabeaver.lifeStages.0.label>
+  <Alphabeaver.lifeStages.1.label>Млад Бобър</Alphabeaver.lifeStages.1.label>
+  <Alphabeaver.lifeStages.2.label>Алфа Бобър</Alphabeaver.lifeStages.2.label>
+  
+  <!-- EN: cobra -->
+  <Cobra.label>Кобра</Cobra.label>
+  <Cobra.lifeStages.0.label>Кобра Бебе</Cobra.lifeStages.0.label>
+  <Cobra.lifeStages.1.label>Млада Кобра</Cobra.lifeStages.1.label>
+  <Cobra.lifeStages.2.label>Кобра</Cobra.lifeStages.2.label>
+  
+  <!-- EN: thrumbo -->
+  <Thrumbo.label>Тръмбо</Thrumbo.label>
+  <!-- EN: thrumbo calf -->
+  <Thrumbo.lifeStages.thrumbo_calf.label>Бебе Тръмбо</Thrumbo.lifeStages.thrumbo_calf.label>
+  <!-- EN: thrumbo calves -->
+  <Thrumbo.lifeStages.thrumbo_calf.labelPlural>TODO</Thrumbo.lifeStages.thrumbo_calf.labelPlural>
+  <Thrumbo.lifeStages.1.label>Младо Тръмбо</Thrumbo.lifeStages.1.label>
+  <Thrumbo.lifeStages.2.label>Алфа Тръмбо</Thrumbo.lifeStages.2.label>
+  
+  <!-- EN: tortoise -->
+  <Tortoise.label>Костенурка</Tortoise.label>
+  <Tortoise.lifeStages.0.label>Малка Костенурка</Tortoise.lifeStages.0.label>
+  <Tortoise.lifeStages.1.label>Млада Костенурка</Tortoise.lifeStages.1.label>
+  <Tortoise.lifeStages.2.label>Костенурка</Tortoise.lifeStages.2.label>
+  
+</LanguageData>

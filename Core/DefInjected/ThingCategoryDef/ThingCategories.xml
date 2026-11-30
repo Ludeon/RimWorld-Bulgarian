@@ -1,0 +1,238 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: animal products -->
+  <AnimalProductRaw.label>Животински продукти</AnimalProductRaw.label>
+  
+  <!-- EN: animals -->
+  <Animals.label>TODO</Animals.label>
+  
+  <!-- EN: apparel -->
+  <Apparel.label>Дрехи</Apparel.label>
+  
+  <!-- EN: armor -->
+  <ApparelArmor.label>TODO</ApparelArmor.label>
+  
+  <!-- EN: misc -->
+  <ApparelMisc.label>TODO</ApparelMisc.label>
+  
+  <!-- EN: noble apparel -->
+  <ApparelNoble.label>TODO</ApparelNoble.label>
+  
+  <!-- EN: utility -->
+  <ApparelUtility.label>TODO</ApparelUtility.label>
+  
+  <!-- EN: headgear -->
+  <ArmorHeadgear.label>TODO</ArmorHeadgear.label>
+  
+  <!-- UNUSED -->
+  <Art.label>Творби</Art.label>
+  
+  <!-- EN: artifacts -->
+  <Artifacts.label>TODO</Artifacts.label>
+  
+  <!-- EN: body parts -->
+  <BodyParts.label>TODO</BodyParts.label>
+  
+  <!-- UNUSED -->
+  <BodyPartsAndImplants.label>Телесни части</BodyPartsAndImplants.label>
+  
+  <!-- EN: archotech -->
+  <BodyPartsArchotech.label>TODO</BodyPartsArchotech.label>
+  
+  <!-- EN: bionic -->
+  <BodyPartsBionic.label>TODO</BodyPartsBionic.label>
+  
+  <!-- EN: mechtech -->
+  <BodyPartsMechtech.label>TODO</BodyPartsMechtech.label>
+  
+  <!-- EN: natural -->
+  <BodyPartsNatural.label>TODO</BodyPartsNatural.label>
+  
+  <!-- EN: prosthetic -->
+  <BodyPartsProsthetic.label>TODO</BodyPartsProsthetic.label>
+  
+  <!-- EN: simple parts -->
+  <BodyPartsSimple.label>TODO</BodyPartsSimple.label>
+  
+  <!-- EN: ultratech -->
+  <BodyPartsUltra.label>TODO</BodyPartsUltra.label>
+  
+  <!-- EN: bookEffects -->
+  <BookEffects.label>TODO</BookEffects.label>
+  
+  <!-- EN: books -->
+  <Books.label>TODO</Books.label>
+  
+  <!-- EN: buildings -->
+  <Buildings.label>TODO</Buildings.label>
+  
+  <!-- EN: art -->
+  <BuildingsArt.label>TODO</BuildingsArt.label>
+  
+  <!-- EN: furniture -->
+  <BuildingsFurniture.label>TODO</BuildingsFurniture.label>
+  
+  <!-- EN: recreation -->
+  <BuildingsJoy.label>TODO</BuildingsJoy.label>
+  
+  <!-- EN: misc -->
+  <BuildingsMisc.label>TODO</BuildingsMisc.label>
+  
+  <!-- EN: power -->
+  <BuildingsPower.label>TODO</BuildingsPower.label>
+  
+  <!-- EN: production -->
+  <BuildingsProduction.label>TODO</BuildingsProduction.label>
+  
+  <!-- EN: security -->
+  <BuildingsSecurity.label>TODO</BuildingsSecurity.label>
+  
+  <!-- EN: special -->
+  <BuildingsSpecial.label>TODO</BuildingsSpecial.label>
+  
+  <!-- EN: temperature -->
+  <BuildingsTemperature.label>TODO</BuildingsTemperature.label>
+  
+  <!-- EN: chunks -->
+  <Chunks.label>Парчета</Chunks.label>
+  
+  <!-- EN: corpses -->
+  <Corpses.label>Трупове</Corpses.label>
+  
+  <!-- EN: animal corpses -->
+  <CorpsesAnimal.label>Животински трупове</CorpsesAnimal.label>
+  
+  <!-- EN: humanlike corpses -->
+  <CorpsesHumanlike.label>Човешки трупове</CorpsesHumanlike.label>
+  
+  <!-- EN: insect corpses -->
+  <CorpsesInsect.label>TODO</CorpsesInsect.label>
+  
+  <!-- EN: mechanoid corpses -->
+  <CorpsesMechanoid.label>Механоидни трупове</CorpsesMechanoid.label>
+  
+  <!-- EN: drugs -->
+  <Drugs.label>TODO</Drugs.label>
+  
+  <!-- EN: eggs (fert.) -->
+  <EggsFertilized.label>Яйца (опл.)</EggsFertilized.label>
+  
+  <!-- EN: eggs (unfert.) -->
+  <EggsUnfertilized.label>Яйца (неопл.)</EggsUnfertilized.label>
+  
+  <!-- EN: meals -->
+  <FoodMeals.label>Ястия</FoodMeals.label>
+  
+  <!-- EN: raw food -->
+  <FoodRaw.label>Сурови храни</FoodRaw.label>
+  
+  <!-- EN: foods -->
+  <Foods.label>Храни</Foods.label>
+  
+  <!-- UNUSED -->
+  <Furniture.label>Мебели</Furniture.label>
+  
+  <!-- EN: grenades -->
+  <Grenades.label>Гранати</Grenades.label>
+  
+  <!-- EN: headgear -->
+  <Headgear.label>Шапки и др.</Headgear.label>
+  
+  <!-- EN: headgear -->
+  <HeadgearNoble.label>TODO</HeadgearNoble.label>
+  
+  <!-- EN: inert relics -->
+  <InertRelics.label>TODO</InertRelics.label>
+  
+  <!-- EN: items -->
+  <Items.label>Предмети</Items.label>
+  
+  <!-- EN: misc -->
+  <ItemsMisc.label>TODO</ItemsMisc.label>
+  
+  <!-- EN: leathers -->
+  <Leathers.label>Кожи</Leathers.label>
+  
+  <!-- EN: manufactured -->
+  <Manufactured.label>Изработени предмети</Manufactured.label>
+  
+  <!-- EN: meat -->
+  <MeatRaw.label>Месо</MeatRaw.label>
+  
+  <!-- EN: medicine -->
+  <Medicine.label>Лекарства</Medicine.label>
+  
+  <!-- EN: mortar shells -->
+  <MortarShells.label>TODO</MortarShells.label>
+  
+  <!-- EN: neurotrainers -->
+  <Neurotrainers.label>TODO</Neurotrainers.label>
+  
+  <!-- EN: psytrainers -->
+  <NeurotrainersPsycast.label>TODO</NeurotrainersPsycast.label>
+  
+  <!-- EN: skilltrainers -->
+  <NeurotrainersSkill.label>TODO</NeurotrainersSkill.label>
+  
+  <!-- EN: vegetarian -->
+  <PlantFoodRaw.label>Вегетариански</PlantFoodRaw.label>
+  
+  <!-- EN: plant matter -->
+  <PlantMatter.label>TODO</PlantMatter.label>
+  
+  <!-- EN: plants -->
+  <Plants.label>TODO</Plants.label>
+  
+  <!-- EN: research -->
+  <ResearchGain.label>TODO</ResearchGain.label>
+  
+  <!-- UNUSED -->
+  <Resources.label>Ресурси</Resources.label>
+  
+  <!-- EN: raw resources -->
+  <ResourcesRaw.label>Суровини</ResourcesRaw.label>
+  
+  <!-- EN: root -->
+  <Root.label>Основна</Root.label>
+  
+  <!-- EN: skill gain -->
+  <SkillGain.label>TODO</SkillGain.label>
+  
+  <!-- EN: stone blocks -->
+  <StoneBlocks.label>Каммени блокове</StoneBlocks.label>
+  
+  <!-- EN: stone chunks -->
+  <StoneChunks.label>Каммени парчета</StoneChunks.label>
+  
+  <!-- EN: stumps -->
+  <Stumps.label>TODO</Stumps.label>
+  
+  <!-- EN: techprints -->
+  <Techprints.label>TODO</Techprints.label>
+  
+  <!-- EN: textiles -->
+  <Textiles.label>Текстил</Textiles.label>
+  
+  <!-- EN: unfinished -->
+  <Unfinished.label>Незавършени</Unfinished.label>
+  
+  <!-- EN: weapons -->
+  <Weapons.label>Оръжия</Weapons.label>
+  
+  <!-- EN: melee weapons -->
+  <WeaponsMelee.label>Оръжия за ръкопашен бой</WeaponsMelee.label>
+  
+  <!-- EN: persona weapons -->
+  <WeaponsMeleeBladelink.label>TODO</WeaponsMeleeBladelink.label>
+  
+  <!-- EN: ranged weapons -->
+  <WeaponsRanged.label>Огнестрелни оръжия</WeaponsRanged.label>
+  
+  <!-- EN: unique weapons -->
+  <WeaponsUnique.label>TODO</WeaponsUnique.label>
+  
+  <!-- EN: wools -->
+  <Wools.label>TODO</Wools.label>
+  
+</LanguageData>

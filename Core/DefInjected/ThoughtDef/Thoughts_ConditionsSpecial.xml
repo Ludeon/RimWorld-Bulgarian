@@ -1,0 +1,12 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- UNUSED -->
+  <Imprisoned.stages.0.label>Пленен</Imprisoned.stages.0.label>
+  <Imprisoned.stages.0.description>Не мо харесва, че съм пленен и окован.</Imprisoned.stages.0.description>
+  
+  <!-- UNUSED -->
+  <SharedBedroom.stages.0.label>Споделена спалня</SharedBedroom.stages.0.label>
+  <SharedBedroom.stages.0.description>Да деля спалня с други не е никак приянто. Искам собствена стая!</SharedBedroom.stages.0.description>
+  
+</LanguageData>

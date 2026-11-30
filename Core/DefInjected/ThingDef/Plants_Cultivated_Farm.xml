@@ -1,0 +1,64 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: corn plant -->
+  <Plant_Corn.label>Царевица</Plant_Corn.label>
+  <!-- EN: A tall grain plant which produces ears of soft, edible seeds. While corn takes a long time to grow, it yields lots of food compared to other crops. Harvested corn takes a long time to spoil. -->
+  <Plant_Corn.description>Високо растение с кочани царевица. Необходимо е много време докато се развие напълно, но реколтата от него дава много добър добив и е с висока хранителна стойност.</Plant_Corn.description>
+  
+  <!-- EN: cotton plant -->
+  <Plant_Cotton.label>Памук</Plant_Cotton.label>
+  <!-- EN: A mid-size crop that yields fine white cotton fibers. These are used to make cloth. -->
+  <Plant_Cotton.description>Растение, от което се добива памук, от който могат да се правят дрехи.</Plant_Cotton.description>
+  
+  <!-- EN: devilstrand -->
+  <Plant_Devilstrand.label>Дяволска фиброгъба</Plant_Devilstrand.label>
+  <!-- EN: This fragile mushroom was genetically engineered to produce a silk net that is both difficult to tear and soft to the touch. While the mushroom takes a very long time to grow, only exotic ultra-tech fabrics outperform its devilstrand fibers.\n\nSome say it's called devilstrand because of its red color. Others think it owes its name to the greed it inspires in people. -->
+  <Plant_Devilstrand.description>Генетично модифицирана гъба, която изгражда здрави фибри, от които може да се произвежда издръжлив плат.</Plant_Devilstrand.description>
+  
+  <!-- EN: haygrass -->
+  <Plant_Haygrass.label>Трева</Plant_Haygrass.label>
+  <!-- EN: A mixture of nutrient-rich grasses which yield large amounts of hay. Hay is edible for animals, but not humans. -->
+  <Plant_Haygrass.description>Комбинацията от треви, които са богати на хранителни вещества и се използват за храна на животни.</Plant_Haygrass.description>
+  
+  <!-- EN: healroot -->
+  <Plant_Healroot.label>Билка</Plant_Healroot.label>
+  <!-- EN: A slow-growing plant which yields herbal medicine when harvested. Sowing and harvesting healroot are both very labor-intensive tasks because of its delicate shoots.\n\nHealroot was selectively bred for centuries by settlers. It is sometimes also called "healer's hand" by tribespeople - a nickname it owes to its five major medicinal virtues. -->
+  <Plant_Healroot.description>Бавнорастящи растения, които имат лековит ефект и от които се правят билкови лекарства.\n\nБилките се използват от векове от заселниците. Нарича се още "Ръката на лечителя" от местните жители.</Plant_Healroot.description>
+  
+  <!-- EN: hop plant -->
+  <Plant_Hops.label>Ечемик</Plant_Hops.label>
+  <!-- EN: A flowering crop that yields hops, an essential ingredient in beer. -->
+  <Plant_Hops.description>Цъфтящо растение, от което се добива ечемик от който впоследствие може да се свари бира.</Plant_Hops.description>
+  
+  <!-- EN: potato plant -->
+  <Plant_Potato.label>Картофи</Plant_Potato.label>
+  <!-- EN: A highly nutritious tuber. Potatoes grow well even in somewhat poor soil, and form a delicious crispy outer coating when fried in oil. -->
+  <Plant_Potato.description>Расте дори и в бедни на хранителни вещества, олиготворфни почви. Висока хранителна стойност.</Plant_Potato.description>
+  
+  <!-- EN: psychoid plant -->
+  <Plant_Psychoid.label>TODO</Plant_Psychoid.label>
+  <!-- EN: A leafy plant which generates the chemical compound psychite. Originally evolved as a defense mechanism to ward off plant-eating animals by overstimulating and sickening them, the psychite drug can be extracted and refined into various forms for recreational use. It is addictive. -->
+  <Plant_Psychoid.description>TODO</Plant_Psychoid.description>
+  
+  <!-- EN: rice plant -->
+  <Plant_Rice.label>Ориз</Plant_Rice.label>
+  <!-- EN: A short, fast-growing crop that yields small edible grains. Its great nutritional output and ease of cultivation has made it the economic core of many great civilizations. While rice grows quickly, it is sensitive to soil fertility and will not fare well in poor soil. -->
+  <Plant_Rice.description>Расте и дава храна много бързо в почви, богати на хранителни вещества. Добра хранителна стойност, но несготвеният ориз не е особено приятен на вкус.</Plant_Rice.description>
+  
+  <!-- EN: smokeleaf plant -->
+  <Plant_Smokeleaf.label>TODO</Plant_Smokeleaf.label>
+  <!-- EN: A leafy crop grown for the psychological effects of chemicals in its leaves. Smokeleaf leaves can be prepared into joints at the crafting spot. Smokeleaf makes a user feel relaxed, but reduces motivation, and can be addictive. -->
+  <Plant_Smokeleaf.description>TODO</Plant_Smokeleaf.description>
+  
+  <!-- EN: strawberry plant -->
+  <Plant_Strawberry.label>Ягода</Plant_Strawberry.label>
+  <!-- EN: A low bush-like plant that yields fragile but delicious strawberries. While it isn't quite as productive calorie-for-calorie as other crops, strawberries are delicious even when raw. -->
+  <Plant_Strawberry.description>Нискорастящ вкусен плод, който може да се консумира и суров.</Plant_Strawberry.description>
+  
+  <!-- EN: cocoa tree -->
+  <Plant_TreeCocoa.label>TODO</Plant_TreeCocoa.label>
+  <!-- EN: A tropical tree that produces chocolate, genetically engineered to sweeten its own product, and survive in slightly less-warm climates. -->
+  <Plant_TreeCocoa.description>TODO</Plant_TreeCocoa.description>
+  
+</LanguageData>

@@ -1,0 +1,44 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- UNUSED -->
+  <Dromedary_Corpse.label>Мъртъв дромедар</Dromedary_Corpse.label>
+  <Dromedary_Corpse.description>Труп на убит дромедар.</Dromedary_Corpse.description>
+  
+  <!-- UNUSED -->
+  <Dromedary_Meat.label>Месо от дромедар</Dromedary_Meat.label>
+  <Dromedary_Meat.description>Месо от заколен дромедар.</Dromedary_Meat.description>
+  
+  <!-- UNUSED -->
+  <Elephant_Corpse.label>Мъртъв слон</Elephant_Corpse.label>
+  <Elephant_Corpse.description>Труп на убит слон</Elephant_Corpse.description>
+  
+  <!-- UNUSED -->
+  <Elephant_Meat.label>Слонско месо</Elephant_Meat.label>
+  <Elephant_Meat.description>Месо от заколен слон.</Elephant_Meat.description>
+  
+  <!-- UNUSED -->
+  <Iguana_Corpse.label>Мъртва игуана</Iguana_Corpse.label>
+  <Iguana_Corpse.description>Труп на убита игуана.</Iguana_Corpse.description>
+  
+  <!-- UNUSED -->
+  <Iguana_Meat.label>Месо от игуана</Iguana_Meat.label>
+  <Iguana_Meat.description>Месо от заколена игуана.</Iguana_Meat.description>
+  
+  <!-- UNUSED -->
+  <Muffalo_Corpse.label>Мъртво мъфало</Muffalo_Corpse.label>
+  <Muffalo_Corpse.description>Труп на убито мъфало.</Muffalo_Corpse.description>
+  
+  <!-- UNUSED -->
+  <Muffalo_Meat.label>Месо от мъфало</Muffalo_Meat.label>
+  <Muffalo_Meat.description>Месо от заколено мъфало.</Muffalo_Meat.description>
+  
+  <!-- UNUSED -->
+  <Rhinoceros_Corpse.label>Мъртъв носорог</Rhinoceros_Corpse.label>
+  <Rhinoceros_Corpse.description>Труп на убит носорог.</Rhinoceros_Corpse.description>
+  
+  <!-- UNUSED -->
+  <Rhinoceros_Meat.label>Месо от носорог</Rhinoceros_Meat.label>
+  <Rhinoceros_Meat.description>Месо от заколен носорог.</Rhinoceros_Meat.description>
+  
+</LanguageData>

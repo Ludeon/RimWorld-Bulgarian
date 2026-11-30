@@ -1,0 +1,28 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: boomrat -->
+  <Boomrat.label>Буум-плъх</Boomrat.label>
+  <Boomrat.lifeStages.0.label>Бебе Буум-плъх</Boomrat.lifeStages.0.label>
+  <Boomrat.lifeStages.1.label>Млад Буум-плъх</Boomrat.lifeStages.1.label>
+  <Boomrat.lifeStages.2.label>Буум-плъх</Boomrat.lifeStages.2.label>
+  
+  <!-- EN: iguana -->
+  <Iguana.label>Игуана</Iguana.label>
+  <Iguana.lifeStages.0.label>Бебе Игуана</Iguana.lifeStages.0.label>
+  <Iguana.lifeStages.1.label>Млада Игуана</Iguana.lifeStages.1.label>
+  <Iguana.lifeStages.2.label>Игуана</Iguana.lifeStages.2.label>
+  
+  <!-- EN: raccoon -->
+  <Raccoon.label>TODO</Raccoon.label>
+  
+  <!-- EN: rat -->
+  <Rat.label>TODO</Rat.label>
+  
+  <!-- EN: squirrel -->
+  <Squirrel.label>Катерица</Squirrel.label>
+  <Squirrel.lifeStages.0.label>Катеричка</Squirrel.lifeStages.0.label>
+  <Squirrel.lifeStages.1.label>Млада Катерица</Squirrel.lifeStages.1.label>
+  <Squirrel.lifeStages.2.label>Катерица</Squirrel.lifeStages.2.label>
+  
+</LanguageData>

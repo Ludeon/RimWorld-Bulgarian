@@ -1,0 +1,20 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: cougar -->
+  <Cougar.label>Пума</Cougar.label>
+  <Cougar.lifeStages.0.label>Бебе Пума</Cougar.lifeStages.0.label>
+  <Cougar.lifeStages.1.label>Млада Пума</Cougar.lifeStages.1.label>
+  <Cougar.lifeStages.2.label>Пума</Cougar.lifeStages.2.label>
+  
+  <!-- EN: lynx -->
+  <Lynx.label>TODO</Lynx.label>
+  <!-- EN: lynx -->
+  <Lynx.labelPlural>TODO</Lynx.labelPlural>
+  <!-- EN: lynx kitten -->
+  <Lynx.lifeStages.lynx_kitten.label>TODO</Lynx.lifeStages.lynx_kitten.label>
+  
+  <!-- EN: panther -->
+  <Panther.label>TODO</Panther.label>
+  
+</LanguageData>

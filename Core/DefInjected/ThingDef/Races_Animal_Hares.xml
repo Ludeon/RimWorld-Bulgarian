@@ -1,0 +1,34 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: hare -->
+  <Hare.label>Заек</Hare.label>
+  <!-- EN: This small, solitary herbivore can swiftly hop away from danger. -->
+  <Hare.description>Този малък бозайник се храни с растения и бяга бързо от опасности.</Hare.description>
+  <!-- EN: head -->
+  <Hare.tools.head.label>TODO</Hare.tools.head.label>
+  
+  <!-- UNUSED -->
+  <Hare_Corpse.label>Мъртъв заек</Hare_Corpse.label>
+  <Hare_Corpse.description>Труп на мъртъв заек.</Hare_Corpse.description>
+  
+  <!-- UNUSED -->
+  <Hare_Meat.label>Месо от заек</Hare_Meat.label>
+  <Hare_Meat.description>Месо от заколен заек.</Hare_Meat.description>
+  
+  <!-- EN: snowhare -->
+  <Snowhare.label>Снежен заек</Snowhare.label>
+  <!-- EN: This hardy animal survives the brutal winters of its homelands by burrowing through snow to find edible plants. -->
+  <Snowhare.description>Това издръжливо северно животно може да живее в много сурови условия, като копае снега до достигане на храна.</Snowhare.description>
+  <!-- EN: head -->
+  <Snowhare.tools.head.label>TODO</Snowhare.tools.head.label>
+  
+  <!-- UNUSED -->
+  <Snowhare_Corpse.label>Мъртъв снежен заек</Snowhare_Corpse.label>
+  <Snowhare_Corpse.description>Труп на мъртъв снежен заек.</Snowhare_Corpse.description>
+  
+  <!-- UNUSED -->
+  <Snowhare_Meat.label>Месо от снежен заек</Snowhare_Meat.label>
+  <Snowhare_Meat.description>Месо от заколен снежен заек.</Snowhare_Meat.description>
+  
+</LanguageData>

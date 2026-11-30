@@ -1,0 +1,16 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: drifter -->
+  <Drifter.label>Скитник</Drifter.label>
+  
+  <!-- EN: pirate gunner -->
+  <Pirate.label>Пират</Pirate.label>
+  
+  <!-- EN: scavenger gunner -->
+  <Scavenger.label>Грабител</Scavenger.label>
+  
+  <!-- EN: scavenger thrasher -->
+  <Thrasher.label>Мародер</Thrasher.label>
+  
+</LanguageData>

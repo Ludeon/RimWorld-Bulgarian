@@ -1,0 +1,32 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: alpaca -->
+  <Alpaca.label>Алпака</Alpaca.label>
+  <Alpaca.lifeStages.0.label>бебе Алпака</Alpaca.lifeStages.0.label>
+  <Alpaca.lifeStages.1.label>млада Алпака</Alpaca.lifeStages.1.label>
+  <Alpaca.lifeStages.2.label>Алпака</Alpaca.lifeStages.2.label>
+  
+  <!-- EN: capybara -->
+  <Capybara.label>Капибара</Capybara.label>
+  <Capybara.lifeStages.0.label>Бебе Капибара</Capybara.lifeStages.0.label>
+  <Capybara.lifeStages.1.label>Млада Капибара</Capybara.lifeStages.1.label>
+  <Capybara.lifeStages.2.label>Капибара</Capybara.lifeStages.2.label>
+  
+  <!-- EN: megasloth -->
+  <Megasloth.label>TODO</Megasloth.label>
+  
+  <!-- EN: sheep -->
+  <Sheep.label>TODO</Sheep.label>
+  <!-- EN: ewe -->
+  <Sheep.labelFemale>TODO</Sheep.labelFemale>
+  <!-- EN: ram -->
+  <Sheep.labelMale>TODO</Sheep.labelMale>
+  <!-- EN: sheep -->
+  <Sheep.labelPlural>TODO</Sheep.labelPlural>
+  <!-- EN: lamb -->
+  <Sheep.lifeStages.lamb.label>TODO</Sheep.lifeStages.lamb.label>
+  <!-- EN: lambs -->
+  <Sheep.lifeStages.lamb.labelPlural>TODO</Sheep.lifeStages.lamb.labelPlural>
+  
+</LanguageData>

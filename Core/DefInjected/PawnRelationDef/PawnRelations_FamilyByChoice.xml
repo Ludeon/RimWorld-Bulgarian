@@ -1,0 +1,47 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: son-in-law -->
+  <ChildInLaw.label>Зет</ChildInLaw.label>
+  <!-- EN: daughter-in-law -->
+  <ChildInLaw.labelFemale>Булка</ChildInLaw.labelFemale>
+  
+  <!-- EN: ex-lover -->
+  <ExLover.label>Бивш любовник</ExLover.label>
+  <ExLover.labelFemale>Бивша любовница</ExLover.labelFemale>
+  
+  <!-- EN: ex-husband -->
+  <ExSpouse.label>Бивш съпруг</ExSpouse.label>
+  <!-- EN: ex-wife -->
+  <ExSpouse.labelFemale>Бивша съпруга</ExSpouse.labelFemale>
+  
+  <!-- EN: fiance -->
+  <Fiance.label>Годеник</Fiance.label>
+  <!-- EN: fiancée -->
+  <Fiance.labelFemale>Годеница</Fiance.labelFemale>
+  
+  <!-- EN: lover -->
+  <Lover.label>Любим</Lover.label>
+  <Lover.labelFemale>Любима</Lover.labelFemale>
+  
+  <!-- EN: father-in-law -->
+  <ParentInLaw.label>Тъст</ParentInLaw.label>
+  <!-- EN: mother-in-law -->
+  <ParentInLaw.labelFemale>Тъща</ParentInLaw.labelFemale>
+  
+  <!-- EN: husband -->
+  <Spouse.label>Съпруг</Spouse.label>
+  <!-- EN: wife -->
+  <Spouse.labelFemale>Съпруга</Spouse.labelFemale>
+  
+  <!-- EN: stepson -->
+  <Stepchild.label>Доведен син</Stepchild.label>
+  <!-- EN: stepdaughter -->
+  <Stepchild.labelFemale>Доведена дъщеря</Stepchild.labelFemale>
+  
+  <!-- EN: stepfather -->
+  <Stepparent.label>Втори баща</Stepparent.label>
+  <!-- EN: stepmother -->
+  <Stepparent.labelFemale>Втора майка</Stepparent.labelFemale>
+  
+</LanguageData>

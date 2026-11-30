@@ -1,0 +1,128 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- UNUSED -->
+  <TimeAsColonist.label>Време като заселник</TimeAsColonist.label>
+  <TimeAsColonist.description>Общото време, прекарано като заселник.</TimeAsColonist.description>
+  
+  <!-- EN: time as a colonist -->
+  <TimeAsColonistOrColonyAnimal.label>TODO</TimeAsColonistOrColonyAnimal.label>
+  <!-- EN: Total time spent loyal to your community. -->
+  <TimeAsColonistOrColonyAnimal.description>TODO</TimeAsColonistOrColonyAnimal.description>
+  
+  <!-- EN: time as a prisoner -->
+  <TimeAsPrisoner.label>Време като затворник</TimeAsPrisoner.label>
+  <!-- EN: Total time spent as a prisoner. -->
+  <TimeAsPrisoner.description>Общото време, прекарано като затворник.</TimeAsPrisoner.description>
+  
+  <!-- EN: time hosted -->
+  <TimeAsQuestLodger.label>TODO</TimeAsQuestLodger.label>
+  <!-- EN: Total time spent hosted by your community through a quest. -->
+  <TimeAsQuestLodger.description>TODO</TimeAsQuestLodger.description>
+  
+  <!-- EN: time cleaning -->
+  <TimeCleaning.label>Време като чистач</TimeCleaning.label>
+  <!-- EN: Total time spent cleaning. -->
+  <TimeCleaning.description>Общото време, през което заселникът е чистил.</TimeCleaning.description>
+  
+  <!-- EN: time constructing -->
+  <TimeConstructing.label>Време като строител</TimeConstructing.label>
+  <!-- EN: Total time spent constructing and deconstructing buildings. -->
+  <TimeConstructing.description>Общото време. което заселникът е прекарал като строител.</TimeConstructing.description>
+  
+  <!-- EN: time downed -->
+  <TimeDowned.label>Време на безсилие</TimeDowned.label>
+  <!-- EN: Total time spent downed. -->
+  <TimeDowned.description>Общото време, в което заселникът е бил безсилен.</TimeDowned.description>
+  
+  <!-- EN: time drafted -->
+  <TimeDrafted.label>Време като Войник</TimeDrafted.label>
+  <!-- EN: Total time spent drafted. -->
+  <TimeDrafted.description>Общото време, което заселникът е прекарал в режим Войник.</TimeDrafted.description>
+  
+  <!-- EN: time firefighting -->
+  <TimeFirefighting.label>Време като пожарникар</TimeFirefighting.label>
+  <!-- EN: Total time spent firefighting. -->
+  <TimeFirefighting.description>Общото време, което заселникът е прекарал гасейки пожари.</TimeFirefighting.description>
+  
+  <!-- EN: time finding food and eating -->
+  <TimeGettingFood.label>Време за ядене</TimeGettingFood.label>
+  <!-- EN: Total time spent on finding food and eating. -->
+  <TimeGettingFood.description>Общото време, прекарано в носене и консумиране на храна.</TimeGettingFood.description>
+  
+  <!-- EN: time spent on entertainment -->
+  <TimeGettingJoy.label>Време за набавяне на Радост</TimeGettingJoy.label>
+  <!-- EN: Total time spent on entertainment. -->
+  <TimeGettingJoy.description>Общото време, прекарано в активности с цел повишаване на Радостта.</TimeGettingJoy.description>
+  
+  <!-- EN: time handling animals -->
+  <TimeHandlingAnimals.label>Време с животни</TimeHandlingAnimals.label>
+  <!-- EN: Total time spent handling animals. -->
+  <TimeHandlingAnimals.description>Общото време, в което заселникът е работил с животни.</TimeHandlingAnimals.description>
+  
+  <!-- EN: time hauling -->
+  <TimeHauling.label>Време като носач</TimeHauling.label>
+  <!-- EN: Total time spent hauling things. -->
+  <TimeHauling.description>Общото време, в което заселникът е носил предмети.</TimeHauling.description>
+  
+  <!-- EN: time hunting -->
+  <TimeHunting.label>Време като ловджия</TimeHunting.label>
+  <!-- EN: Total time spent hunting. -->
+  <TimeHunting.description>Общото време, което заселникът е прекарал като ловджия.</TimeHunting.description>
+  
+  <!-- EN: time in a bed -->
+  <TimeInBed.label>Време прекарано в легло</TimeInBed.label>
+  <!-- EN: Total time spent in bed. -->
+  <TimeInBed.description>Общото време, прекарано в легло.</TimeInBed.description>
+  
+  <!-- EN: time in a bed for medical reasons -->
+  <TimeInBedForMedicalReasons.label>Време прекарано в медицинско легло</TimeInBedForMedicalReasons.label>
+  <!-- EN: Total time spent in bed for medical reasons: awaiting treatment, recovering from injuries or being operated on. -->
+  <TimeInBedForMedicalReasons.description>Общото време, прекарано в медицинско легло по медицински причини или операции.</TimeInBedForMedicalReasons.description>
+  
+  <!-- EN: time in mental state -->
+  <TimeInMentalState.label>Време в срив</TimeInMentalState.label>
+  <!-- EN: Total time spent in an abnormal mental state. -->
+  <TimeInMentalState.description>Общото време, което заселникът е прекарал във всички видове нервни сривове.</TimeInMentalState.description>
+  
+  <!-- EN: time mining -->
+  <TimeMining.label>Време като миньор</TimeMining.label>
+  <!-- EN: Total time spent mining. -->
+  <TimeMining.description>Общото време, което заселникът е прекарал копаейки скали.</TimeMining.description>
+  
+  <!-- EN: time on fire -->
+  <TimeOnFire.label>Време в пламъци</TimeOnFire.label>
+  <!-- EN: Total time spent on fire. -->
+  <TimeOnFire.description>Общото време, което заселникът е прекарал, обхванат от пламъци.</TimeOnFire.description>
+  
+  <!-- EN: time repairing -->
+  <TimeRepairing.label>Време като механик</TimeRepairing.label>
+  <!-- EN: Total time spent repairing. -->
+  <TimeRepairing.description>Общото време, което заселникът е прекарал поправяйки предмети.</TimeRepairing.description>
+  
+  <!-- EN: time researching -->
+  <TimeResearching.label>Време като проучващ</TimeResearching.label>
+  <!-- EN: Total time spent researching. -->
+  <TimeResearching.description>Общото време, което заселникът е прекарал проучвайки нови технологии.</TimeResearching.description>
+  
+  <!-- EN: time sowing and harvesting -->
+  <TimeSowingAndHarvesting.label>Време като градинар</TimeSowingAndHarvesting.label>
+  <!-- EN: Total time spent sowing, harvesting and cutting plants. -->
+  <TimeSowingAndHarvesting.description>Общото време, което заселникът е прекарал сеейки и жънейки растения.</TimeSowingAndHarvesting.description>
+  
+  <!-- EN: time treating and feeding -->
+  <TimeTreatingAndFeeding.label>Време като лекар</TimeTreatingAndFeeding.label>
+  <!-- EN: Total time spent treating and feeding patients. -->
+  <TimeTreatingAndFeeding.description>Общото време, което заселникът е прекарал като лекар, вкл. обгрижване и хранене на пациенти.</TimeTreatingAndFeeding.description>
+  
+  <!-- EN: time under a roof -->
+  <TimeUnderRoof.label>Време прекарано под покрив</TimeUnderRoof.label>
+  <!-- EN: Total time spent under a roof. -->
+  <TimeUnderRoof.description>Общото време, което заселникът е прекарал под покрив.</TimeUnderRoof.description>
+  
+  <!-- EN: time wardening -->
+  <TimeWardening.label>Време като стражар</TimeWardening.label>
+  <!-- EN: Total time spent wardening. -->
+  <TimeWardening.description>Общото време, през което заселникът е работил като стражар.</TimeWardening.description>
+  
+</LanguageData>

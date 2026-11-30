@@ -1,0 +1,49 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: Груб Гранит -->
+  <Granite_Rough.label>Груб гранит</Granite_Rough.label>
+  
+  <!-- EN: недодялан Гранит -->
+  <Granite_RoughHewn.label>Грубоизсечен гранит</Granite_RoughHewn.label>
+  
+  <!-- EN: загладен Гранит -->
+  <Granite_Smooth.label>Изгладен гранит</Granite_Smooth.label>
+  
+  <!-- EN: Груб Варовик -->
+  <Limestone_Rough.label>Груб варовик</Limestone_Rough.label>
+  
+  <!-- EN: недодялан Варовик -->
+  <Limestone_RoughHewn.label>Грубоизсечен варовик</Limestone_RoughHewn.label>
+  
+  <!-- EN: загладен Варовик -->
+  <Limestone_Smooth.label>Изгладен варовик</Limestone_Smooth.label>
+  
+  <!-- EN: Груб Мрамор -->
+  <Marble_Rough.label>Груб мрамор</Marble_Rough.label>
+  
+  <!-- EN: недодялан Мрамор -->
+  <Marble_RoughHewn.label>Грубоизсечен мрамор</Marble_RoughHewn.label>
+  
+  <!-- EN: загладен Мрамор -->
+  <Marble_Smooth.label>Изгладен мрамор</Marble_Smooth.label>
+  
+  <!-- EN: Груб Пясъчник -->
+  <Sandstone_Rough.label>Груб пясъчник</Sandstone_Rough.label>
+  
+  <!-- EN: недодялан Пясъчник -->
+  <Sandstone_RoughHewn.label>Грубоизсечен пясъчник</Sandstone_RoughHewn.label>
+  
+  <!-- EN: загладен Пясъчник -->
+  <Sandstone_Smooth.label>Изгладен пясъчник</Sandstone_Smooth.label>
+  
+  <!-- EN: Груб Шистова скала -->
+  <Slate_Rough.label>Груба шистова скала</Slate_Rough.label>
+  
+  <!-- EN: недодялан Шистова скала -->
+  <Slate_RoughHewn.label>Грубоизсечена шистова скала</Slate_RoughHewn.label>
+  
+  <!-- EN: загладен Шистова скала -->
+  <Slate_Smooth.label>Изгладена шистова скала</Slate_Smooth.label>
+  
+</LanguageData>

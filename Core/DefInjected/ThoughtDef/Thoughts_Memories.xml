@@ -1,0 +1,20 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- UNUSED -->
+  <BattleWounded.stages.0.label>Ранен</BattleWounded.stages.0.label>
+  <BattleWounded.stages.0.description>Това е моята кръв! Бях ранен в битка!</BattleWounded.stages.0.description>
+  
+  <!-- UNUSED -->
+  <GreenThumbHappy.stages.0.label>Събрал реколта</GreenThumbHappy.stages.0.label>
+  <GreenThumbHappy.stages.0.description>Светът се нуждае от повече растения!</GreenThumbHappy.stages.0.description>
+  
+  <!-- UNUSED -->
+  <WitnessedDeathStranger.stages.0.label>Видя смърт</WitnessedDeathStranger.stages.0.label>
+  <WitnessedDeathStranger.stages.0.description>Видях как непознат човек умря. Преди малко беше жив, а вече не е...</WitnessedDeathStranger.stages.0.description>
+  
+  <!-- UNUSED -->
+  <WitnessedDeathStrangerBloodlust.stages.0.label>Видя смърт (полож.)</WitnessedDeathStrangerBloodlust.stages.0.label>
+  <WitnessedDeathStrangerBloodlust.stages.0.description>Видях как някой умря! Колко екзалтиращо!</WitnessedDeathStrangerBloodlust.stages.0.description>
+  
+</LanguageData>

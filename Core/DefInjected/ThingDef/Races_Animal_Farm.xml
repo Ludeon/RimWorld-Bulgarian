@@ -1,0 +1,36 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- UNUSED -->
+  <Alpaca_Corpse.label>Мъртва алпака</Alpaca_Corpse.label>
+  <Alpaca_Corpse.description>Труп на убита алпака.</Alpaca_Corpse.description>
+  
+  <!-- UNUSED -->
+  <Alpaca_Meat.label>Месо от алпака</Alpaca_Meat.label>
+  <Alpaca_Meat.description>Месо от заколена алпака.</Alpaca_Meat.description>
+  
+  <!-- UNUSED -->
+  <Chicken_Corpse.label>Мъртва кокошка</Chicken_Corpse.label>
+  <Chicken_Corpse.description>Трупът на убита кокошка.</Chicken_Corpse.description>
+  
+  <!-- UNUSED -->
+  <Chicken_Meat.label>Пилешко месо</Chicken_Meat.label>
+  <Chicken_Meat.description>Месо от заколено пиле.</Chicken_Meat.description>
+  
+  <!-- UNUSED -->
+  <Cow_Corpse.label>Мъртва крава</Cow_Corpse.label>
+  <Cow_Corpse.description>Труп на убита крава.</Cow_Corpse.description>
+  
+  <!-- UNUSED -->
+  <Cow_Meat.label>Говеждо месо</Cow_Meat.label>
+  <Cow_Meat.description>Месо от заколено говедо.</Cow_Meat.description>
+  
+  <!-- UNUSED -->
+  <Pig_Corpse.label>Мъртво прасе</Pig_Corpse.label>
+  <Pig_Corpse.description>Труп на убито прасе.</Pig_Corpse.description>
+  
+  <!-- UNUSED -->
+  <Pig_Meat.label>Свинско месо</Pig_Meat.label>
+  <Pig_Meat.description>Месо от заколено прасе.</Pig_Meat.description>
+  
+</LanguageData>

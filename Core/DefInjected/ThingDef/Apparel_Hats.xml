@@ -1,0 +1,12 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- UNUSED -->
+  <Apparel_KevlarHelmet.label>Шлем</Apparel_KevlarHelmet.label>
+  <Apparel_KevlarHelmet.description>Шлем направен от кевлар, важна част от защитната екипировка на всеки заселник.</Apparel_KevlarHelmet.description>
+  
+  <!-- UNUSED -->
+  <Apparel_MilitaryHelmet.label>Военен шлем</Apparel_MilitaryHelmet.label>
+  <Apparel_MilitaryHelmet.description>Тежък, стар военен шлем, който е все още годен за ползване. Предпазва от изстрели, шрапнели и падащи камъни.</Apparel_MilitaryHelmet.description>
+  
+</LanguageData>

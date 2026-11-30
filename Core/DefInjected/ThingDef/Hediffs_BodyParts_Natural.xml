@@ -1,0 +1,24 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: heart -->
+  <Heart.label>Сърце</Heart.label>
+  <!-- EN: A biological human heart. Pumps blood around the body. -->
+  <Heart.description>Снабдява с кръв тялото. Готово за трансплантация.</Heart.description>
+  
+  <!-- EN: kidney -->
+  <Kidney.label>Бъбрек</Kidney.label>
+  <!-- EN: A biological human kidney. Filters and removes waste products from the blood. -->
+  <Kidney.description>Филтрира и премахва вредни части от кръвта.</Kidney.description>
+  
+  <!-- EN: liver -->
+  <Liver.label>Черен дроб</Liver.label>
+  <!-- EN: A biological human liver. Plays an important role in metabolism. -->
+  <Liver.description>Играе критична роля в обмяната на веществата на тялото.</Liver.description>
+  
+  <!-- EN: lung -->
+  <Lung.label>Бял дроб</Lung.label>
+  <!-- EN: A biological human lung. A pair of these form the core of the human respiratory system. -->
+  <Lung.description>Спомага дишането.</Lung.description>
+  
+</LanguageData>

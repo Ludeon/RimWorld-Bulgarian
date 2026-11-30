@@ -1,0 +1,14 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- UNUSED -->
+  <FailedRomanceAttempt.stages.0.label>отказа да е с мен</FailedRomanceAttempt.stages.0.label>
+  
+  <!-- UNUSED -->
+  <PrisonerFriendlyChat.stages.0.label>Убеден от надзирател</PrisonerFriendlyChat.stages.0.label>
+  <PrisonerFriendlyChat.stages.0.description>Разговарях с надзирателя на колонията. Изглежда добро място...</PrisonerFriendlyChat.stages.0.description>
+  
+  <!-- UNUSED -->
+  <Rebuffed.stages.0.label>ме отблъсна</Rebuffed.stages.0.label>
+  
+</LanguageData>

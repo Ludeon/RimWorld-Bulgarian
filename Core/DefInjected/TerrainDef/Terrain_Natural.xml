@@ -1,0 +1,50 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: stony soil -->
+  <Gravel.label>Чакъл</Gravel.label>
+  <!-- EN: gravel -->
+  <Gravel.tools.gravel.label>TODO</Gravel.tools.gravel.label>
+  
+  <!-- EN: Ice -->
+  <Ice.label>Лед</Ice.label>
+  
+  <!-- EN: marshy soil -->
+  <MarshyTerrain.label>Блатист терен</MarshyTerrain.label>
+  <!-- EN: mud -->
+  <MarshyTerrain.tools.mud.label>TODO</MarshyTerrain.tools.mud.label>
+  
+  <!-- EN: lichen-covered soil -->
+  <MossyTerrain.label>Влажен терен</MossyTerrain.label>
+  
+  <!-- EN: mud -->
+  <Mud.label>Кал</Mud.label>
+  <!-- EN: mud -->
+  <Mud.tools.mud.label>TODO</Mud.tools.mud.label>
+  
+  <!-- EN: riverbank -->
+  <Riverbank.label>TODO</Riverbank.label>
+  <!-- EN: dirt -->
+  <Riverbank.tools.dirt.label>TODO</Riverbank.tools.dirt.label>
+  
+  <!-- EN: sand -->
+  <Sand.label>Пясък</Sand.label>
+  <!-- EN: sand -->
+  <Sand.tools.sand.label>TODO</Sand.tools.sand.label>
+  
+  <!-- EN: soft sand -->
+  <SoftSand.label>TODO</SoftSand.label>
+  <!-- EN: sand -->
+  <SoftSand.tools.sand.label>TODO</SoftSand.tools.sand.label>
+  
+  <!-- EN: soil -->
+  <Soil.label>Почва</Soil.label>
+  <!-- EN: dirt -->
+  <Soil.tools.dirt.label>TODO</Soil.tools.dirt.label>
+  
+  <!-- EN: rich soil -->
+  <SoilRich.label>Плодородна почва</SoilRich.label>
+  <!-- EN: dirt -->
+  <SoilRich.tools.dirt.label>TODO</SoilRich.tools.dirt.label>
+  
+</LanguageData>
