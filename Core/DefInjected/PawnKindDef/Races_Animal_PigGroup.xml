@@ -1,0 +1,55 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: chinchilla -->
+  <Chinchilla.label>Чинчила</Chinchilla.label>
+  <Chinchilla.lifeStages.0.label>Бебе Чинчила</Chinchilla.lifeStages.0.label>
+  <Chinchilla.lifeStages.1.label>Млада Чинчила</Chinchilla.lifeStages.1.label>
+  <Chinchilla.lifeStages.2.label>Чинчила</Chinchilla.lifeStages.2.label>
+  
+  <!-- EN: deer -->
+  <Deer.label>Елен</Deer.label>
+  <!-- EN: doe -->
+  <Deer.labelFemale>TODO</Deer.labelFemale>
+  <!-- EN: buck -->
+  <Deer.labelMale>TODO</Deer.labelMale>
+  <!-- EN: deer -->
+  <Deer.labelPlural>TODO</Deer.labelPlural>
+  <Deer.lifeStages.0.label>бебе елен</Deer.lifeStages.0.label>
+  <Deer.lifeStages.1.labelFemale>Млада Сърна</Deer.lifeStages.1.labelFemale>
+  <Deer.lifeStages.1.labelMale>Млад Елен</Deer.lifeStages.1.labelMale>
+  <Deer.lifeStages.2.labelFemale>Сърна</Deer.lifeStages.2.labelFemale>
+  <Deer.lifeStages.2.labelMale>Елен</Deer.lifeStages.2.labelMale>
+  
+  <!-- EN: gazelle -->
+  <Gazelle.label>TODO</Gazelle.label>
+  
+  <!-- EN: ibex -->
+  <Ibex.label>TODO</Ibex.label>
+  <!-- EN: ibex doe -->
+  <Ibex.labelFemale>TODO</Ibex.labelFemale>
+  <!-- EN: ibex ram -->
+  <Ibex.labelMale>TODO</Ibex.labelMale>
+  <!-- EN: ibexes -->
+  <Ibex.labelPlural>TODO</Ibex.labelPlural>
+  
+  <!-- EN: pig -->
+  <Pig.label>Прасе</Pig.label>
+  <!-- EN: sow -->
+  <Pig.labelFemale>TODO</Pig.labelFemale>
+  <!-- EN: piglet -->
+  <Pig.lifeStages.piglet.label>Прасенце</Pig.lifeStages.piglet.label>
+  <Pig.lifeStages.1.label>младо прасе</Pig.lifeStages.1.label>
+  <Pig.lifeStages.1.labelFemale>млада Свиня</Pig.lifeStages.1.labelFemale>
+  <Pig.lifeStages.1.labelMale>младо Прасе</Pig.lifeStages.1.labelMale>
+  <Pig.lifeStages.2.label>Прасе</Pig.lifeStages.2.label>
+  <Pig.lifeStages.2.labelFemale>Свиня</Pig.lifeStages.2.labelFemale>
+  <Pig.lifeStages.2.labelMale>Прасе</Pig.lifeStages.2.labelMale>
+  
+  <!-- EN: wild boar -->
+  <WildBoar.label>Глиган</WildBoar.label>
+  <WildBoar.lifeStages.0.label>Прасенце</WildBoar.lifeStages.0.label>
+  <WildBoar.lifeStages.1.label>Млад Глиган</WildBoar.lifeStages.1.label>
+  <WildBoar.lifeStages.2.label>Глиган</WildBoar.lifeStages.2.label>
+  
+</LanguageData>

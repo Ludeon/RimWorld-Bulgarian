@@ -1,0 +1,77 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+
+  <!-- EN: a -->
+  <IndefiniteArticle />
+  <!-- EN: the -->
+  <DefiniteArticle />
+  <!-- EN: a {0} -->
+  <IndefiniteForm>{0}</IndefiniteForm>
+  <!-- EN: the {0} -->
+  <DefiniteForm>{0}</DefiniteForm>
+
+  <!-- EN: its -->
+  <Proits>неговото</Proits>
+  <!-- EN: his -->
+  <Prohis>неговия</Prohis>
+  <!-- EN: her -->
+  <Proher>нейния</Proher>
+  <!-- EN: Its -->
+  <ProitsCap>Неговото</ProitsCap>
+  <!-- EN: His -->
+  <ProhisCap>Неговият</ProhisCap>
+  <!-- EN: Her -->
+  <ProherCap>Нейният</ProherCap>
+
+  <!-- EN: it -->
+  <ProitObj>то</ProitObj>
+  <!-- EN: him -->
+  <ProhimObj>той</ProhimObj>
+  <!-- EN: her -->
+  <ProherObj>тя</ProherObj>
+  <!-- EN: It -->
+  <ProitObjCap>То</ProitObjCap>
+  <!-- EN: Him -->
+  <ProhimObjCap>Той</ProhimObjCap>
+  <!-- EN: Her -->
+  <ProherObjCap>Тя</ProherObjCap>
+
+  <!-- EN: he -->
+  <Prohe>той</Prohe>
+  <!-- EN: she -->
+  <Proshe>тя</Proshe>
+  <!-- EN: it -->
+  <Proit>то</Proit>
+  <!-- EN: He -->
+  <ProheCap>Той</ProheCap>
+  <!-- EN: She -->
+  <ProsheCap>Тя</ProsheCap>
+  <!-- EN: It -->
+  <ProitCap>То</ProitCap>
+
+  <!-- EN: man -->
+  <ProHeNoun>TODO</ProHeNoun>
+  <!-- EN: woman -->
+  <ProSheNoun>TODO</ProSheNoun>
+  <!-- EN: person -->
+  <ProItNoun>TODO</ProItNoun>
+  
+  <!-- EN: {0} and {1}. -->
+  <ClauseSequence2>TODO</ClauseSequence2>
+  <!-- EN: {0}. Also, {1} and {2}. -->
+  <ClauseSequence3>TODO</ClauseSequence3>
+  <!-- EN: {0} and {1}. In addition {2} and {3}. -->
+  <ClauseSequence4>TODO</ClauseSequence4>
+  <!-- EN: {0} and {1}. Additionally, {2} and {3}. Finally, {4}. -->
+  <ClauseSequence5>TODO</ClauseSequence5>
+  <!-- EN: {0}. {1} and {2}. Also, {3} and {4}. Finally, {5}. -->
+  <ClauseSequence6>TODO</ClauseSequence6>
+  <!-- EN: {0} and {1}. {2} and {3}. Also, {4} and {5}. Finally, {6}. -->
+  <ClauseSequence7>TODO</ClauseSequence7>
+  <!-- EN: {0} and {1}. Also, {2} and {3}. {4} and {5}. Finally, {6} and {7}. -->
+  <ClauseSequence8>TODO</ClauseSequence8>
+
+  <!-- EN: {0} or {1} -->
+  <XorY>TODO</XorY>
+
+</LanguageData>

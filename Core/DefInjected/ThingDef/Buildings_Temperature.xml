@@ -1,0 +1,29 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: campfire -->
+  <Campfire.label>Лагерен огън</Campfire.label>
+  <!-- EN: Cooks meals and produces heat, and burns out after a few days. As with all heat sources, it must be placed indoors so it has a closed space to heat. Refuelable. -->
+  <Campfire.description>Използва се за приготвяне на храна и излъчване на топлина. Гори няколко дни и трябва да се държи в затворено простанство.</Campfire.description>
+  
+  <!-- EN: cooler -->
+  <Cooler.label>Охладител</Cooler.label>
+  <!-- EN: An air-cooling machine that fits into a wall. Cool air comes out one side, while hot exhaust comes out the other. Can be used to cool down rooms during summer, or to create a walk-in freezer. -->
+  <Cooler.description>Електрически захранвано устройство, което се вгражда в стена и генерира ниска температура от едната страна и отделя топлина от другата. Охладителят може да се използва за замразяване на продукти и храни, което ги предпазва от разваляне</Cooler.description>
+  
+  <!-- EN: heater -->
+  <Heater.label>Реотанова печка</Heater.label>
+  <!-- EN: A device that converts electricity into heat. It can automatically turn itself on or off to reach a specific target temperature. -->
+  <Heater.description>Печка с реотани, която се захранва с електроенергия и се използва за затопляне на помощения. Автоматично се включва и изключва при достигане на определена стайна температура.</Heater.description>
+  
+  <!-- EN: passive cooler -->
+  <PassiveCooler.label>TODO</PassiveCooler.label>
+  <!-- EN: A traditional unpowered cooler that works by water evaporation. Must be regularly replenished with wood. Not efficient enough to refrigerate food. -->
+  <PassiveCooler.description>TODO</PassiveCooler.description>
+  
+  <!-- EN: vent -->
+  <Vent.label>Отдушник</Vent.label>
+  <!-- EN: A vent for equalizing the temperature between two rooms without allowing people to walk between them. -->
+  <Vent.description>Обикновен метален отдушник, който позволява свободното преминаване на въздух между две помощения и изравнява температурата в тях.</Vent.description>
+  
+</LanguageData>

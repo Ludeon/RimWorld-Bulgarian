@@ -1,0 +1,79 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: son -->
+  <Child.label>Син</Child.label>
+  <!-- EN: daughter -->
+  <Child.labelFemale>Дъщеря</Child.labelFemale>
+  
+  <!-- EN: cousin -->
+  <Cousin.label>Браточвед</Cousin.label>
+  <Cousin.labelFemale>Братовчедка</Cousin.labelFemale>
+  
+  <!-- EN: cousin once removed -->
+  <CousinOnceRemoved.label>Дете на първи братовчед</CousinOnceRemoved.label>
+  <CousinOnceRemoved.labelFemale>Дъщеря на първи братовчед</CousinOnceRemoved.labelFemale>
+  
+  <!-- EN: grandson -->
+  <Grandchild.label>Внук</Grandchild.label>
+  <!-- EN: granddaughter -->
+  <Grandchild.labelFemale>Внучка</Grandchild.labelFemale>
+  
+  <!-- EN: grandnephew -->
+  <GrandnephewOrGrandniece.label>Праплеменник</GrandnephewOrGrandniece.label>
+  <!-- EN: grandniece -->
+  <GrandnephewOrGrandniece.labelFemale>Праплеменница</GrandnephewOrGrandniece.labelFemale>
+  
+  <!-- EN: grandfather -->
+  <Grandparent.label>Дядо</Grandparent.label>
+  <!-- EN: grandmother -->
+  <Grandparent.labelFemale>Баба</Grandparent.labelFemale>
+  
+  <!-- EN: granduncle -->
+  <GranduncleOrGrandaunt.label>Прачичо</GranduncleOrGrandaunt.label>
+  <!-- EN: grandaunt -->
+  <GranduncleOrGrandaunt.labelFemale>Пралеля</GranduncleOrGrandaunt.labelFemale>
+  
+  <!-- EN: great grandson -->
+  <GreatGrandchild.label>Правнук</GreatGrandchild.label>
+  <!-- EN: great granddaughter -->
+  <GreatGrandchild.labelFemale>Правнучка</GreatGrandchild.labelFemale>
+  
+  <!-- EN: great grandfather -->
+  <GreatGrandparent.label>Прадядо</GreatGrandparent.label>
+  <!-- EN: great grandmother -->
+  <GreatGrandparent.labelFemale>Прабаба</GreatGrandparent.labelFemale>
+  
+  <!-- EN: brother -->
+  <HalfSibling.label>Полубрат</HalfSibling.label>
+  <!-- EN: sister -->
+  <HalfSibling.labelFemale>Полусестра</HalfSibling.labelFemale>
+  
+  <!-- EN: kin -->
+  <Kin.label>роднина</Kin.label>
+  
+  <!-- EN: nephew -->
+  <NephewOrNiece.label>Племенник</NephewOrNiece.label>
+  <!-- EN: niece -->
+  <NephewOrNiece.labelFemale>Племенница</NephewOrNiece.labelFemale>
+  
+  <!-- EN: father -->
+  <Parent.label>Баща</Parent.label>
+  <!-- EN: mother -->
+  <Parent.labelFemale>Майка</Parent.labelFemale>
+  
+  <!-- EN: second cousin -->
+  <SecondCousin.label>Втори Братовчед</SecondCousin.label>
+  <SecondCousin.labelFemale>Втора Братовчедка</SecondCousin.labelFemale>
+  
+  <!-- EN: brother -->
+  <Sibling.label>Брат</Sibling.label>
+  <!-- EN: sister -->
+  <Sibling.labelFemale>Сестра</Sibling.labelFemale>
+  
+  <!-- EN: uncle -->
+  <UncleOrAunt.label>Чичо</UncleOrAunt.label>
+  <!-- EN: aunt -->
+  <UncleOrAunt.labelFemale>Леля</UncleOrAunt.labelFemale>
+  
+</LanguageData>

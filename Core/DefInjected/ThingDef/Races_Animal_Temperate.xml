@@ -1,0 +1,72 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- UNUSED -->
+  <Alphabeaver_Corpse.label>Мъртъв алфабобър</Alphabeaver_Corpse.label>
+  <Alphabeaver_Corpse.description>Труп на убит алфабобър.</Alphabeaver_Corpse.description>
+  
+  <!-- UNUSED -->
+  <Alphabeaver_Meat.label>Месо от алфа бобър</Alphabeaver_Meat.label>
+  <Alphabeaver_Meat.description>Месо от заколен алфабобър.</Alphabeaver_Meat.description>
+  
+  <!-- UNUSED -->
+  <Boomrat_Corpse.label>Мъртъв буумплъх</Boomrat_Corpse.label>
+  <Boomrat_Corpse.description>Труп на убит буумплъх.</Boomrat_Corpse.description>
+  
+  <!-- UNUSED -->
+  <Boomrat_Meat.label>Месо от буумплъх</Boomrat_Meat.label>
+  <Boomrat_Meat.description>Месо на заколен буумплъх.</Boomrat_Meat.description>
+  
+  <!-- UNUSED -->
+  <Deer_Corpse.label>Мъртъв елен</Deer_Corpse.label>
+  <Deer_Corpse.description>Труп на убит елен.</Deer_Corpse.description>
+  
+  <!-- UNUSED -->
+  <Deer_Meat.label>Месо от елен</Deer_Meat.label>
+  <Deer_Meat.description>Месо от заколен елен.</Deer_Meat.description>
+  
+  <!-- UNUSED -->
+  <Elk_Corpse.label>Мъртъв лос</Elk_Corpse.label>
+  <Elk_Corpse.description>Труп на убит лос.</Elk_Corpse.description>
+  
+  <!-- UNUSED -->
+  <Elk_Meat.label>Месо от лос</Elk_Meat.label>
+  <Elk_Meat.description>Месо от заколен лос.</Elk_Meat.description>
+  
+  <!-- UNUSED -->
+  <Squirrel_Corpse.label>Мъртва катерица</Squirrel_Corpse.label>
+  <Squirrel_Corpse.description>Труп на мъртва катерица.</Squirrel_Corpse.description>
+  
+  <!-- UNUSED -->
+  <Squirrel_Meat.label>Месо от катерица</Squirrel_Meat.label>
+  <Squirrel_Meat.description>Месо на заколена катерица.</Squirrel_Meat.description>
+  
+  <!-- UNUSED -->
+  <Thrumbo_Corpse.label>Мъртво тръмбо</Thrumbo_Corpse.label>
+  <Thrumbo_Corpse.description>Труп на убито тръмбо.</Thrumbo_Corpse.description>
+  
+  <!-- UNUSED -->
+  <Thrumbo_Meat.label>Месо от тръмбо</Thrumbo_Meat.label>
+  <Thrumbo_Meat.description>Месото на заколено тръмбо.</Thrumbo_Meat.description>
+  
+  <!-- UNUSED -->
+  <Tortoise_Corpse.label>Мъртва костенурка</Tortoise_Corpse.label>
+  <Tortoise_Corpse.description>Труп на убита костенурка.</Tortoise_Corpse.description>
+  
+  <!-- UNUSED -->
+  <Tortoise_Meat.label>Месо от костенурка</Tortoise_Meat.label>
+  <Tortoise_Meat.description>Месото на заколена костенурка.</Tortoise_Meat.description>
+  
+  <!-- UNUSED -->
+  <WildBoar_Corpse.label>Мъртъв глиган</WildBoar_Corpse.label>
+  <WildBoar_Corpse.description>Труп на убит глиган.</WildBoar_Corpse.description>
+  
+  <!-- UNUSED -->
+  <WildBoar_Leather.label>Кожа от глиган</WildBoar_Leather.label>
+  <WildBoar_Leather.description>Кожата на глиган.</WildBoar_Leather.description>
+  
+  <!-- UNUSED -->
+  <WildBoar_Meat.label>Месо от глиган</WildBoar_Meat.label>
+  <WildBoar_Meat.description>Месо на заколен глиган.</WildBoar_Meat.description>
+  
+</LanguageData>

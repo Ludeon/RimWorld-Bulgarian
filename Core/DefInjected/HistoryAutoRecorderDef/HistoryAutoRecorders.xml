@@ -1,0 +1,56 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: recovery -->
+  <Adaptation.label>възстановяване</Adaptation.label>
+  <Adaptation.graphLabelY>Дни</Adaptation.graphLabelY>
+  <!-- EN: {0} days -->
+  <Adaptation.valueFormat>TODO</Adaptation.valueFormat>
+  
+  <!-- EN: mood -->
+  <ColonistMood.label>настроение</ColonistMood.label>
+  <ColonistMood.graphLabelY>% настроения</ColonistMood.graphLabelY>
+  
+  <!-- EN: free colonists -->
+  <FreeColonists.label>заселници</FreeColonists.label>
+  <FreeColonists.graphLabelY>Заселници</FreeColonists.graphLabelY>
+  
+  <!-- EN: pop recovery -->
+  <PopAdaptation.label>възстановяване на население</PopAdaptation.label>
+  <PopAdaptation.graphLabelY>Дни</PopAdaptation.graphLabelY>
+  <!-- EN: {0} days -->
+  <PopAdaptation.valueFormat>TODO</PopAdaptation.valueFormat>
+  
+  <!-- EN: pop intent x10 -->
+  <PopIntent.label>напрежение по населението x10</PopIntent.label>
+  <PopIntent.graphLabelY>Дни</PopIntent.graphLabelY>
+  <!-- EN: {0} days -->
+  <PopIntent.valueFormat>TODO</PopIntent.valueFormat>
+  
+  <!-- EN: prisoners -->
+  <Prisoners.label>затворници</Prisoners.label>
+  <Prisoners.graphLabelY>Затворници</Prisoners.graphLabelY>
+  
+  <!-- EN: fun points /10 -->
+  <ThreatPoints.label>точки веселие /10</ThreatPoints.label>
+  <ThreatPoints.graphLabelY>Точки</ThreatPoints.graphLabelY>
+  <!-- EN: {0} points -->
+  <ThreatPoints.valueFormat>TODO</ThreatPoints.valueFormat>
+  
+  <!-- EN: wealth (buildings) -->
+  <Wealth_Buildings.label>съоръжения</Wealth_Buildings.label>
+  <Wealth_Buildings.graphLabelY>Стойност</Wealth_Buildings.graphLabelY>
+  
+  <!-- EN: wealth (items) -->
+  <Wealth_Items.label>предмети</Wealth_Items.label>
+  <Wealth_Items.graphLabelY>Стойност</Wealth_Items.graphLabelY>
+  
+  <!-- EN: wealth (creatures) -->
+  <Wealth_Pawns.label>животни</Wealth_Pawns.label>
+  <Wealth_Pawns.graphLabelY>Стойност</Wealth_Pawns.graphLabelY>
+  
+  <!-- EN: wealth (total) -->
+  <Wealth_Total.label>богатство (общо)</Wealth_Total.label>
+  <Wealth_Total.graphLabelY>Стойност</Wealth_Total.graphLabelY>
+  
+</LanguageData>

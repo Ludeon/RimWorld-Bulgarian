@@ -1,0 +1,46 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: arm -->
+  <Arm.label>ръка</Arm.label>
+  
+  <!-- EN: clavicle -->
+  <Clavicle.label>ключица</Clavicle.label>
+  
+  <!-- EN: femur -->
+  <Femur.label>бедро</Femur.label>
+  
+  <!-- EN: finger -->
+  <Finger.label>палец</Finger.label>
+  
+  <!-- EN: hand -->
+  <Hand.label>китка</Hand.label>
+  
+  <!-- EN: humerus -->
+  <Humerus.label>раменна кост</Humerus.label>
+  
+  <!-- EN: pelvis -->
+  <Pelvis.label>таз</Pelvis.label>
+  
+  <!-- EN: radius -->
+  <Radius.label>лакът</Radius.label>
+  
+  <!-- EN: shoulder -->
+  <Shoulder.label>рамо</Shoulder.label>
+  
+  <!-- EN: sternum -->
+  <Sternum.label>гръдна кост</Sternum.label>
+  
+  <!-- EN: tibia -->
+  <Tibia.label>подбедрена кост</Tibia.label>
+  
+  <!-- EN: toe -->
+  <Toe.label>палец</Toe.label>
+  
+  <!-- EN: torso -->
+  <Torso.label>торс</Torso.label>
+  
+  <!-- EN: utility slot -->
+  <Waist.label>талия</Waist.label>
+  
+</LanguageData>

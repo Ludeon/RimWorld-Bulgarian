@@ -1,0 +1,16 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- UNUSED -->
+  <ElectricCremation.label>Електрическо кремиране</ElectricCremation.label>
+  <ElectricCremation.description>Отключва Крематориумът - пещ, с която могат да се унищожават трупове и безполезни дрехи и предмети.</ElectricCremation.description>
+  
+  <!-- UNUSED -->
+  <ElectricSmelting.label>Електрическа пещ</ElectricSmelting.label>
+  <ElectricSmelting.description>Отключва електическата пещ, която използва топлина и силни електромагнити за да извлече метал от безполезни парчета шлака или други предмети.</ElectricSmelting.description>
+  
+  <!-- UNUSED -->
+  <IEDIncendiary.label>Импровизирани подпалващи устройства</IEDIncendiary.label>
+  <IEDIncendiary.description>Позволява производството на запалителни боеприпаси за гаубици, които могат да се използват и за някои видове капани.</IEDIncendiary.description>
+  
+</LanguageData>

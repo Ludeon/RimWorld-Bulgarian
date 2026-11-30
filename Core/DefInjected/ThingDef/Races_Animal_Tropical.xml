@@ -1,0 +1,52 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- UNUSED -->
+  <Boomalope_Corpse.label>Мъртва буумалопа</Boomalope_Corpse.label>
+  <Boomalope_Corpse.description>Труп на убита буумалопа.</Boomalope_Corpse.description>
+  
+  <!-- UNUSED -->
+  <Boomalope_Meat.label>Месо от буумалопа</Boomalope_Meat.label>
+  <Boomalope_Meat.description>Месо от заколена буумалопа.</Boomalope_Meat.description>
+  
+  <!-- UNUSED -->
+  <Capybara_Corpse.label>Мъртва капибара</Capybara_Corpse.label>
+  <Capybara_Corpse.description>Труп на убита капибара.</Capybara_Corpse.description>
+  
+  <!-- UNUSED -->
+  <Capybara_Meat.label>Месо от капибара</Capybara_Meat.label>
+  <Capybara_Meat.description>Месо от заколена капибара.</Capybara_Meat.description>
+  
+  <!-- UNUSED -->
+  <Chinchilla_Corpse.label>Мъртва чинчила</Chinchilla_Corpse.label>
+  <Chinchilla_Corpse.description>Труп на убита чинчила.</Chinchilla_Corpse.description>
+  
+  <!-- UNUSED -->
+  <Chinchilla_Meat.label>Месо от чинчила</Chinchilla_Meat.label>
+  <Chinchilla_Meat.description>Месо от заколена чинчила.</Chinchilla_Meat.description>
+  
+  <!-- UNUSED -->
+  <Cobra_Corpse.label>Мъртва кобра</Cobra_Corpse.label>
+  <Cobra_Corpse.description>Труп на убита кобра.</Cobra_Corpse.description>
+  
+  <!-- UNUSED -->
+  <Cobra_Meat.label>Месо от кобра</Cobra_Meat.label>
+  <Cobra_Meat.description>Месо от заколена кобра.</Cobra_Meat.description>
+  
+  <!-- UNUSED -->
+  <Cougar_Corpse.label>Мъртва пантера</Cougar_Corpse.label>
+  <Cougar_Corpse.description>Труп на убита пантера.</Cougar_Corpse.description>
+  
+  <!-- UNUSED -->
+  <Cougar_Meat.label>Месо от пантера</Cougar_Meat.label>
+  <Cougar_Meat.description>Месо от заколена пантера.</Cougar_Meat.description>
+  
+  <!-- UNUSED -->
+  <Monkey_Corpse.label>Мъртва маймуна</Monkey_Corpse.label>
+  <Monkey_Corpse.description>Труп на убита маймуна.</Monkey_Corpse.description>
+  
+  <!-- UNUSED -->
+  <Monkey_Meat.label>Месо от маймуна</Monkey_Meat.label>
+  <Monkey_Meat.description>Месо от заколена маймуна.</Monkey_Meat.description>
+  
+</LanguageData>

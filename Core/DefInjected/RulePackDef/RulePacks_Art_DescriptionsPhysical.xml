@@ -1,0 +1,68 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN:
+    <li>physical_description_root->This furniture is engraved with a [depiction] of [image]. [desc_sentence_group]</li>
+    <li>physical_description_root->This furniture bears a [depiction] of [image]. [desc_sentence_group]</li>
+    <li>physical_description_root->An engraving on this furniture [depicts] [image]. [desc_sentence_group]</li>
+  -->
+  <ArtDescription_Furniture.rulePack.rulesStrings>
+    <li>physical_description_root->Тази мебел е гравирана с [depiction] на [image]. [desc_sentence_group]</li>
+    <li>physical_description_root->Една гравюра върху тази мебел [depicts] [image]. [desc_sentence_group]</li>
+    <li>physical_description_root->Тази мебел носи [depiction] на [image]. [desc_sentence_group]</li>
+  </ArtDescription_Furniture.rulePack.rulesStrings>
+  
+  <!-- EN:
+    <li>physical_description_root->The sarcophagus is engraved with a [depiction] of [image]. [desc_sentence_group]</li>
+    <li>physical_description_root->The sarcophagus bears a [depiction] of [image]. [desc_sentence_group]</li>
+    <li>physical_description_root->The sarcophagus is engraved with a [depiction] of [image]. [desc_sentence_group]</li>
+    <li>physical_description_root->An engraving on this sarcophagus [depicts] [image]. [desc_sentence_group]</li>
+  -->
+  <ArtDescription_SarcophagusPlate.rulePack.rulesStrings>
+    <li>physical_description_root->Капакът на саркофага [depicts] [image]. [desc_sentence_group]</li>
+    <li>physical_description_root->Капакът на саркофага има [depiction] на [image]. [desc_sentence_group]</li>
+    <li>physical_description_root->Капакът на саркофага е [depiction] на [image]. [desc_sentence_group]</li>
+  </ArtDescription_SarcophagusPlate.rulePack.rulesStrings>
+  
+  <!-- EN:
+    <li>physical_description_root->This [sculpture] [depicts] [image]. [desc_sentence_group]</li>
+    <li>physical_description_root->This [sculpture] bears a [depiction] of [image]. [desc_sentence_group]</li>
+    <li>physical_description_root->On this [sculpture] is a [depiction] of [image]. [desc_sentence_group]</li>
+    <li>sculpture->sculpture</li>
+    <li>sculpture->work</li>
+    <li>sculpture->piece</li>
+    <li>sculpture->carving</li>
+  -->
+  <ArtDescription_Sculpture.rulePack.rulesStrings>
+    <li>physical_description_root->Тази [sculpture] [depicts] [image]. [desc_sentence_group]</li>
+    <li>physical_description_root->Тази [sculpture] носи [depiction] на [image]. [desc_sentence_group]</li>
+    <li>physical_description_root->На тази [sculpture] има [depiction] на [image]. [desc_sentence_group]</li>
+    <li>sculpture->скулптура</li>
+    <li>sculpture->творба</li>
+    <li>sculpture->статуя</li>
+    <li>sculpture->фреска</li>
+  </ArtDescription_Sculpture.rulePack.rulesStrings>
+  
+  <!-- EN:
+    <li>physical_description_root->This weapon is engraved with a [depiction] of [image]. [desc_sentence_group]</li>
+    <li>physical_description_root->This weapon bears a [depiction] of [image]. [desc_sentence_group]</li>
+    <li>physical_description_root->An engraving on this weapon [depicts] [image]. [desc_sentence_group]</li>
+  -->
+  <ArtDescription_WeaponGun.rulePack.rulesStrings>
+    <li>physical_description_root->Това оръжие е гравирано с [depiction] на [image]. [desc_sentence_group]</li>
+    <li>physical_description_root->Една гравюра върху оръжието [depicts] [image]. [desc_sentence_group]</li>
+    <li>physical_description_root->Това оръжие носи [depiction] на [image]. [desc_sentence_group]</li>
+  </ArtDescription_WeaponGun.rulePack.rulesStrings>
+  
+  <!-- EN:
+    <li>physical_description_root->This weapon is engraved with a [depiction] of [image]. [desc_sentence_group]</li>
+    <li>physical_description_root->This weapon bears a [depiction] of [image]. [desc_sentence_group]</li>
+    <li>physical_description_root->An engraving on this weapon [depicts] [image]. [desc_sentence_group]</li>
+  -->
+  <ArtDescription_WeaponMelee.rulePack.rulesStrings>
+    <li>physical_description_root->Това оръжие е гравирано с [depiction] на [image]. [desc_sentence_group]</li>
+    <li>physical_description_root->Една гравюра върху оръжието [depicts] [image]. [desc_sentence_group]</li>
+    <li>physical_description_root->Това оръжие носи [depiction] на [image]. [desc_sentence_group]</li>
+  </ArtDescription_WeaponMelee.rulePack.rulesStrings>
+  
+</LanguageData>

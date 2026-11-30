@@ -1,0 +1,51 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: cat -->
+  <Cat.label>Котка</Cat.label>
+  <!-- EN: kitten -->
+  <Cat.lifeStages.kitten.label>Коте бебе</Cat.lifeStages.kitten.label>
+  <Cat.lifeStages.1.labelFemale>Млада Котка</Cat.lifeStages.1.labelFemale>
+  <Cat.lifeStages.1.labelMale>Млад Котарак</Cat.lifeStages.1.labelMale>
+  <Cat.lifeStages.2.labelFemale>Котка</Cat.lifeStages.2.labelFemale>
+  <Cat.lifeStages.2.labelMale>Котарак</Cat.lifeStages.2.labelMale>
+  
+  <!-- EN: guinea pig -->
+  <GuineaPig.label>TODO</GuineaPig.label>
+  
+  <!-- EN: husky -->
+  <Husky.label>Хъски</Husky.label>
+  <!-- EN: huskies -->
+  <Husky.labelPlural>TODO</Husky.labelPlural>
+  <!-- EN: husky puppy -->
+  <Husky.lifeStages.husky_puppy.label>Пале Хъски</Husky.lifeStages.husky_puppy.label>
+  <!-- EN: husky puppies -->
+  <Husky.lifeStages.husky_puppy.labelPlural>TODO</Husky.lifeStages.husky_puppy.labelPlural>
+  <Husky.lifeStages.1.label>Младо Хъски</Husky.lifeStages.1.label>
+  <Husky.lifeStages.2.label>Хъски</Husky.lifeStages.2.label>
+  
+  <!-- EN: labrador retriever -->
+  <LabradorRetriever.label>Labrador Retriever</LabradorRetriever.label>
+  <!-- EN: labrador puppy -->
+  <LabradorRetriever.lifeStages.labrador_puppy.label>Labrador Retriever Welpe</LabradorRetriever.lifeStages.labrador_puppy.label>
+  <!-- EN: labrador puppies -->
+  <LabradorRetriever.lifeStages.labrador_puppy.labelPlural>TODO</LabradorRetriever.lifeStages.labrador_puppy.labelPlural>
+  <LabradorRetriever.lifeStages.1.label>Junger Labrador Retriever</LabradorRetriever.lifeStages.1.label>
+  <LabradorRetriever.lifeStages.2.label>Labrador Retriever</LabradorRetriever.lifeStages.2.label>
+  
+  <!-- EN: monkey -->
+  <Monkey.label>Маймуна</Monkey.label>
+  <Monkey.lifeStages.0.label>Бебе Маймуна</Monkey.lifeStages.0.label>
+  <Monkey.lifeStages.1.label>Млада Маймуна</Monkey.lifeStages.1.label>
+  <Monkey.lifeStages.2.label>Маймуна</Monkey.lifeStages.2.label>
+  
+  <!-- EN: yorkshire terrier -->
+  <YorkshireTerrier.label>Йоркширски Териер</YorkshireTerrier.label>
+  <!-- EN: yorkshire terrier puppy -->
+  <YorkshireTerrier.lifeStages.yorkshire_terrier_puppy.label>Пале Йоркширски Териер</YorkshireTerrier.lifeStages.yorkshire_terrier_puppy.label>
+  <!-- EN: yorkshire terrier puppies -->
+  <YorkshireTerrier.lifeStages.yorkshire_terrier_puppy.labelPlural>TODO</YorkshireTerrier.lifeStages.yorkshire_terrier_puppy.labelPlural>
+  <YorkshireTerrier.lifeStages.1.label>Млад Йоркширски Териер</YorkshireTerrier.lifeStages.1.label>
+  <YorkshireTerrier.lifeStages.2.label>Йоркширски Териер</YorkshireTerrier.lifeStages.2.label>
+  
+</LanguageData>

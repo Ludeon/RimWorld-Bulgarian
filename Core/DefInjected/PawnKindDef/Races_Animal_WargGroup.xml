@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: warg -->
+  <Warg.label>Варг</Warg.label>
+  <!-- EN: warg puppy -->
+  <Warg.lifeStages.warg_puppy.label>Пале Варг</Warg.lifeStages.warg_puppy.label>
+  <!-- EN: warg puppies -->
+  <Warg.lifeStages.warg_puppy.labelPlural>TODO</Warg.lifeStages.warg_puppy.labelPlural>
+  <Warg.lifeStages.1.label>Млад Варг</Warg.lifeStages.1.label>
+  <Warg.lifeStages.2.label>Варг</Warg.lifeStages.2.label>
+  
+</LanguageData>

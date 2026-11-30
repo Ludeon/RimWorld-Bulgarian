@@ -1,0 +1,49 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: clear -->
+  <Clear.label>Ясно</Clear.label>
+  <!-- EN: A clear day. No penalties or modifiers. -->
+  <Clear.description>Ясно и безоблачно небе. Не носи предимства или недостатъци.</Clear.description>
+  
+  <!-- EN: dry thunderstorm -->
+  <DryThunderstorm.label>Суха гръмотевична буря</DryThunderstorm.label>
+  <!-- EN: Dry thunderstorms are dangerous because the lightning can start fires and there is no rain to put them out. -->
+  <DryThunderstorm.description>Сухите бури са много опасни, тъй като светкавиците мигат да запалят пожари, а няма дъжд, който да ги загаси.</DryThunderstorm.description>
+  
+  <!-- EN: fog -->
+  <Fog.label>Мъгливо</Fog.label>
+  <!-- EN: Fog reduces the accuracy of ranged weapons. -->
+  <Fog.description>Мъгливото време намалява шанса за поразяване на далечни мишени.</Fog.description>
+  
+  <!-- EN: foggy rain -->
+  <FoggyRain.label>Мъгливо с дъжд</FoggyRain.label>
+  <!-- EN: Reduces accuracy and movement speed. -->
+  <FoggyRain.description>Дъждът намалява шанса за поразяване на далечни мишени (както и мъглата), забавя движението и гаси пожари.</FoggyRain.description>
+  
+  <!-- EN: rain -->
+  <Rain.label>Дъждовно</Rain.label>
+  <!-- EN: Rain reduces the accuracy of ranged weapons, extinguishes fire, and slows people down. -->
+  <Rain.description>Дъждът намалява шанса за поразяване на далечни мишени, забавя движението и гаси пожари.</Rain.description>
+  
+  <!-- EN: rainy thunderstorm -->
+  <RainyThunderstorm.label>Дъждовна гръмотевична буря</RainyThunderstorm.label>
+  <!-- EN: The lightning will start fires, but the rain will put it out. The rain also reduces movement speed and shooting accuracy. -->
+  <RainyThunderstorm.description>Светкавиците могат да запалят огньве, които силният дъжд бързо угася, но за сметка на това намалява шанса за поразяване на далечни мишени и забавя движението.</RainyThunderstorm.description>
+  
+  <!-- EN: gentle snow -->
+  <SnowGentle.label>Лек снеговалеж</SnowGentle.label>
+  <!-- EN: Snow reduces the accuracy of ranged weapons, extinguishes fire, and slows people down. -->
+  <SnowGentle.description>Снегът намалява шанса за поразяване на далечни мишени, забавя движението и гаси пожари.</SnowGentle.description>
+  
+  <!-- EN: hard snow -->
+  <SnowHard.label>Силен снеговалеж</SnowHard.label>
+  <!-- EN: Snow reduces the accuracy of ranged weapons, extinguishes fire, and slows people down. -->
+  <SnowHard.description>Снегът намалява шанса за поразяване на далечни мишени, забавя движението и гаси пожари.</SnowHard.description>
+  
+  <!-- EN: underground -->
+  <Underground.label>TODO</Underground.label>
+  <!-- EN: There is no weather underground. -->
+  <Underground.description>TODO</Underground.description>
+  
+</LanguageData>

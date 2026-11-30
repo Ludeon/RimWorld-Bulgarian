@@ -1,0 +1,49 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: barn -->
+  <Barn.label>Обор</Barn.label>
+  
+  <!-- EN: barracks -->
+  <Barracks.label>Казарма</Barracks.label>
+  
+  <!-- EN: bedroom -->
+  <Bedroom.label>Спалня</Bedroom.label>
+  
+  <!-- EN: dining room -->
+  <DiningRoom.label>Трапезария</DiningRoom.label>
+  
+  <!-- EN: hospital -->
+  <Hospital.label>Болнична стая</Hospital.label>
+  
+  <!-- EN: kitchen -->
+  <Kitchen.label>Кухня</Kitchen.label>
+  
+  <!-- EN: laboratory -->
+  <Laboratory.label>Лаборатория</Laboratory.label>
+  
+  <!-- EN: none -->
+  <None.label>Няма</None.label>
+  
+  <!-- EN: prison barracks -->
+  <PrisonBarracks.label>Затворническа казарма</PrisonBarracks.label>
+  
+  <!-- EN: prison cell -->
+  <PrisonCell.label>Затворническа клетка</PrisonCell.label>
+  
+  <!-- EN: rec room -->
+  <RecRoom.label>Всекидневна</RecRoom.label>
+  
+  <!-- EN: room -->
+  <Room.label>Стая</Room.label>
+  
+  <!-- EN: storeroom -->
+  <Storeroom.label>TODO</Storeroom.label>
+  
+  <!-- EN: tomb -->
+  <Tomb.label>Крипта</Tomb.label>
+  
+  <!-- EN: workshop -->
+  <Workshop.label>Цех</Workshop.label>
+  
+</LanguageData>

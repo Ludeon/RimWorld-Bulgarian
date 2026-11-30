@@ -1,0 +1,28 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- UNUSED -->
+  <CabinFever.stages.0.label>Изнервеност (лека)</CabinFever.stages.0.label>
+  <CabinFever.stages.0.description>От няколко дни не съм излизал навън. Искам да подишам чист въздух.</CabinFever.stages.0.description>
+  <CabinFever.stages.1.label>Изнервеност (силна)</CabinFever.stages.1.label>
+  <CabinFever.stages.1.description>Чувствам се като птица в кафез. Не съм излизал толкова отдавна. Иде ми да полудея!</CabinFever.stages.1.description>
+  
+  <!-- UNUSED -->
+  <Crowded.stages.0.label>Много хора</Crowded.stages.0.label>
+  <Crowded.stages.0.description>В това помещение има доста хора.</Crowded.stages.0.description>
+  <Crowded.stages.1.label>Пренаселено</Crowded.stages.1.label>
+  <Crowded.stages.1.description>Това помещение е пренаселено. Ще се чувствам по-добре, ако имам малко място на разположение.</Crowded.stages.1.description>
+  <Crowded.stages.2.label>Много пренаселено</Crowded.stages.2.label>
+  <Crowded.stages.2.description>Това помещение е толкова пренаселено, че едва дишам. Искам повече място!</Crowded.stages.2.description>
+  
+  <!-- UNUSED -->
+  <LowExpectations.stages.0.label>Умерени очаквания</LowExpectations.stages.0.label>
+  <LowExpectations.stages.0.description>Поселището ни не е особено богато и не мога да се поглезя както трябва.</LowExpectations.stages.0.description>
+  <LowExpectations.stages.1.label>Слаби очаквания</LowExpectations.stages.1.label>
+  <LowExpectations.stages.1.description>Поселището ни едва сега се развива и нямаме много луксозни предмети. Трябва да бъдем силни.</LowExpectations.stages.1.description>
+  <LowExpectations.stages.2.label>Ниски очаквания</LowExpectations.stages.2.label>
+  <LowExpectations.stages.2.description>Не сме тук отдавна и поселището ни е бедно. Трябва да бъдем силни.</LowExpectations.stages.2.description>
+  <LowExpectations.stages.3.label>Много ниски очаквания</LowExpectations.stages.3.label>
+  <LowExpectations.stages.3.description>Намирам се навън без покрив над главата. Искам само да оцелея.</LowExpectations.stages.3.description>
+  
+</LanguageData>

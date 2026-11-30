@@ -1,0 +1,23 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: drop pod -->
+  <ActiveDropPod.label>TODO</ActiveDropPod.label>
+  
+  <!-- EN: drop pod -->
+  <ActiveDropPodMechanoid.label>TODO</ActiveDropPodMechanoid.label>
+  
+  <!-- UNUSED -->
+  <DropPod.label>Спасителна капсула</DropPod.label>
+  
+  <!-- EN: fire -->
+  <Fire.label>Огън</Fire.label>
+  
+  <!-- UNUSED -->
+  <Puddle_Fuel.label>Локва от гориво</Puddle_Fuel.label>
+  <Puddle_Fuel.description>Лесно запалима горивна течност.</Puddle_Fuel.description>
+  
+  <!-- EN: spark -->
+  <Spark.label>Искра</Spark.label>
+  
+</LanguageData>

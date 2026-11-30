@@ -1,0 +1,50 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: journey offer -->
+  <GiveQuest_EndGame_ShipEscape.label>TODO</GiveQuest_EndGame_ShipEscape.label>
+  <!-- EN: Journey offer -->
+  <GiveQuest_EndGame_ShipEscape.letterLabel>TODO</GiveQuest_EndGame_ShipEscape.letterLabel>
+  
+  <!-- EN: quest -->
+  <GiveQuest_Random.label>TODO</GiveQuest_Random.label>
+  <!-- EN: Quest available -->
+  <GiveQuest_Random.letterLabel>TODO</GiveQuest_Random.letterLabel>
+  
+  <!-- UNUSED -->
+  <Quest_BanditCamp.label>задача: унищожи бандитите</Quest_BanditCamp.label>
+  <Quest_BanditCamp.letterLabel>Задача: унищожи бандитите</Quest_BanditCamp.letterLabel>
+  <Quest_BanditCamp.letterText>{0}, {1} от фракция {2}, съобщава за важна информация.\n\nИзглежда, наблизо има шайка бандити . {0} иска да изтрие тази банда от лицето на земята: да се ликвидира бандата и да се унищожат всички турели.\n\n{0} казва, че {5}.\n\nВ случай на успех, отношенията с фракцията ще се увеличат. Също така обещават награда на стойност {6}:\n\n{3}\n\nАко не унищожите лагера в рамките на {4} дни, те ще го направя сами.</Quest_BanditCamp.letterText>
+  
+  <!-- UNUSED -->
+  <Quest_DownedRefugee.label>ранен бежанец</Quest_DownedRefugee.label>
+  <Quest_DownedRefugee.letterLabel>Ранен бежанец</Quest_DownedRefugee.letterLabel>
+  <Quest_DownedRefugee.letterText>{PAWN_nameDef} се свързва с вас по радио и моли за помощ. {PAWN_objective} нанесе тежка рана, и {PAWN_pronoun} не в състояние да се движи. Без ваша помощ {PAWN_pronoun} ще умре след {0} дни.\n\n{PAWN_objective} {1} години и {PAWN_pronoun} {2}. {PAWN_nameDef} обещава да се присъединява към вас, ако го спасите {PAWN_possessive}.\n\n{PAWN_nameDef} казва, че {3}.</Quest_DownedRefugee.letterText>
+  
+  <!-- UNUSED -->
+  <Quest_ItemStash.label>координати на скривалище</Quest_ItemStash.label>
+  <Quest_ItemStash.letterLabel>Координати на скривалище</Quest_ItemStash.letterLabel>
+  <Quest_ItemStash.letterText>{0}, {1} от фракция {2}, съобщава че е научил за координати на съкровище със ценни вещи на обща стойност {6}, недалеч от нас. Там има:\n\n{3}\n\nСъкровището е малко вероятно да остане непокътнат за дълго: след {4} дни със сигурност някой ще вземе съкровището.\n\nЦенните вещи имат свойството да привличат различни опасности, затова бъдете внимателен! {0} казва, че {5}</Quest_ItemStash.letterText>
+  
+  <!-- UNUSED -->
+  <Quest_ItemStashAICore.label>координати на скривалище</Quest_ItemStashAICore.label>
+  <Quest_ItemStashAICore.letterLabel>Координати на скривалище</Quest_ItemStashAICore.letterLabel>
+  <Quest_ItemStashAICore.letterText>{0}, {1} от фракция {2}, съобщава че е научил за координати на съкровище със ценни вещи на обща стойност {6}, недалеч от нас. Там има:\n\n{3}\n\nСъкровището е малко вероятно да остане непокътнат за дълго: след {4} дни със сигурност някой ще вземе съкровището.\n\nЦенните вещи имат свойството да привличат различни опасности, затова бъдете внимателен! {0} казва, че {5}</Quest_ItemStashAICore.letterText>
+  
+  <!-- UNUSED -->
+  <Quest_JourneyOffer.label>спасителен кораб</Quest_JourneyOffer.label>
+  
+  <!-- UNUSED -->
+  <Quest_PeaceTalks.label>преговори</Quest_PeaceTalks.label>
+  <Quest_PeaceTalks.letterLabel>Преговори</Quest_PeaceTalks.letterLabel>
+  <Quest_PeaceTalks.letterText>{PAWN_nameDef}, {0} от фракция {1}, съобщава че иска да се срещне с вас на неутрална територия за преговори.\n\nТова е добра възможност да подобрите отношенията с фракцията и с да получите дипломатически подаръци, но знайте: неумел преговарящ, може да нанася повече вреди, отколкото ползи.\n\nПредложението е актуално за {2} дни.</Quest_PeaceTalks.letterText>
+  
+  <!-- UNUSED -->
+  <Quest_PrisonerRescue.label>спасени затворници</Quest_PrisonerRescue.label>
+  <Quest_PrisonerRescue.letterLabel>Спасени затворници</Quest_PrisonerRescue.letterLabel>
+  <Quest_PrisonerRescue.letterText>Затворници, намиращи се в плен от фракция {0}, успяха да се доберат до радиопредавателя и да се свържат с вас!\n\n{PAWN_nameDef} се намират наблизо в лагер под въоръжена охрана. Спасените {PAWN_objective}, и {PAWN_pronoun} желаят да влязат в вашата колония. {PAWN_pronoun} е на {1}-годишна възраст {2}. {PAWN_pronoun} казва това {3}</Quest_PrisonerRescue.letterText>
+  
+  <!-- UNUSED -->
+  <Quest_TradeRequest.label>търговска заявка</Quest_TradeRequest.label>
+  
+</LanguageData>

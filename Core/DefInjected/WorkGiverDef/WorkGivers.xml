@@ -1,0 +1,784 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: release prisoners -->
+  <BasicReleasePrisoner.label>TODO</BasicReleasePrisoner.label>
+  <!-- EN: releasing -->
+  <BasicReleasePrisoner.gerund>TODO</BasicReleasePrisoner.gerund>
+  <!-- EN: release -->
+  <BasicReleasePrisoner.verb>TODO</BasicReleasePrisoner.verb>
+  
+  <!-- EN: build roofs -->
+  <BuildRoofs.label>TODO</BuildRoofs.label>
+  <!-- EN: building roof -->
+  <BuildRoofs.gerund>TODO</BuildRoofs.gerund>
+  <!-- EN: build roof -->
+  <BuildRoofs.verb>TODO</BuildRoofs.verb>
+  
+  <!-- UNUSED -->
+  <BuryCorpses.label>Погреби трупове</BuryCorpses.label>
+  <BuryCorpses.verb>погребвам</BuryCorpses.verb>
+  <BuryCorpses.gerund>погребва</BuryCorpses.gerund>
+  
+  <!-- EN: chat with prisoners -->
+  <ChatWithPrisoner.label>разговаряй със затворник</ChatWithPrisoner.label>
+  <!-- EN: chatting with -->
+  <ChatWithPrisoner.gerund>разговаря с</ChatWithPrisoner.gerund>
+  <!-- EN: chat with -->
+  <ChatWithPrisoner.verb>разговарям с</ChatWithPrisoner.verb>
+  
+  <!-- EN: clear snow -->
+  <CleanClearSnow.label>Почисти сняг</CleanClearSnow.label>
+  <!-- EN: clearing snow -->
+  <CleanClearSnow.gerund>чисти</CleanClearSnow.gerund>
+  <!-- EN: clear snow -->
+  <CleanClearSnow.verb>чистя</CleanClearSnow.verb>
+  
+  <!-- EN: clean filth -->
+  <CleanFilth.label>Почисти настилка</CleanFilth.label>
+  <!-- EN: cleaning -->
+  <CleanFilth.gerund>чисти</CleanFilth.gerund>
+  <!-- EN: clean -->
+  <CleanFilth.verb>чистя</CleanFilth.verb>
+  
+  <!-- EN: deliver resources to blueprints -->
+  <ConstructDeliverResourcesToBlueprints.label>Носи материали до</ConstructDeliverResourcesToBlueprints.label>
+  <!-- EN: working on -->
+  <ConstructDeliverResourcesToBlueprints.gerund>носи материали до</ConstructDeliverResourcesToBlueprints.gerund>
+  <!-- EN: work on -->
+  <ConstructDeliverResourcesToBlueprints.verb>нося материали до</ConstructDeliverResourcesToBlueprints.verb>
+  
+  <!-- EN: deliver resources to frames -->
+  <ConstructDeliverResourcesToFrames.label>Носи материали до</ConstructDeliverResourcesToFrames.label>
+  <!-- EN: working on -->
+  <ConstructDeliverResourcesToFrames.gerund>носи материали до</ConstructDeliverResourcesToFrames.gerund>
+  <!-- EN: work on -->
+  <ConstructDeliverResourcesToFrames.verb>нося материали до</ConstructDeliverResourcesToFrames.verb>
+  
+  <!-- EN: construct placed frames -->
+  <ConstructFinishFrames.label>Довърши постройка</ConstructFinishFrames.label>
+  <!-- EN: constructing -->
+  <ConstructFinishFrames.gerund>довършва</ConstructFinishFrames.gerund>
+  <!-- EN: construct -->
+  <ConstructFinishFrames.verb>довършвам</ConstructFinishFrames.verb>
+  
+  <!-- EN: remove floors -->
+  <ConstructRemoveFloors.label>Премахни настилки</ConstructRemoveFloors.label>
+  <!-- EN: removing floor -->
+  <ConstructRemoveFloors.gerund>премахва настилка</ConstructRemoveFloors.gerund>
+  <!-- EN: remove floor -->
+  <ConstructRemoveFloors.verb>премахвам настилка</ConstructRemoveFloors.verb>
+  
+  <!-- EN: remove foundation -->
+  <ConstructRemoveFoundations.label>TODO</ConstructRemoveFoundations.label>
+  <!-- EN: removing foundation -->
+  <ConstructRemoveFoundations.gerund>TODO</ConstructRemoveFoundations.gerund>
+  <!-- EN: remove foundation -->
+  <ConstructRemoveFoundations.verb>TODO</ConstructRemoveFoundations.verb>
+  
+  <!-- EN: smooth floors -->
+  <ConstructSmoothFloors.label>Изравни настилка</ConstructSmoothFloors.label>
+  <!-- EN: smoothing -->
+  <ConstructSmoothFloors.gerund>изравнява</ConstructSmoothFloors.gerund>
+  <!-- EN: smooth -->
+  <ConstructSmoothFloors.verb>изравнявам</ConstructSmoothFloors.verb>
+  
+  <!-- EN: smooth walls -->
+  <ConstructSmoothWalls.label>TODO</ConstructSmoothWalls.label>
+  <!-- EN: smoothing -->
+  <ConstructSmoothWalls.gerund>TODO</ConstructSmoothWalls.gerund>
+  <!-- EN: smooth -->
+  <ConstructSmoothWalls.verb>TODO</ConstructSmoothWalls.verb>
+  
+  <!-- EN: fill food hoppers -->
+  <CookFillHopper.label>Напълни табло за храна</CookFillHopper.label>
+  <!-- EN: filling -->
+  <CookFillHopper.gerund>пълни</CookFillHopper.gerund>
+  <!-- EN: fill -->
+  <CookFillHopper.verb>пълня</CookFillHopper.verb>
+  
+  <!-- EN: deconstruct structures -->
+  <Deconstruct.label>Разруши структура</Deconstruct.label>
+  <!-- EN: deconstructing -->
+  <Deconstruct.gerund>разрушава</Deconstruct.gerund>
+  <!-- EN: deconstruct -->
+  <Deconstruct.verb>разрушавам</Deconstruct.verb>
+  
+  <!-- EN: deconstruct structures for blueprints -->
+  <DeconstructForBlueprint.label>TODO</DeconstructForBlueprint.label>
+  <!-- EN: deconstructing -->
+  <DeconstructForBlueprint.gerund>TODO</DeconstructForBlueprint.gerund>
+  <!-- EN: deconstruct -->
+  <DeconstructForBlueprint.verb>TODO</DeconstructForBlueprint.verb>
+  
+  <!-- EN: deliver food to prisoners -->
+  <DeliverFoodToPrisoner.label>Носи храна на затворник</DeliverFoodToPrisoner.label>
+  <!-- EN: delivering food for -->
+  <DeliverFoodToPrisoner.gerund>носи храна на</DeliverFoodToPrisoner.gerund>
+  <!-- EN: deliver food for -->
+  <DeliverFoodToPrisoner.verb>нося храна на</DeliverFoodToPrisoner.verb>
+  
+  <!-- EN: deliver resources to blueprints -->
+  <DeliverResourcesToBlueprints.label>TODO</DeliverResourcesToBlueprints.label>
+  <!-- EN: delivering to -->
+  <DeliverResourcesToBlueprints.gerund>TODO</DeliverResourcesToBlueprints.gerund>
+  <!-- EN: deliver to -->
+  <DeliverResourcesToBlueprints.verb>TODO</DeliverResourcesToBlueprints.verb>
+  
+  <!-- EN: deliver resources to frames -->
+  <DeliverResourcesToFrames.label>TODO</DeliverResourcesToFrames.label>
+  <!-- EN: delivering to -->
+  <DeliverResourcesToFrames.gerund>TODO</DeliverResourcesToFrames.gerund>
+  <!-- EN: deliver to -->
+  <DeliverResourcesToFrames.verb>TODO</DeliverResourcesToFrames.verb>
+  
+  <!-- EN: brew liquors -->
+  <DoBillsBrew.label>Вари алкохол</DoBillsBrew.label>
+  <!-- EN: brewing at -->
+  <DoBillsBrew.gerund>вари</DoBillsBrew.gerund>
+  <!-- EN: brew at -->
+  <DoBillsBrew.verb>варя</DoBillsBrew.verb>
+  
+  <!-- EN: butcher creatures -->
+  <DoBillsButcherFlesh.label>Колене</DoBillsButcherFlesh.label>
+  <!-- EN: butchering at -->
+  <DoBillsButcherFlesh.gerund>коли</DoBillsButcherFlesh.gerund>
+  <!-- EN: butcher at -->
+  <DoBillsButcherFlesh.verb>коля</DoBillsButcherFlesh.verb>
+  
+  <!-- UNUSED -->
+  <DoBillsComponentAssemblyBench.label>Изработи компонент</DoBillsComponentAssemblyBench.label>
+  <DoBillsComponentAssemblyBench.verb>изработвам компонент</DoBillsComponentAssemblyBench.verb>
+  <DoBillsComponentAssemblyBench.gerund>изработва компонент</DoBillsComponentAssemblyBench.gerund>
+  
+  <!-- EN: cook meals at stove -->
+  <DoBillsCook.label>Готви ядене</DoBillsCook.label>
+  <!-- EN: cooking at -->
+  <DoBillsCook.gerund>готви</DoBillsCook.gerund>
+  <!-- EN: cook at -->
+  <DoBillsCook.verb>готвя</DoBillsCook.verb>
+  
+  <!-- EN: cook meals at campfire -->
+  <DoBillsCookCampfire.label>Готви на лагерен огън</DoBillsCookCampfire.label>
+  <!-- EN: cooking at -->
+  <DoBillsCookCampfire.gerund>готви</DoBillsCookCampfire.gerund>
+  <!-- EN: cook at -->
+  <DoBillsCookCampfire.verb>готвя</DoBillsCookCampfire.verb>
+  
+  <!-- EN: do cremation bills -->
+  <DoBillsCremate.label>Кремирай</DoBillsCremate.label>
+  <!-- EN: cremating at -->
+  <DoBillsCremate.gerund>кремира</DoBillsCremate.gerund>
+  <!-- EN: cremate at -->
+  <DoBillsCremate.verb>кремирам</DoBillsCremate.verb>
+  
+  <!-- EN: fabricate things -->
+  <DoBillsFabricationBench.label>TODO</DoBillsFabricationBench.label>
+  <!-- EN: fabricating things at -->
+  <DoBillsFabricationBench.gerund>TODO</DoBillsFabricationBench.gerund>
+  <!-- EN: fabricate things at -->
+  <DoBillsFabricationBench.verb>TODO</DoBillsFabricationBench.verb>
+  
+  <!-- EN: do bills at campfire -->
+  <DoBillsHaulCampfire.label>TODO</DoBillsHaulCampfire.label>
+  <!-- EN: working at -->
+  <DoBillsHaulCampfire.gerund>TODO</DoBillsHaulCampfire.gerund>
+  <!-- EN: work at -->
+  <DoBillsHaulCampfire.verb>TODO</DoBillsHaulCampfire.verb>
+  
+  <!-- EN: make things at machining table -->
+  <DoBillsMachiningTable.label>Изработи на механична маса</DoBillsMachiningTable.label>
+  <!-- EN: working at -->
+  <DoBillsMachiningTable.gerund>изработва</DoBillsMachiningTable.gerund>
+  <!-- EN: work at -->
+  <DoBillsMachiningTable.verb>изработвам</DoBillsMachiningTable.verb>
+  
+  <!-- EN: make apparel -->
+  <DoBillsMakeApparel.label>Ушии дреха</DoBillsMakeApparel.label>
+  <!-- EN: tailoring at -->
+  <DoBillsMakeApparel.gerund>шие</DoBillsMakeApparel.gerund>
+  <!-- EN: tailor at -->
+  <DoBillsMakeApparel.verb>шия</DoBillsMakeApparel.verb>
+  
+  <!-- EN: make weapons -->
+  <DoBillsMakeWeapons.label>Изработи оръжия</DoBillsMakeWeapons.label>
+  <!-- EN: smithing at -->
+  <DoBillsMakeWeapons.gerund>изработва</DoBillsMakeWeapons.gerund>
+  <!-- EN: smith at -->
+  <DoBillsMakeWeapons.verb>изработвам</DoBillsMakeWeapons.verb>
+  
+  <!-- EN: operate on animals -->
+  <DoBillsMedicalAnimalOperation.label>Операция на животно</DoBillsMedicalAnimalOperation.label>
+  <!-- EN: operating on -->
+  <DoBillsMedicalAnimalOperation.gerund>оперира</DoBillsMedicalAnimalOperation.gerund>
+  <!-- EN: operate on -->
+  <DoBillsMedicalAnimalOperation.verb>оперирам</DoBillsMedicalAnimalOperation.verb>
+  
+  <!-- EN: operate on humanlikes -->
+  <DoBillsMedicalHumanOperation.label>Операция на пациент</DoBillsMedicalHumanOperation.label>
+  <!-- EN: operating on -->
+  <DoBillsMedicalHumanOperation.gerund>оперира</DoBillsMedicalHumanOperation.gerund>
+  <!-- EN: operate on -->
+  <DoBillsMedicalHumanOperation.verb>оперирам</DoBillsMedicalHumanOperation.verb>
+  
+  <!-- UNUSED -->
+  <DoBillsMedicalMechanoidOperation.label>модифицикай механоид</DoBillsMedicalMechanoidOperation.label>
+  <DoBillsMedicalMechanoidOperation.verb>модифицирам</DoBillsMedicalMechanoidOperation.verb>
+  <DoBillsMedicalMechanoidOperation.gerund>модифицира</DoBillsMedicalMechanoidOperation.gerund>
+  
+  <!-- EN: synthesize drugs -->
+  <DoBillsProduceDrugs.label>TODO</DoBillsProduceDrugs.label>
+  <!-- EN: producing drugs at -->
+  <DoBillsProduceDrugs.gerund>TODO</DoBillsProduceDrugs.gerund>
+  <!-- EN: produce drugs at -->
+  <DoBillsProduceDrugs.verb>TODO</DoBillsProduceDrugs.verb>
+  
+  <!-- EN: work at refinery -->
+  <DoBillsRefinery.label>TODO</DoBillsRefinery.label>
+  <!-- EN: refining chemicals at -->
+  <DoBillsRefinery.gerund>TODO</DoBillsRefinery.gerund>
+  <!-- EN: refine chemicals at -->
+  <DoBillsRefinery.verb>TODO</DoBillsRefinery.verb>
+  
+  <!-- EN: make things at art bench -->
+  <DoBillsSculpt.label>Изработи скулптура</DoBillsSculpt.label>
+  <!-- EN: sculpting at -->
+  <DoBillsSculpt.gerund>изработва скулптура</DoBillsSculpt.gerund>
+  <!-- EN: sculpt at -->
+  <DoBillsSculpt.verb>изработвам скулптура</DoBillsSculpt.verb>
+  
+  <!-- EN: smelt items -->
+  <DoBillsSmelter.label>разтопи предмети</DoBillsSmelter.label>
+  <!-- EN: refining at -->
+  <DoBillsSmelter.gerund>разтапя</DoBillsSmelter.gerund>
+  <!-- EN: refine at -->
+  <DoBillsSmelter.verb>разтапям</DoBillsSmelter.verb>
+  
+  <!-- EN: make stone blocks -->
+  <DoBillsStonecut.label>Дялай камъни</DoBillsStonecut.label>
+  <!-- EN: cutting stone blocks at -->
+  <DoBillsStonecut.gerund>дяла камъни</DoBillsStonecut.gerund>
+  <!-- EN: cut stone blocks at -->
+  <DoBillsStonecut.verb>дялам камъни</DoBillsStonecut.verb>
+  
+  <!-- EN: make things at crafting spot -->
+  <DoBillsUseCraftingSpot.label>Изработи на място за работа</DoBillsUseCraftingSpot.label>
+  <!-- EN: crafting at -->
+  <DoBillsUseCraftingSpot.gerund>изработва</DoBillsUseCraftingSpot.gerund>
+  <!-- EN: craft at -->
+  <DoBillsUseCraftingSpot.verb>изработвам</DoBillsUseCraftingSpot.verb>
+  
+  <!-- UNUSED -->
+  <DoctorFeed.label>Храни пациент</DoctorFeed.label>
+  <DoctorFeed.verb>храня</DoctorFeed.verb>
+  <DoctorFeed.gerund>храни</DoctorFeed.gerund>
+  
+  <!-- EN: feed animals -->
+  <DoctorFeedAnimals.label>TODO</DoctorFeedAnimals.label>
+  <!-- EN: feeding -->
+  <DoctorFeedAnimals.gerund>TODO</DoctorFeedAnimals.gerund>
+  <!-- EN: feed -->
+  <DoctorFeedAnimals.verb>TODO</DoctorFeedAnimals.verb>
+  
+  <!-- EN: feed patients -->
+  <DoctorFeedHumanlikes.label>TODO</DoctorFeedHumanlikes.label>
+  <!-- EN: feeding -->
+  <DoctorFeedHumanlikes.gerund>TODO</DoctorFeedHumanlikes.gerund>
+  <!-- EN: feed -->
+  <DoctorFeedHumanlikes.verb>TODO</DoctorFeedHumanlikes.verb>
+  
+  <!-- EN: rescue downed allies to bed -->
+  <DoctorRescue.label>носи безсилен заселник до легло</DoctorRescue.label>
+  <!-- EN: rescuing -->
+  <DoctorRescue.gerund>спасява</DoctorRescue.gerund>
+  <!-- EN: rescue -->
+  <DoctorRescue.verb>спасявам</DoctorRescue.verb>
+  
+  <!-- EN: tend to patients with urgent needs -->
+  <DoctorTendEmergency.label>TODO</DoctorTendEmergency.label>
+  <!-- EN: tending to -->
+  <DoctorTendEmergency.gerund>TODO</DoctorTendEmergency.gerund>
+  <!-- EN: tend to -->
+  <DoctorTendEmergency.verb>TODO</DoctorTendEmergency.verb>
+  
+  <!-- EN: tend to animals -->
+  <DoctorTendToAnimals.label>TODO</DoctorTendToAnimals.label>
+  <!-- EN: tending to -->
+  <DoctorTendToAnimals.gerund>TODO</DoctorTendToAnimals.gerund>
+  <!-- EN: tend to -->
+  <DoctorTendToAnimals.verb>TODO</DoctorTendToAnimals.verb>
+  
+  <!-- EN: tend to patients -->
+  <DoctorTendToHumanlikes.label>TODO</DoctorTendToHumanlikes.label>
+  <!-- EN: tending to -->
+  <DoctorTendToHumanlikes.gerund>TODO</DoctorTendToHumanlikes.gerund>
+  <!-- EN: tend to -->
+  <DoctorTendToHumanlikes.verb>TODO</DoctorTendToHumanlikes.verb>
+  
+  <!-- EN: tend to self -->
+  <DoctorTendToSelf.label>TODO</DoctorTendToSelf.label>
+  <!-- EN: tending to -->
+  <DoctorTendToSelf.gerund>TODO</DoctorTendToSelf.gerund>
+  <!-- EN: tend to -->
+  <DoctorTendToSelf.verb>TODO</DoctorTendToSelf.verb>
+  
+  <!-- EN: tend to self -->
+  <DoctorTendToSelfEmergency.label>TODO</DoctorTendToSelfEmergency.label>
+  <!-- EN: tending to -->
+  <DoctorTendToSelfEmergency.gerund>TODO</DoctorTendToSelfEmergency.gerund>
+  <!-- EN: tend to -->
+  <DoctorTendToSelfEmergency.verb>TODO</DoctorTendToSelfEmergency.verb>
+  
+  <!-- UNUSED -->
+  <DoctorTreat.label>Обгрижва заселник</DoctorTreat.label>
+  <DoctorTreat.verb>обгрижвам</DoctorTreat.verb>
+  <DoctorTreat.gerund>обгрижва</DoctorTreat.gerund>
+  
+  <!-- UNUSED -->
+  <DoctorTreatEmergency.label>извършва спешна грижа</DoctorTreatEmergency.label>
+  <DoctorTreatEmergency.verb>обгрижвам</DoctorTreatEmergency.verb>
+  <DoctorTreatEmergency.gerund>обгрижва</DoctorTreatEmergency.gerund>
+  
+  <!-- EN: execute prisoners -->
+  <DoExecution.label>екзекутирай</DoExecution.label>
+  <!-- EN: executing -->
+  <DoExecution.gerund>екзекутира</DoExecution.gerund>
+  <!-- EN: execute -->
+  <DoExecution.verb>екзекутирам</DoExecution.verb>
+  
+  <!-- EN: drill at deep drill -->
+  <Drill.label>TODO</Drill.label>
+  <!-- EN: drilling -->
+  <Drill.gerund>TODO</Drill.gerund>
+  <!-- EN: drill -->
+  <Drill.verb>TODO</Drill.verb>
+  
+  <!-- EN: eject fuel -->
+  <EjectFuel.label>TODO</EjectFuel.label>
+  <!-- EN: ejecting fuel from -->
+  <EjectFuel.gerund>TODO</EjectFuel.gerund>
+  <!-- EN: eject fuel -->
+  <EjectFuel.verb>TODO</EjectFuel.verb>
+  
+  <!-- EN: empty egg box -->
+  <EmptyEggBox.label>TODO</EmptyEggBox.label>
+  <!-- EN: emptying -->
+  <EmptyEggBox.gerund>TODO</EmptyEggBox.gerund>
+  <!-- EN: empty -->
+  <EmptyEggBox.verb>TODO</EmptyEggBox.verb>
+  
+  <!-- EN: execute guilty colonists -->
+  <ExecuteGuiltyColonist.label>TODO</ExecuteGuiltyColonist.label>
+  <!-- EN: executing -->
+  <ExecuteGuiltyColonist.gerund>TODO</ExecuteGuiltyColonist.gerund>
+  <!-- EN: execute -->
+  <ExecuteGuiltyColonist.verb>TODO</ExecuteGuiltyColonist.verb>
+  
+  <!-- EN: extract skull -->
+  <ExtractSkull.label>TODO</ExtractSkull.label>
+  <!-- EN: extracting skull of -->
+  <ExtractSkull.gerund>TODO</ExtractSkull.gerund>
+  <!-- EN: extract -->
+  <ExtractSkull.verb>TODO</ExtractSkull.verb>
+  
+  <!-- EN: extract trees -->
+  <ExtractTree.label>TODO</ExtractTree.label>
+  <!-- EN: extracting -->
+  <ExtractTree.gerund>TODO</ExtractTree.gerund>
+  <!-- EN: extract -->
+  <ExtractTree.verb>TODO</ExtractTree.verb>
+  
+  <!-- EN: feed prisoners -->
+  <FeedPrisoner.label>нахрани затворник</FeedPrisoner.label>
+  <!-- EN: feeding -->
+  <FeedPrisoner.gerund>нахранва</FeedPrisoner.gerund>
+  <!-- EN: feed -->
+  <FeedPrisoner.verb>нахранвам</FeedPrisoner.verb>
+  
+  <!-- EN: fight fires -->
+  <FightFires.label>Гаси огън</FightFires.label>
+  <!-- EN: extinguishing -->
+  <FightFires.gerund>гаси</FightFires.gerund>
+  <!-- EN: extinguish -->
+  <FightFires.verb>гася</FightFires.verb>
+  
+  <!-- EN: fill fermenting barrels -->
+  <FillFermentingBarrel.label>TODO</FillFermentingBarrel.label>
+  <!-- EN: filling -->
+  <FillFermentingBarrel.gerund>TODO</FillFermentingBarrel.gerund>
+  <!-- EN: fill -->
+  <FillFermentingBarrel.verb>TODO</FillFermentingBarrel.verb>
+  
+  <!-- EN: fill in -->
+  <FillIn.label>TODO</FillIn.label>
+  <!-- EN: filling in -->
+  <FillIn.gerund>TODO</FillIn.gerund>
+  <!-- EN: fill -->
+  <FillIn.verb>TODO</FillIn.verb>
+  
+  <!-- EN: fix broken-down buildings -->
+  <FixBrokenDownBuilding.label>поправи обект</FixBrokenDownBuilding.label>
+  <!-- EN: replacing broken components in -->
+  <FixBrokenDownBuilding.gerund>поправя обект</FixBrokenDownBuilding.gerund>
+  <!-- EN: replace broken components in -->
+  <FixBrokenDownBuilding.verb>поправям обект</FixBrokenDownBuilding.verb>
+  
+  <!-- EN: flick switches -->
+  <Flick.label>Вкл/изкл.</Flick.label>
+  <!-- EN: flicking switch on -->
+  <Flick.gerund>задейства шалтер</Flick.gerund>
+  <!-- EN: flick switch on -->
+  <Flick.verb>задействам шалтер</Flick.verb>
+  
+  <!-- EN: operate ground penetrating scanner -->
+  <GroundPenetratingScan.label>TODO</GroundPenetratingScan.label>
+  <!-- EN: scanning at -->
+  <GroundPenetratingScan.gerund>TODO</GroundPenetratingScan.gerund>
+  <!-- EN: scan at -->
+  <GroundPenetratingScan.verb>TODO</GroundPenetratingScan.verb>
+  
+  <!-- EN: harvest crops -->
+  <GrowerHarvest.label>Събери реколта</GrowerHarvest.label>
+  <!-- EN: harvesting -->
+  <GrowerHarvest.gerund>събира</GrowerHarvest.gerund>
+  <!-- EN: harvest -->
+  <GrowerHarvest.verb>събирам</GrowerHarvest.verb>
+  
+  <!-- EN: sow crops -->
+  <GrowerSow.label>Засей разстение</GrowerSow.label>
+  <!-- EN: sowing -->
+  <GrowerSow.gerund>засява</GrowerSow.gerund>
+  <!-- EN: sow -->
+  <GrowerSow.verb>засявам</GrowerSow.verb>
+  
+  <!-- EN: hack buildings -->
+  <Hack.label>TODO</Hack.label>
+  <!-- EN: hacking -->
+  <Hack.gerund>TODO</Hack.gerund>
+  <!-- EN: hack -->
+  <Hack.verb>TODO</Hack.verb>
+  
+  <!-- EN: feed animals -->
+  <HandlingFeedPatientAnimals.label>TODO</HandlingFeedPatientAnimals.label>
+  <!-- EN: feeding -->
+  <HandlingFeedPatientAnimals.gerund>TODO</HandlingFeedPatientAnimals.gerund>
+  <!-- EN: feed -->
+  <HandlingFeedPatientAnimals.verb>TODO</HandlingFeedPatientAnimals.verb>
+  
+  <!-- EN: haul corpses -->
+  <HaulCorpses.label>Пренеси трупове</HaulCorpses.label>
+  <!-- EN: hauling -->
+  <HaulCorpses.gerund>носи</HaulCorpses.gerund>
+  <!-- EN: haul -->
+  <HaulCorpses.verb>нося</HaulCorpses.verb>
+  
+  <!-- EN: haul general things -->
+  <HaulGeneral.label>Пренасяне</HaulGeneral.label>
+  <!-- EN: hauling -->
+  <HaulGeneral.gerund>носи</HaulGeneral.gerund>
+  <!-- EN: haul -->
+  <HaulGeneral.verb>нося</HaulGeneral.verb>
+  
+  <!-- EN: merge things -->
+  <HaulMerge.label>TODO</HaulMerge.label>
+  <!-- EN: merging -->
+  <HaulMerge.gerund>TODO</HaulMerge.gerund>
+  <!-- EN: merge -->
+  <HaulMerge.verb>TODO</HaulMerge.verb>
+  
+  <!-- EN: haul to map -->
+  <HaulToPortal.label>TODO</HaulToPortal.label>
+  <!-- EN: loading -->
+  <HaulToPortal.gerund>TODO</HaulToPortal.gerund>
+  <!-- EN: load -->
+  <HaulToPortal.verb>TODO</HaulToPortal.verb>
+  
+  <!-- EN: load caravan -->
+  <HelpGatheringItemsForCaravan.label>TODO</HelpGatheringItemsForCaravan.label>
+  <!-- EN: loading -->
+  <HelpGatheringItemsForCaravan.gerund>TODO</HelpGatheringItemsForCaravan.gerund>
+  <!-- EN: load -->
+  <HelpGatheringItemsForCaravan.verb>TODO</HelpGatheringItemsForCaravan.verb>
+  
+  <!-- EN: hunt -->
+  <HunterHunt.label>Лов</HunterHunt.label>
+  <!-- EN: hunting -->
+  <HunterHunt.gerund>ловува</HunterHunt.gerund>
+  <!-- EN: hunt -->
+  <HunterHunt.verb>ловувам</HunterHunt.verb>
+  
+  <!-- EN: load transporters -->
+  <LoadTransporters.label>TODO</LoadTransporters.label>
+  <!-- EN: loading -->
+  <LoadTransporters.gerund>TODO</LoadTransporters.gerund>
+  <!-- EN: load -->
+  <LoadTransporters.verb>TODO</LoadTransporters.verb>
+  
+  <!-- EN: operate long range scanner -->
+  <LongRangeScan.label>TODO</LongRangeScan.label>
+  <!-- EN: scanning at -->
+  <LongRangeScan.gerund>TODO</LongRangeScan.gerund>
+  <!-- EN: scan at -->
+  <LongRangeScan.verb>TODO</LongRangeScan.verb>
+  
+  <!-- EN: milk animals -->
+  <Milk.label>Издои животни</Milk.label>
+  <!-- EN: milking -->
+  <Milk.gerund>дои</Milk.gerund>
+  <!-- EN: milk -->
+  <Milk.verb>доя</Milk.verb>
+  
+  <!-- EN: mine -->
+  <Mine.label>изкопай</Mine.label>
+  <!-- EN: mining -->
+  <Mine.gerund>изкопава</Mine.gerund>
+  <!-- EN: mine -->
+  <Mine.verb>изкопавам</Mine.verb>
+  
+  <!-- EN: open containers -->
+  <Open.label>Отвори предмет</Open.label>
+  <!-- EN: opening -->
+  <Open.gerund>отваря</Open.gerund>
+  <!-- EN: open -->
+  <Open.verb>отварям</Open.verb>
+  
+  <!-- EN: paint buildings -->
+  <PaintBuilding.label>TODO</PaintBuilding.label>
+  <!-- EN: painting -->
+  <PaintBuilding.gerund>TODO</PaintBuilding.gerund>
+  <!-- EN: paint -->
+  <PaintBuilding.verb>TODO</PaintBuilding.verb>
+  
+  <!-- EN: paint floor -->
+  <PaintFloor.label>TODO</PaintFloor.label>
+  <!-- EN: painting -->
+  <PaintFloor.gerund>TODO</PaintFloor.gerund>
+  <!-- EN: paint -->
+  <PaintFloor.verb>TODO</PaintFloor.verb>
+  
+  <!-- UNUSED -->
+  <PatientGoToBed.label>си почива в леглото</PatientGoToBed.label>
+  <PatientGoToBed.verb>почивам си в</PatientGoToBed.verb>
+  <PatientGoToBed.gerund>почива си в</PatientGoToBed.gerund>
+  
+  <!-- UNUSED -->
+  <PatientGoToBedEmergency.label>отида да получи медицинска грижа</PatientGoToBedEmergency.label>
+  <PatientGoToBedEmergency.verb>получавам обгрижване в</PatientGoToBedEmergency.verb>
+  <PatientGoToBedEmergency.gerund>бива обгрижван от</PatientGoToBedEmergency.gerund>
+  
+  <!-- EN: go to bed for emergency treatment -->
+  <PatientGoToBedEmergencyTreatment.label>TODO</PatientGoToBedEmergencyTreatment.label>
+  <!-- EN: receiving treatment in -->
+  <PatientGoToBedEmergencyTreatment.gerund>TODO</PatientGoToBedEmergencyTreatment.gerund>
+  <!-- EN: receive treatment in -->
+  <PatientGoToBedEmergencyTreatment.verb>TODO</PatientGoToBedEmergencyTreatment.verb>
+  
+  <!-- EN: recuperate in bed -->
+  <PatientGoToBedRecuperate.label>TODO</PatientGoToBedRecuperate.label>
+  <!-- EN: getting bed rest in -->
+  <PatientGoToBedRecuperate.gerund>TODO</PatientGoToBedRecuperate.gerund>
+  <!-- EN: get bed rest in -->
+  <PatientGoToBedRecuperate.verb>TODO</PatientGoToBedRecuperate.verb>
+  
+  <!-- EN: go to bed for treatment -->
+  <PatientGoToBedTreatment.label>TODO</PatientGoToBedTreatment.label>
+  <!-- EN: receiving treatment in -->
+  <PatientGoToBedTreatment.gerund>TODO</PatientGoToBedTreatment.gerund>
+  <!-- EN: receive treatment in -->
+  <PatientGoToBedTreatment.verb>TODO</PatientGoToBedTreatment.verb>
+  
+  <!-- EN: cut plants -->
+  <PlantsCut.label>Режи растения</PlantsCut.label>
+  <!-- EN: cutting -->
+  <PlantsCut.gerund>реже</PlantsCut.gerund>
+  <!-- EN: cut -->
+  <PlantsCut.verb>режа</PlantsCut.verb>
+  
+  <!-- EN: plant seeds -->
+  <PlantSeed.label>TODO</PlantSeed.label>
+  <!-- EN: planting -->
+  <PlantSeed.gerund>TODO</PlantSeed.gerund>
+  <!-- EN: plant -->
+  <PlantSeed.verb>TODO</PlantSeed.verb>
+  
+  <!-- UNUSED -->
+  <RearmTraps.label>поднови капан</RearmTraps.label>
+  <RearmTraps.verb>подновявам капан</RearmTraps.verb>
+  <RearmTraps.gerund>подновява капан</RearmTraps.gerund>
+  
+  <!-- EN: rearm turrets -->
+  <RearmTurrets.label>TODO</RearmTurrets.label>
+  <!-- EN: rearming -->
+  <RearmTurrets.gerund>TODO</RearmTurrets.gerund>
+  <!-- EN: rearm -->
+  <RearmTurrets.verb>TODO</RearmTurrets.verb>
+  
+  <!-- EN: rebalance penned animals -->
+  <RebalanceAnimalsInPens.label>TODO</RebalanceAnimalsInPens.label>
+  <!-- EN: roping -->
+  <RebalanceAnimalsInPens.gerund>TODO</RebalanceAnimalsInPens.gerund>
+  <!-- EN: rope -->
+  <RebalanceAnimalsInPens.verb>TODO</RebalanceAnimalsInPens.verb>
+  
+  <!-- EN: refuel buildings -->
+  <Refuel.label>зареди обект</Refuel.label>
+  <!-- EN: refueling -->
+  <Refuel.gerund>зарежда</Refuel.gerund>
+  <!-- EN: refuel -->
+  <Refuel.verb>зареждам</Refuel.verb>
+  
+  <!-- EN: release prisoners -->
+  <ReleasePrisoner.label>Освободи затворник</ReleasePrisoner.label>
+  <!-- EN: releasing -->
+  <ReleasePrisoner.gerund>освобождава затворник</ReleasePrisoner.gerund>
+  <!-- EN: release -->
+  <ReleasePrisoner.verb>освобождавам затворник</ReleasePrisoner.verb>
+  
+  <!-- EN: release to wild -->
+  <ReleaseToWild.label>TODO</ReleaseToWild.label>
+  <!-- EN: releasing -->
+  <ReleaseToWild.gerund>TODO</ReleaseToWild.gerund>
+  <!-- EN: release -->
+  <ReleaseToWild.verb>TODO</ReleaseToWild.verb>
+  
+  <!-- EN: remove paint -->
+  <RemovePaintBuilding.label>TODO</RemovePaintBuilding.label>
+  <!-- EN: removing paint from -->
+  <RemovePaintBuilding.gerund>TODO</RemovePaintBuilding.gerund>
+  <!-- EN: remove paint -->
+  <RemovePaintBuilding.verb>TODO</RemovePaintBuilding.verb>
+  
+  <!-- EN: remove floor paint -->
+  <RemovePaintFloor.label>TODO</RemovePaintFloor.label>
+  <!-- EN: removing paint from -->
+  <RemovePaintFloor.gerund>TODO</RemovePaintFloor.gerund>
+  <!-- EN: remove paint -->
+  <RemovePaintFloor.verb>TODO</RemovePaintFloor.verb>
+  
+  <!-- EN: remove roofs -->
+  <RemoveRoofs.label>TODO</RemoveRoofs.label>
+  <!-- EN: removing roof -->
+  <RemoveRoofs.gerund>TODO</RemoveRoofs.gerund>
+  <!-- EN: remove roof -->
+  <RemoveRoofs.verb>TODO</RemoveRoofs.verb>
+  
+  <!-- EN: repair damaged things -->
+  <Repair.label>поправи</Repair.label>
+  <!-- EN: repairing -->
+  <Repair.gerund>поправя</Repair.gerund>
+  <!-- EN: repair -->
+  <Repair.verb>поправям</Repair.verb>
+  
+  <!-- EN: replant tree -->
+  <Replant.label>TODO</Replant.label>
+  <!-- EN: replanting -->
+  <Replant.gerund>TODO</Replant.gerund>
+  <!-- EN: replant -->
+  <Replant.verb>TODO</Replant.verb>
+  
+  <!-- EN: do research -->
+  <Research.label>проучвай</Research.label>
+  <!-- EN: researching at -->
+  <Research.gerund>проучва</Research.gerund>
+  <!-- EN: research at -->
+  <Research.verb>проучвам</Research.verb>
+  
+  <!-- EN: shear animals -->
+  <Shear.label>Бръсни животни</Shear.label>
+  <!-- EN: shearing -->
+  <Shear.gerund>бръсне</Shear.gerund>
+  <!-- EN: shear -->
+  <Shear.verb>бръсна</Shear.verb>
+  
+  <!-- EN: slaughter animals -->
+  <Slaughter.label>Заколи животни</Slaughter.label>
+  <!-- EN: slaughtering -->
+  <Slaughter.gerund>коли</Slaughter.gerund>
+  <!-- EN: slaughter -->
+  <Slaughter.verb>коля</Slaughter.verb>
+  
+  <!-- EN: strip corpses -->
+  <Strip.label>Съблечи труп</Strip.label>
+  <!-- EN: stripping -->
+  <Strip.gerund>съблича</Strip.gerund>
+  <!-- EN: strip -->
+  <Strip.verb>събличам</Strip.verb>
+  
+  <!-- EN: study archotech structures -->
+  <StudyArchotechStructures.label>TODO</StudyArchotechStructures.label>
+  <!-- EN: studying -->
+  <StudyArchotechStructures.gerund>TODO</StudyArchotechStructures.gerund>
+  <!-- EN: study -->
+  <StudyArchotechStructures.verb>TODO</StudyArchotechStructures.verb>
+  
+  <!-- EN: take beer out of fermenting barrels -->
+  <TakeBeerOutOfFermentingBarrel.label>TODO</TakeBeerOutOfFermentingBarrel.label>
+  <!-- EN: taking beer from -->
+  <TakeBeerOutOfFermentingBarrel.gerund>TODO</TakeBeerOutOfFermentingBarrel.gerund>
+  <!-- EN: take beer -->
+  <TakeBeerOutOfFermentingBarrel.verb>TODO</TakeBeerOutOfFermentingBarrel.verb>
+  
+  <!-- EN: take prisoners to bed -->
+  <TakePrisonerToBed.label>занеси затв. в легло</TakePrisonerToBed.label>
+  <!-- EN: taking to bed -->
+  <TakePrisonerToBed.gerund>носи към легло</TakePrisonerToBed.gerund>
+  <!-- EN: take to bed -->
+  <TakePrisonerToBed.verb>нося към легло</TakePrisonerToBed.verb>
+  
+  <!-- EN: rope roaming animals -->
+  <TakeRoamingAnimalsToPen.label>TODO</TakeRoamingAnimalsToPen.label>
+  <!-- EN: roping -->
+  <TakeRoamingAnimalsToPen.gerund>TODO</TakeRoamingAnimalsToPen.gerund>
+  <!-- EN: rope -->
+  <TakeRoamingAnimalsToPen.verb>TODO</TakeRoamingAnimalsToPen.verb>
+  
+  <!-- EN: take patients to bed for operations -->
+  <TakeToBedToOperate.label>носи пациент до мед. легло</TakeToBedToOperate.label>
+  <!-- EN: taking to operate -->
+  <TakeToBedToOperate.gerund>носи за операция</TakeToBedToOperate.gerund>
+  <!-- EN: take to operate -->
+  <TakeToBedToOperate.verb>нося за операция</TakeToBedToOperate.verb>
+  
+  <!-- EN: rope animals -->
+  <TakeToPen.label>TODO</TakeToPen.label>
+  <!-- EN: roping -->
+  <TakeToPen.gerund>TODO</TakeToPen.gerund>
+  <!-- EN: rope -->
+  <TakeToPen.verb>TODO</TakeToPen.verb>
+  
+  <!-- EN: tame animals -->
+  <Tame.label>Опитоми животни</Tame.label>
+  <!-- EN: taming -->
+  <Tame.gerund>опитомява</Tame.gerund>
+  <!-- EN: tame -->
+  <Tame.verb>опитомявам</Tame.verb>
+  
+  <!-- EN: train animals -->
+  <Train.label>Дресирай животни</Train.label>
+  <!-- EN: training -->
+  <Train.gerund>дресира</Train.gerund>
+  <!-- EN: train -->
+  <Train.verb>дресирам</Train.verb>
+  
+  <!-- EN: uninstall structures -->
+  <Uninstall.label>Премести структура</Uninstall.label>
+  <!-- EN: uninstalling -->
+  <Uninstall.gerund>премества</Uninstall.gerund>
+  <!-- EN: uninstall -->
+  <Uninstall.verb>премествам</Uninstall.verb>
+  
+  <!-- EN: unload carriers -->
+  <UnloadCarriers.label>TODO</UnloadCarriers.label>
+  <!-- EN: unloading -->
+  <UnloadCarriers.gerund>TODO</UnloadCarriers.gerund>
+  <!-- EN: unload -->
+  <UnloadCarriers.verb>TODO</UnloadCarriers.verb>
+  
+  <!-- EN: visit sick people -->
+  <VisitSickPawn.label>посещава болен пациент</VisitSickPawn.label>
+  <!-- EN: visiting -->
+  <VisitSickPawn.gerund>посещава</VisitSickPawn.gerund>
+  <!-- EN: visit -->
+  <VisitSickPawn.verb>посещавам</VisitSickPawn.verb>
+  
+</LanguageData>
